@@ -1,0 +1,12 @@
+{
+  "id": "carpet-squares",
+  "title": "Carpet Squares",
+  "description": "Explore carpet squares projects and ideas.",
+  "cover": {
+    "image": "assets/hero.png",
+    "demoClass": "",
+    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+    "position": "center"
+  },
+  "photos": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "showers",
+  "title": "Showers",
+  "description": "Explore showers projects and ideas.",
+  "cover": {
+    "image": "",
+    "demoClass": "shower-photo",
+    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+    "position": "center"
+  },
+  "photos": []
+}

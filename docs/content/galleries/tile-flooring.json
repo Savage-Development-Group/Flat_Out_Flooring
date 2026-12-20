@@ -1,0 +1,12 @@
+{
+  "id": "tile-flooring",
+  "title": "Tile Flooring",
+  "description": "Explore tile flooring projects and ideas.",
+  "cover": {
+    "image": "assets/hero.png",
+    "demoClass": "",
+    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+    "position": "center"
+  },
+  "photos": []
+}

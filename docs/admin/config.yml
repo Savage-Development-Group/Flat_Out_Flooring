@@ -232,123 +232,809 @@
               ]
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "gallery",
+      "label": "Gallery",
+      "description": "Manage category covers and all project photos, organized by job type.",
+      "files": [
         {
-          "name": "gallery",
-          "label": "Gallery covers & photo collections",
-          "file": "docs/content/gallery.json",
+          "name": "lvp-lvt",
+          "label": "LVP/LVT Flooring",
+          "file": "docs/content/galleries/lvp-lvt.json",
           "fields": [
             {
-              "name": "categories",
-              "label": "Categories",
-              "widget": "list",
-              "min": 7,
-              "max": 7,
-              "summary": "{{fields.title}}",
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
               "fields": [
                 {
-                  "name": "id",
-                  "label": "Id",
-                  "widget": "hidden"
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
                 },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
                 {
                   "name": "title",
                   "label": "Title",
                   "widget": "string"
                 },
                 {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
                   "name": "description",
                   "label": "Description",
-                  "widget": "text"
-                },
-                {
-                  "name": "cover",
-                  "label": "Cover",
-                  "widget": "object",
-                  "fields": [
-                    {
-                      "name": "image",
-                      "label": "Photo",
-                      "widget": "image",
-                      "required": false,
-                      "media_library": {
-                        "config": {
-                          "multiple": false
-                        }
-                      }
-                    },
-                    {
-                      "name": "alt",
-                      "label": "Image description",
-                      "widget": "string"
-                    },
-                    {
-                      "name": "position",
-                      "label": "Crop focal point",
-                      "widget": "string",
-                      "default": "center",
-                      "hint": "Examples: center, center top, 50% 70%"
-                    },
-                    {
-                      "name": "demoClass",
-                      "label": "Demo Class",
-                      "widget": "hidden",
-                      "required": false,
-                      "default": ""
-                    }
-                  ]
-                },
-                {
-                  "name": "photos",
-                  "label": "Photos",
-                  "widget": "list",
-                  "required": false,
-                  "summary": "{{fields.title}}",
-                  "fields": [
-                    {
-                      "name": "title",
-                      "label": "Title",
-                      "widget": "string"
-                    },
-                    {
-                      "name": "image",
-                      "label": "Photo",
-                      "widget": "image",
-                      "required": false,
-                      "media_library": {
-                        "config": {
-                          "multiple": false
-                        }
-                      }
-                    },
-                    {
-                      "name": "alt",
-                      "label": "Image description",
-                      "widget": "string"
-                    },
-                    {
-                      "name": "position",
-                      "label": "Crop focal point",
-                      "widget": "string",
-                      "default": "center",
-                      "hint": "Examples: center, center top, 50% 70%"
-                    },
-                    {
-                      "name": "demoClass",
-                      "label": "Demo Class",
-                      "widget": "hidden",
-                      "required": false,
-                      "default": ""
-                    },
-                    {
-                      "name": "description",
-                      "label": "Description",
-                      "widget": "text",
-                      "required": false
-                    }
-                  ]
+                  "widget": "text",
+                  "required": false
                 }
-              ]
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "carpet-squares",
+          "label": "Carpet Squares",
+          "file": "docs/content/galleries/carpet-squares.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "staircases",
+          "label": "Staircases",
+          "file": "docs/content/galleries/staircases.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "tile-flooring",
+          "label": "Tile Flooring",
+          "file": "docs/content/galleries/tile-flooring.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "fireplaces",
+          "label": "Fireplaces",
+          "file": "docs/content/galleries/fireplaces.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "backsplashes",
+          "label": "Backsplashes",
+          "file": "docs/content/galleries/backsplashes.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "showers",
+          "label": "Showers",
+          "file": "docs/content/galleries/showers.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
             }
           ]
         }

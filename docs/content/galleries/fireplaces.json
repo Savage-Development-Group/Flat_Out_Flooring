@@ -1,0 +1,12 @@
+{
+  "id": "fireplaces",
+  "title": "Fireplaces",
+  "description": "Explore fireplaces projects and ideas.",
+  "cover": {
+    "image": "assets/hero.png",
+    "demoClass": "",
+    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+    "position": "center"
+  },
+  "photos": []
+}

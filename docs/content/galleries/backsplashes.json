@@ -1,0 +1,12 @@
+{
+  "id": "backsplashes",
+  "title": "Backsplashes",
+  "description": "Explore backsplashes projects and ideas.",
+  "cover": {
+    "image": "",
+    "demoClass": "backsplash-photo",
+    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+    "position": "center"
+  },
+  "photos": []
+}

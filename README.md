@@ -45,3 +45,9 @@ The live content source is now `docs/content/home.json`, `services.json`, and `g
 - CMS saves update GitHub; a local checkout needs `git pull` to see remote edits. GitHub Pages updates independently after publishing.
 
 Only public-ready web assets belong in docs. Git ignore patterns do not remove previously committed material. Hosted authentication still requires the user’s Turbo account and repository authorization.
+
+### Dedicated Gallery editor
+
+The CMS sidebar now has **Gallery**, with one entry per job type. Each entry manages its homepage cover plus the ordered Photos list. Photos require an image, title and alt description; captions are optional. Add multiple entries and save the category once. Removing a photo entry removes it from the gallery but does not automatically delete the image from the Media library (it might be used elsewhere).
+
+Category content is stored in `docs/content/galleries/<category-id>.json`. `docs/content/gallery.json` is now only the category index. The website loads these individual category files; the old nested Gallery entry under Website content has been removed. Reload the admin after deployment to see the Gallery sidebar section.
