@@ -1,33 +1,33 @@
 {
-  "heroEyebrow": "Flatout Flooring",
-  "heroTitle": "Beautiful floors.\nExceptional\ntilework.",
-  "heroDescription": "Thoughtful installation.\nCare in every detail.",
+  "heroEyebrow": "Local craftsmanship. Personal care.",
+  "heroTitle": "Your home.\nOur full\nattention.",
+  "heroDescription": "Flooring, showers and tilework,\nwith care from start to finish.",
   "heroImage": "assets/hero.png",
   "heroAlt": "Illustrative warm living room with oak flooring",
   "servicesEyebrow": "Made for the way you live",
-  "servicesTitle": "A great space starts\nwith the details.",
+  "servicesTitle": "Thoughtful work.\nBeautifully lived-in spaces.",
   "workEyebrow": "Explore by job type",
-  "workTitle": "Find your inspiration.",
+  "workTitle": "A little inspiration\nfor your home.",
   "workNote": "Seven specialties. A closer look at what\u2019s possible.",
-  "aboutTitle": "Craftsmanship with\na personal touch.",
-  "aboutText": "From the first conversation to the final detail, Dillon brings a personal approach to flooring and tilework. Clear communication, thoughtful installation, and respect for your home are at the heart of Flatout Flooring.",
-  "processTitle": "A thoughtful process.",
+  "aboutTitle": "Meet Dillon.",
+  "aboutText": "The person behind Flatout Flooring. Dillon brings a hands-on approach to every project, with a focus on the details, clear communication, and respect for your home. From your first ideas to the finishing touches, the goal is simple: a space you\u2019ll love coming home to.",
+  "processTitle": "A simple, straightforward process.",
   "process": [
     {
-      "title": "Plan.",
-      "text": "We\u2019ll talk through your space, ideas, and material choices."
+      "title": "Talk with us.",
+      "text": "Share your ideas, your space, and what matters most to you."
     },
     {
-      "title": "Prepare.",
-      "text": "Careful preparation gives a great installation the right foundation."
+      "title": "Make a plan.",
+      "text": "Work through materials, details, and the next steps together."
     },
     {
-      "title": "Install.",
-      "text": "Attention to the details that make your finished space feel right."
+      "title": "Enjoy your space.",
+      "text": "Thoughtful installation and finishing details bring it all together."
     }
   ],
-  "contactTitle": "Ready to transform\nyour space?",
-  "contactText": "Tell us what you have in mind. We\u2019d love to hear about your flooring or tile project.",
+  "contactTitle": "Let\u2019s talk about\nyour project.",
+  "contactText": "A new floor, a refreshed shower, or the finishing touch for your kitchen. Tell us what you have in mind, and we\u2019ll work through the next steps together.",
   "email": "Flatoutflooringllc@gmail.com",
   "phone": "(262) 719-0348",
   "logo": "assets/brand-original.jpg",
