@@ -1,0 +1,358 @@
+{
+  "backend": {
+    "name": "turbo-github",
+    "turbo_site_id": "REPLACE_WITH_TURBO_SITE_ID",
+    "branch": "main"
+  },
+  "media_folder": "docs/assets/gallery",
+  "public_folder": "assets/gallery",
+  "publish_mode": "simple",
+  "collections": [
+    {
+      "name": "website",
+      "label": "Website content",
+      "files": [
+        {
+          "name": "home",
+          "label": "Homepage, branding & contact",
+          "file": "docs/content/home.json",
+          "fields": [
+            {
+              "name": "heroEyebrow",
+              "label": "Hero Eyebrow",
+              "widget": "string"
+            },
+            {
+              "name": "heroTitle",
+              "label": "Hero Title",
+              "widget": "text"
+            },
+            {
+              "name": "heroDescription",
+              "label": "Hero Description",
+              "widget": "text"
+            },
+            {
+              "name": "heroImage",
+              "label": "Hero Image",
+              "widget": "image",
+              "required": false,
+              "media_library": {
+                "config": {
+                  "multiple": false
+                }
+              }
+            },
+            {
+              "name": "heroAlt",
+              "label": "Hero Alt",
+              "widget": "string"
+            },
+            {
+              "name": "servicesEyebrow",
+              "label": "Services Eyebrow",
+              "widget": "string"
+            },
+            {
+              "name": "servicesTitle",
+              "label": "Services Title",
+              "widget": "text"
+            },
+            {
+              "name": "workEyebrow",
+              "label": "Work Eyebrow",
+              "widget": "string"
+            },
+            {
+              "name": "workTitle",
+              "label": "Work Title",
+              "widget": "string"
+            },
+            {
+              "name": "workNote",
+              "label": "Work Note",
+              "widget": "string"
+            },
+            {
+              "name": "aboutTitle",
+              "label": "About Title",
+              "widget": "text"
+            },
+            {
+              "name": "aboutText",
+              "label": "About Text",
+              "widget": "text"
+            },
+            {
+              "name": "processTitle",
+              "label": "Process Title",
+              "widget": "string"
+            },
+            {
+              "name": "process",
+              "label": "Process",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "text"
+                }
+              ],
+              "min": 3,
+              "max": 3
+            },
+            {
+              "name": "contactTitle",
+              "label": "Contact Title",
+              "widget": "text"
+            },
+            {
+              "name": "contactText",
+              "label": "Contact Text",
+              "widget": "string"
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "widget": "string"
+            },
+            {
+              "name": "phone",
+              "label": "Phone",
+              "widget": "string"
+            },
+            {
+              "name": "logo",
+              "label": "Logo",
+              "widget": "image",
+              "required": false,
+              "media_library": {
+                "config": {
+                  "multiple": false
+                }
+              }
+            },
+            {
+              "name": "marble",
+              "label": "Marble",
+              "widget": "image",
+              "required": false,
+              "media_library": {
+                "config": {
+                  "multiple": false
+                }
+              }
+            },
+            {
+              "name": "imageNotice",
+              "label": "Image Notice",
+              "widget": "string"
+            }
+          ]
+        },
+        {
+          "name": "services",
+          "label": "Service pages & homepage cards",
+          "file": "docs/content/services.json",
+          "fields": [
+            {
+              "name": "services",
+              "label": "Services",
+              "widget": "list",
+              "min": 5,
+              "max": 5,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "Id",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "headline",
+                  "label": "Headline",
+                  "widget": "string"
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "features",
+                  "label": "Features",
+                  "widget": "list"
+                },
+                {
+                  "name": "categories",
+                  "label": "Categories",
+                  "widget": "list"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "gallery",
+          "label": "Gallery covers & photo collections",
+          "file": "docs/content/gallery.json",
+          "fields": [
+            {
+              "name": "categories",
+              "label": "Categories",
+              "widget": "list",
+              "min": 7,
+              "max": 7,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "id",
+                  "label": "Id",
+                  "widget": "hidden"
+                },
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text"
+                },
+                {
+                  "name": "cover",
+                  "label": "Cover",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "image",
+                      "label": "Photo",
+                      "widget": "image",
+                      "required": false,
+                      "media_library": {
+                        "config": {
+                          "multiple": false
+                        }
+                      }
+                    },
+                    {
+                      "name": "alt",
+                      "label": "Image description",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "position",
+                      "label": "Crop focal point",
+                      "widget": "string",
+                      "default": "center",
+                      "hint": "Examples: center, center top, 50% 70%"
+                    },
+                    {
+                      "name": "demoClass",
+                      "label": "Demo Class",
+                      "widget": "hidden",
+                      "required": false,
+                      "default": ""
+                    }
+                  ]
+                },
+                {
+                  "name": "photos",
+                  "label": "Photos",
+                  "widget": "list",
+                  "required": false,
+                  "summary": "{{fields.title}}",
+                  "fields": [
+                    {
+                      "name": "title",
+                      "label": "Title",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "image",
+                      "label": "Photo",
+                      "widget": "image",
+                      "required": false,
+                      "media_library": {
+                        "config": {
+                          "multiple": false
+                        }
+                      }
+                    },
+                    {
+                      "name": "alt",
+                      "label": "Image description",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "position",
+                      "label": "Crop focal point",
+                      "widget": "string",
+                      "default": "center",
+                      "hint": "Examples: center, center top, 50% 70%"
+                    },
+                    {
+                      "name": "demoClass",
+                      "label": "Demo Class",
+                      "widget": "hidden",
+                      "required": false,
+                      "default": ""
+                    },
+                    {
+                      "name": "description",
+                      "label": "Description",
+                      "widget": "text",
+                      "required": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

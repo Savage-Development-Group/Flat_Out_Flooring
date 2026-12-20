@@ -1,0 +1,88 @@
+{
+  "categories": [
+    {
+      "id": "lvp-lvt",
+      "title": "LVP/LVT Flooring",
+      "description": "Explore lvp/lvt flooring projects and ideas.",
+      "cover": {
+        "image": "assets/hero.png",
+        "demoClass": "",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    },
+    {
+      "id": "carpet-squares",
+      "title": "Carpet Squares",
+      "description": "Explore carpet squares projects and ideas.",
+      "cover": {
+        "image": "assets/hero.png",
+        "demoClass": "",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    },
+    {
+      "id": "staircases",
+      "title": "Staircases",
+      "description": "Explore staircases projects and ideas.",
+      "cover": {
+        "image": "assets/hero.png",
+        "demoClass": "",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    },
+    {
+      "id": "tile-flooring",
+      "title": "Tile Flooring",
+      "description": "Explore tile flooring projects and ideas.",
+      "cover": {
+        "image": "assets/hero.png",
+        "demoClass": "",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    },
+    {
+      "id": "fireplaces",
+      "title": "Fireplaces",
+      "description": "Explore fireplaces projects and ideas.",
+      "cover": {
+        "image": "assets/hero.png",
+        "demoClass": "",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    },
+    {
+      "id": "backsplashes",
+      "title": "Backsplashes",
+      "description": "Explore backsplashes projects and ideas.",
+      "cover": {
+        "image": "",
+        "demoClass": "backsplash-photo",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    },
+    {
+      "id": "showers",
+      "title": "Showers",
+      "description": "Explore showers projects and ideas.",
+      "cover": {
+        "image": "",
+        "demoClass": "shower-photo",
+        "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+        "position": "center"
+      },
+      "photos": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Local secrets and credentials (never put secrets in docs/)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+# Private originals, client notes, and generated review artifacts
+private/
+originals/
+output/
+.codex/
+.agents/
+.DS_Store
+node_modules/
+*.log
+__pycache__/

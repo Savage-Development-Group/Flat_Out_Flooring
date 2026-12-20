@@ -1,0 +1,36 @@
+{
+  "heroEyebrow": "Flatout Flooring",
+  "heroTitle": "Beautiful floors.\nExceptional\ntilework.",
+  "heroDescription": "Thoughtful installation.\nCare in every detail.",
+  "heroImage": "assets/hero.png",
+  "heroAlt": "Illustrative warm living room with oak flooring",
+  "servicesEyebrow": "Made for the way you live",
+  "servicesTitle": "A great space starts\nwith the details.",
+  "workEyebrow": "Explore by job type",
+  "workTitle": "Find your inspiration.",
+  "workNote": "Seven specialties. A closer look at what\u2019s possible.",
+  "aboutTitle": "Craftsmanship with\na personal touch.",
+  "aboutText": "From the first conversation to the final detail, Dillon brings a personal approach to flooring and tilework. Clear communication, thoughtful installation, and respect for your home are at the heart of Flatout Flooring.",
+  "processTitle": "A thoughtful process.",
+  "process": [
+    {
+      "title": "Plan.",
+      "text": "We\u2019ll talk through your space, ideas, and material choices."
+    },
+    {
+      "title": "Prepare.",
+      "text": "Careful preparation gives a great installation the right foundation."
+    },
+    {
+      "title": "Install.",
+      "text": "Attention to the details that make your finished space feel right."
+    }
+  ],
+  "contactTitle": "Ready to transform\nyour space?",
+  "contactText": "Tell us what you have in mind. We\u2019d love to hear about your flooring or tile project.",
+  "email": "Flatoutflooringllc@gmail.com",
+  "phone": "(262) 719-0348",
+  "logo": "assets/brand-original.jpg",
+  "marble": "assets/marble.png",
+  "imageNotice": "Concept imagery shown for inspiration; actual project photography is coming soon."
+}
