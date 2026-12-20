@@ -60,3 +60,12 @@ body[data-page="home"] .process .rule{background:#b08b5470}
 body[data-page="home"] .process-icon{background:#d5b177;color:#292319}
 body[data-page="home"] .contact{background:#eddfc7}
 @media(max-width:760px){body[data-page="home"] .hero-photo:before{background:linear-gradient(180deg,#121512,transparent 25%)}body[data-page="home"] .process{padding:55px 25px}}
+/* Centered Modern Craftsman contact banner. */
+body[data-page="home"] .contact{background:#0d0e0d;color:var(--gold);text-align:center;padding:80px 30px}
+body[data-page="home"] .contact:before{display:block;background-image:var(--marble-image,url('assets/marble.png'));background-position:center;background-size:cover;opacity:.75}
+body[data-page="home"] .contact-inner{max-width:1000px;margin-inline:auto}
+body[data-page="home"] .contact h2{font-family:Arial,Helvetica,sans-serif;font-weight:750;letter-spacing:-.025em;text-transform:uppercase;font-size:clamp(36px,4.5vw,62px);color:var(--gold)}
+body[data-page="home"] .contact p:not(.eyebrow){color:#eee7da;max-width:720px;margin:25px auto 0}
+body[data-page="home"] .contact-actions{justify-content:center;align-items:center}
+body[data-page="home"] .contact .phone{color:#f1e4cc}
+@media(max-width:760px){body[data-page="home"] .contact{padding:60px 25px}body[data-page="home"] .contact-actions{align-items:center}}
