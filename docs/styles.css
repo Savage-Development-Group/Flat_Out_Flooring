@@ -46,3 +46,17 @@ body[data-page="home"] .contact p:not(.eyebrow){color:#58544b;max-width:640px;fo
 body[data-page="home"] .contact-actions{justify-content:flex-start}
 body[data-page="home"] .phone{color:var(--ink)}
 @media(max-width:760px){body[data-page="home"] .hero{grid-template-columns:1fr;min-height:0}body[data-page="home"] .hero-copy{padding:40px 25px 30px}body[data-page="home"] .hero h1{font-size:64px}body[data-page="home"] .hero-photo{min-height:340px}body[data-page="home"] .hero-photo:before{background:linear-gradient(180deg,var(--cream),transparent 25%)}body[data-page="home"] #about{padding:55px 25px;gap:28px}body[data-page="home"] #about .about-copy{font-size:17px}body[data-page="home"] .contact{padding:50px 25px}body[data-page="home"] .contact-actions{align-items:flex-start}body[data-page="home"] .caption strong{font-size:18px}}
+/* Alternating homepage sections, ending with a warm gold contact panel. */
+body[data-page="home"] .hero{background:#121512;color:#f5efe4}
+body[data-page="home"] .hero h1{color:var(--gold)}
+body[data-page="home"] .hero .eyebrow{color:var(--gold)}
+body[data-page="home"] .hero-description{color:#eee7da}
+body[data-page="home"] .hero-photo:before{background:linear-gradient(90deg,#121512,transparent 25%)}
+body[data-page="home"] .hero .text-link{border-color:var(--gold);color:var(--gold)}
+body[data-page="home"] .hero .text-link:hover{background:#d5b17718}
+body[data-page="home"] .process{max-width:none;background:#121512;color:#eee7da;border:0;padding:70px max(40px,calc((100vw - 1200px)/2))}
+body[data-page="home"] .process h2,body[data-page="home"] .process h3{color:var(--gold)}
+body[data-page="home"] .process .rule{background:#b08b5470}
+body[data-page="home"] .process-icon{background:#d5b177;color:#292319}
+body[data-page="home"] .contact{background:#eddfc7}
+@media(max-width:760px){body[data-page="home"] .hero-photo:before{background:linear-gradient(180deg,#121512,transparent 25%)}body[data-page="home"] .process{padding:55px 25px}}
