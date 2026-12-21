@@ -123,3 +123,5 @@ body[data-page="home"] .reference-footer-inner{display:grid;grid-template-column
 .reference-label{text-align:center}
 .reference-note{margin-left:0;justify-self:end}
 @media(max-width:600px){body[data-page="home"] .reference-footer-inner{display:grid;grid-template-columns:auto 1px 1fr;gap:18px}.reference-divider-end{display:none}.reference-note{grid-column:1/-1;justify-self:center;text-align:center;border-top:1px solid var(--gold-mid);padding-top:14px;width:100%}.reference-label{white-space:normal}}
+/* Compact header CTA, independent of the larger section buttons. */
+.header nav .button,body[data-page="home"] .header nav .button{padding:10px 18px}
