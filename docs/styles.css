@@ -119,3 +119,7 @@ body[data-page="home"] .reference-footer-inner{max-width:1280px;margin:auto;padd
 .reference-label{font:700 13px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.16em;color:var(--gold);white-space:nowrap}
 .reference-note{margin-left:auto;text-align:right;font:italic 14px/1.4 Georgia,'Times New Roman',serif;color:#ddd6ca}
 @media(max-width:600px){body[data-page="home"] .reference-footer-inner{padding:25px 22px;gap:18px;flex-wrap:wrap}.reference-name{font-size:21px}.reference-label{font-size:10px;letter-spacing:.1em}.reference-note{flex-basis:100%;margin-left:0;text-align:left;font-size:12px}.reference-divider{height:35px}}
+body[data-page="home"] .reference-footer-inner{display:grid;grid-template-columns:1fr 1px 2fr 1px 1fr;gap:30px}
+.reference-label{text-align:center}
+.reference-note{margin-left:0;justify-self:end}
+@media(max-width:600px){body[data-page="home"] .reference-footer-inner{display:grid;grid-template-columns:auto 1px 1fr;gap:18px}.reference-divider-end{display:none}.reference-note{grid-column:1/-1;justify-self:center;text-align:center;border-top:1px solid var(--gold-mid);padding-top:14px;width:100%}.reference-label{white-space:normal}}
