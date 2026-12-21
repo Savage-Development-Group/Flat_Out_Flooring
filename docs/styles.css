@@ -157,3 +157,6 @@ body[data-page="home"] .reference-footer-inner{max-width:none;grid-template-colu
  .reference-note{justify-self:end}
 }
 @media(min-width:901px) and (max-width:1100px){body[data-page="home"] .reference-footer-inner{column-gap:14px}.reference-label{font-size:12px;letter-spacing:.025em}}
+/* Full-bleed hero on wide desktops, without the cream side gutters. */
+body[data-page="home"] .hero{max-width:none;width:100%;margin-inline:0}
+@media(min-width:1600px){body[data-page="home"] .hero-copy{padding-left:max(60px,calc((100vw - 1440px)/2))}}
