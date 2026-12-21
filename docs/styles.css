@@ -197,3 +197,39 @@ body[data-page="home"] .header nav .button,
 /* More readable footer craftsmanship note; preserve its serif italic styling. */
 .reference-note{font-size:17px;line-height:1.5}
 @media(max-width:1100px){.reference-note{font-size:15px}}
+/* Responsive footer: compact spacing without shrinking the service lettering. */
+body[data-page="home"] .reference-footer-inner {
+  grid-template-columns: max-content minmax(20px,1fr) auto minmax(20px,1fr) max-content;
+  gap: 0;
+  min-height: 100px;
+  padding: 24px clamp(16px,2vw,38px);
+}
+.reference-footer-inner > * { grid-column: auto; grid-row: auto; }
+.reference-name { justify-self: start; text-align: left; }
+.reference-divider { justify-self: center; }
+.reference-label { font-size: clamp(14px,1.45vw,28px); white-space: nowrap; }
+.reference-note { justify-self: end; text-align: right; padding: 0; }
+@media (max-width: 1199px) {
+  body[data-page="home"] .reference-footer-inner { grid-template-columns: max-content 28px minmax(0,1fr) 28px max-content; padding-block: 20px; min-height: 90px; }
+  .reference-label { white-space: normal; text-wrap: balance; line-height: 1.6; font-size: 16px; letter-spacing: .025em; }
+  .reference-name { font-size: 22px; }
+  .reference-note { font-size: 15px; }
+}
+@media (max-width: 700px) {
+  body[data-page="home"] .reference-footer-inner { grid-template-columns: 1fr 1fr; gap: 16px 12px; padding: 20px 18px; }
+  .reference-name { grid-column: 1; grid-row: 1; font-size: 21px; }
+  .reference-note { grid-column: 2; grid-row: 1; font-size: 15px; justify-self: end; text-align: right; }
+  .reference-label { grid-column: 1 / -1; grid-row: 2; font-size: 15px; line-height: 1.5; border-top: 1px solid var(--gold); padding-top: 12px; }
+  .reference-divider { display: none; }
+}
+@media (max-width: 380px) {
+  body[data-page="home"] .hero h1 { font-size: 52px; }
+  body[data-page="home"] .hero-copy { padding-inline: 20px; }
+}
+/* Use the compact menu before tablet navigation starts wrapping. */
+@media (min-width: 761px) and (max-width: 900px) {
+  .menu-toggle { display: block; color: var(--gold); background: #050505; border: 1px solid #d5b17766; padding: 10px 14px; font-size: 14px; }
+  .menu-toggle span { margin-left: 10px; }
+  .header nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #050505; padding: 22px; flex-direction: column; align-items: stretch; gap: 7px; border-bottom: 1px solid var(--gold-mid); }
+  .header nav.open { display: flex; }
+}
