@@ -129,3 +129,12 @@ body[data-page="home"] .reference-footer-inner{display:grid;grid-template-column
 .reference-label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;line-height:1.5;white-space:normal}
 .reference-label>span{display:block}
 @media(max-width:600px){.reference-label{font-size:10px;letter-spacing:.08em;gap:5px}}
+/* Neutral black with restrained marble across the three dark content sections. */
+body[data-page="home"] .hero,
+body[data-page="home"] #about,
+body[data-page="home"] .process{background:#050505;position:relative;isolation:isolate}
+body[data-page="home"] .hero:before,
+body[data-page="home"] #about:before,
+body[data-page="home"] .process:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--marble-image,url('assets/marble.png')) center/cover;filter:grayscale(1);opacity:.16}
+body[data-page="home"] .hero-photo:before{background:linear-gradient(90deg,#050505,transparent 25%)}
+@media(max-width:760px){body[data-page="home"] .hero-photo:before{background:linear-gradient(180deg,#050505,transparent 25%)}}
