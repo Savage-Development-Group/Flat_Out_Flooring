@@ -149,3 +149,11 @@ body[data-page="home"] .reference-footer-inner{max-width:none;grid-template-colu
 @media(max-width:1100px){body[data-page="home"] .reference-footer-inner{grid-template-columns:115px 1px minmax(0,1fr) 1px 115px;gap:12px;padding-inline:20px}.reference-label{font-size:clamp(12px,1.4vw,15px);letter-spacing:0}}
 @media(max-width:900px){body[data-page="home"] .reference-footer-inner{grid-template-columns:1px minmax(0,1fr) 1px;gap:16px;padding:26px 24px}.reference-name{grid-column:2;grid-row:1;text-align:center}.reference-divider{grid-column:1;grid-row:2}.reference-label{grid-column:2;grid-row:2;font-size:clamp(10px,2.1vw,18px);letter-spacing:0}.reference-divider-end{display:block;grid-column:3;grid-row:2}.reference-note{grid-column:2;grid-row:3;border:0;padding:0;width:auto;text-align:center;justify-self:center}}
 .process-icon svg{display:block;width:36px;height:36px}
+/* Frame the service words themselves, keeping the outside footer items at the edges. */
+@media(min-width:901px){
+ body[data-page="home"] .reference-footer-inner{grid-template-columns:minmax(125px,1fr) 1px auto 1px minmax(125px,1fr);column-gap:22px}
+ .reference-label{font-size:clamp(13px,1.3vw,20px);letter-spacing:clamp(.01em,.12vw,.12em);white-space:nowrap}
+ .reference-name{justify-self:start}
+ .reference-note{justify-self:end}
+}
+@media(min-width:901px) and (max-width:1100px){body[data-page="home"] .reference-footer-inner{column-gap:14px}.reference-label{font-size:12px;letter-spacing:.025em}}
