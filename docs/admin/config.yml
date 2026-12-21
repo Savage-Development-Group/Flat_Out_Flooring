@@ -232,6 +232,57 @@
               ]
             }
           ]
+        },
+        {
+          "name": "reviews",
+          "label": "Customer reviews",
+          "file": "docs/content/reviews.json",
+          "fields": [
+            {
+              "name": "title",
+              "label": "Section heading",
+              "widget": "text"
+            },
+            {
+              "name": "eyebrow",
+              "label": "Small heading",
+              "widget": "string"
+            },
+            {
+              "name": "showPreview",
+              "label": "Show sample layout when there are no reviews",
+              "widget": "boolean",
+              "default": false,
+              "hint": "Samples are clearly labeled on the website. Turn off to hide the section until real reviews are added."
+            },
+            {
+              "name": "reviews",
+              "label": "Customer reviews",
+              "widget": "list",
+              "required": false,
+              "collapsed": true,
+              "summary": "{{fields.name}} \u2014 {{fields.project}}",
+              "hint": "Add genuine customer quotes with permission. Drag to reorder. The website rotates through these automatically.",
+              "fields": [
+                {
+                  "name": "quote",
+                  "label": "Review text",
+                  "widget": "text"
+                },
+                {
+                  "name": "name",
+                  "label": "Customer display name",
+                  "widget": "string"
+                },
+                {
+                  "name": "project",
+                  "label": "Job type or location (optional)",
+                  "widget": "string",
+                  "required": false
+                }
+              ]
+            }
+          ]
         }
       ]
     },
