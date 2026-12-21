@@ -125,3 +125,7 @@ body[data-page="home"] .reference-footer-inner{display:grid;grid-template-column
 @media(max-width:600px){body[data-page="home"] .reference-footer-inner{display:grid;grid-template-columns:auto 1px 1fr;gap:18px}.reference-divider-end{display:none}.reference-note{grid-column:1/-1;justify-self:center;text-align:center;border-top:1px solid var(--gold-mid);padding-top:14px;width:100%}.reference-label{white-space:normal}}
 /* Compact header CTA, independent of the larger section buttons. */
 .header nav .button,body[data-page="home"] .header nav .button{padding:10px 18px}
+/* Two balanced lines for the five core services. */
+.reference-label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;line-height:1.5;white-space:normal}
+.reference-label>span{display:block}
+@media(max-width:600px){.reference-label{font-size:10px;letter-spacing:.08em;gap:5px}}
