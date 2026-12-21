@@ -16,7 +16,6 @@
     if (!reviews.length) return;
     section.querySelector('h2').textContent = content.title || 'What your neighbors say about us.';
     section.querySelector('.eyebrow').textContent = content.eyebrow || 'Good work. Kind words.';
-    section.querySelector('.reviews-notice').hidden = !preview;
     const slides = section.querySelector('#review-slides');
     const create = (tag, className, text) => {
       const element = document.createElement(tag);
