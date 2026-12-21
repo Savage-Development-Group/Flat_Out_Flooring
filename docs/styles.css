@@ -166,3 +166,11 @@ body[data-page="home"] .hero{max-width:none;width:100%;margin-inline:0}
  .reference-divider{justify-self:center}
  .reference-label{font-size:clamp(17px,1.45vw,28px);letter-spacing:.075em}
 }
+/* Crisp navigation and footer typography. */
+.header nav,.header nav .button,.menu-toggle{font-family:'Arial', 'Helvetica Neue',sans-serif;font-weight:700;letter-spacing:.065em}
+body[data-page="home"] .header nav .button{letter-spacing:.025em}
+.reference-name{font-family:'Arial','Helvetica Neue',sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1}
+.reference-label{font-family:'Arial','Helvetica Neue',sans-serif;font-weight:700;letter-spacing:.085em}
+.reference-note{font-family:'Arial','Helvetica Neue',sans-serif;font-style:normal;font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.025em}
+.footer-brand,.footer-inner nav,.footer-email,.footer-bottom{font-family:'Arial','Helvetica Neue',sans-serif}
+@media(max-width:1100px){.reference-label{letter-spacing:.025em}}
