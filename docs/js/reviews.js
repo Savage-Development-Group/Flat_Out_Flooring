@@ -41,7 +41,6 @@
     section.hidden = false;
     if (reviews.length < 2) return;
     section.querySelector('.review-controls').hidden = false;
-    const pause = section.querySelector('#review-pause');
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     let index = 0, timer, paused = reducedMotion.matches, hovered = false, focused = false, visible = false;
     const show = next => {
@@ -51,13 +50,11 @@
     };
     const schedule = () => {
       clearInterval(timer);
-      pause.textContent = paused ? 'Play rotation' : 'Pause rotation';
       slides.setAttribute('aria-live', paused || focused ? 'polite' : 'off');
       if (!paused && !hovered && !focused && visible && !document.hidden) timer = setInterval(() => show(index + 1), 7000);
     };
     section.querySelector('#review-prev').onclick = () => { show(index - 1); schedule(); };
     section.querySelector('#review-next').onclick = () => { show(index + 1); schedule(); };
-    pause.onclick = () => { paused = !paused; schedule(); };
     section.addEventListener('mouseenter', () => { hovered = true; schedule(); });
     section.addEventListener('mouseleave', () => { hovered = false; schedule(); });
     section.addEventListener('focusin', () => { focused = true; schedule(); });
