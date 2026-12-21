@@ -194,3 +194,6 @@ body[data-page="home"] .header nav .button,
 .reference-name{letter-spacing:.025em}
 .reference-label{letter-spacing:.06em}
 @media(max-width:1100px){.reference-label{letter-spacing:.02em}}
+/* More readable footer craftsmanship note; preserve its serif italic styling. */
+.reference-note{font-size:17px;line-height:1.5}
+@media(max-width:1100px){.reference-note{font-size:15px}}
