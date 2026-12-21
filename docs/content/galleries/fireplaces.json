@@ -3,10 +3,43 @@
   "title": "Fireplaces",
   "description": "Explore fireplaces projects and ideas.",
   "cover": {
-    "image": "assets/hero.png",
-    "demoClass": "",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/fireplaces/fireplaces-001.webp",
+    "alt": "Stone feature wall with a linear fireplace",
+    "position": "center 75%",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Fireplaces \u00b7 Photo 01",
+      "image": "assets/gallery/fireplaces/fireplaces-001.webp",
+      "alt": "Stone feature wall with a linear fireplace",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Fireplaces \u00b7 Photo 02",
+      "image": "assets/gallery/fireplaces/fireplaces-002.webp",
+      "alt": "Fireplaces project photo 02",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Fireplaces \u00b7 Photo 03",
+      "image": "assets/gallery/fireplaces/fireplaces-003.webp",
+      "alt": "Fireplaces project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Fireplaces \u00b7 Photo 04",
+      "image": "assets/gallery/fireplaces/fireplaces-004.webp",
+      "alt": "Fireplaces project photo 04",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

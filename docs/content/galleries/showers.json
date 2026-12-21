@@ -3,10 +3,331 @@
   "title": "Showers",
   "description": "Explore showers projects and ideas.",
   "cover": {
-    "image": "",
-    "demoClass": "shower-photo",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/showers/showers-023.webp",
+    "alt": "Marble-look shower tile beside a freestanding bathtub",
+    "position": "center",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Showers \u00b7 Photo 23",
+      "image": "assets/gallery/showers/showers-023.webp",
+      "alt": "Marble-look shower tile beside a freestanding bathtub",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 01",
+      "image": "assets/gallery/showers/showers-001.webp",
+      "alt": "Showers project photo 01",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 02",
+      "image": "assets/gallery/showers/showers-002.webp",
+      "alt": "Showers project photo 02",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 03",
+      "image": "assets/gallery/showers/showers-003.webp",
+      "alt": "Showers project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 04",
+      "image": "assets/gallery/showers/showers-004.webp",
+      "alt": "Showers project photo 04",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 05",
+      "image": "assets/gallery/showers/showers-005.webp",
+      "alt": "Showers project photo 05",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 06",
+      "image": "assets/gallery/showers/showers-006.webp",
+      "alt": "Showers project photo 06",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 07",
+      "image": "assets/gallery/showers/showers-007.webp",
+      "alt": "Showers project photo 07",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 08",
+      "image": "assets/gallery/showers/showers-008.webp",
+      "alt": "Showers project photo 08",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 09",
+      "image": "assets/gallery/showers/showers-009.webp",
+      "alt": "Showers project photo 09",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 10",
+      "image": "assets/gallery/showers/showers-010.webp",
+      "alt": "Showers project photo 10",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 11",
+      "image": "assets/gallery/showers/showers-011.webp",
+      "alt": "Showers project photo 11",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 12",
+      "image": "assets/gallery/showers/showers-012.webp",
+      "alt": "Showers project photo 12",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 13",
+      "image": "assets/gallery/showers/showers-013.webp",
+      "alt": "Showers project photo 13",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 14",
+      "image": "assets/gallery/showers/showers-014.webp",
+      "alt": "Showers project photo 14",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 15",
+      "image": "assets/gallery/showers/showers-015.webp",
+      "alt": "Showers project photo 15",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 16",
+      "image": "assets/gallery/showers/showers-016.webp",
+      "alt": "Showers project photo 16",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 17",
+      "image": "assets/gallery/showers/showers-017.webp",
+      "alt": "Showers project photo 17",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 18",
+      "image": "assets/gallery/showers/showers-018.webp",
+      "alt": "Showers project photo 18",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 19",
+      "image": "assets/gallery/showers/showers-019.webp",
+      "alt": "Showers project photo 19",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 20",
+      "image": "assets/gallery/showers/showers-020.webp",
+      "alt": "Showers project photo 20",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 21",
+      "image": "assets/gallery/showers/showers-021.webp",
+      "alt": "Showers project photo 21",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 22",
+      "image": "assets/gallery/showers/showers-022.webp",
+      "alt": "Showers project photo 22",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 24",
+      "image": "assets/gallery/showers/showers-024.webp",
+      "alt": "Showers project photo 24",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 25",
+      "image": "assets/gallery/showers/showers-025.webp",
+      "alt": "Showers project photo 25",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 26",
+      "image": "assets/gallery/showers/showers-026.webp",
+      "alt": "Showers project photo 26",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 27",
+      "image": "assets/gallery/showers/showers-027.webp",
+      "alt": "Showers project photo 27",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 28",
+      "image": "assets/gallery/showers/showers-028.webp",
+      "alt": "Showers project photo 28",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 29",
+      "image": "assets/gallery/showers/showers-029.webp",
+      "alt": "Showers project photo 29",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 30",
+      "image": "assets/gallery/showers/showers-030.webp",
+      "alt": "Showers project photo 30",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 31",
+      "image": "assets/gallery/showers/showers-031.webp",
+      "alt": "Showers project photo 31",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 32",
+      "image": "assets/gallery/showers/showers-032.webp",
+      "alt": "Showers project photo 32",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 33",
+      "image": "assets/gallery/showers/showers-033.webp",
+      "alt": "Showers project photo 33",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 34",
+      "image": "assets/gallery/showers/showers-034.webp",
+      "alt": "Showers project photo 34",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 35",
+      "image": "assets/gallery/showers/showers-035.webp",
+      "alt": "Showers project photo 35",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 36",
+      "image": "assets/gallery/showers/showers-036.webp",
+      "alt": "Showers project photo 36",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 37",
+      "image": "assets/gallery/showers/showers-037.webp",
+      "alt": "Showers project photo 37",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 38",
+      "image": "assets/gallery/showers/showers-038.webp",
+      "alt": "Showers project photo 38",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 39",
+      "image": "assets/gallery/showers/showers-039.webp",
+      "alt": "Showers project photo 39",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Showers \u00b7 Photo 40",
+      "image": "assets/gallery/showers/showers-040.webp",
+      "alt": "Showers project photo 40",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

@@ -3,10 +3,251 @@
   "title": "Tile Flooring",
   "description": "Explore tile flooring projects and ideas.",
   "cover": {
-    "image": "assets/hero.png",
-    "demoClass": "",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/tile-flooring/tile-flooring-005.webp",
+    "alt": "Light rectangular floor tiles in a finished bathroom",
+    "position": "center bottom",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Tile Flooring \u00b7 Photo 05",
+      "image": "assets/gallery/tile-flooring/tile-flooring-005.webp",
+      "alt": "Light rectangular floor tiles in a finished bathroom",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 22",
+      "image": "assets/gallery/tile-flooring/tile-flooring-022.webp",
+      "alt": "Large light-colored floor tiles in a kitchen",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 01",
+      "image": "assets/gallery/tile-flooring/tile-flooring-001.webp",
+      "alt": "Tile Flooring project photo 01",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 02",
+      "image": "assets/gallery/tile-flooring/tile-flooring-002.webp",
+      "alt": "Tile Flooring project photo 02",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 03",
+      "image": "assets/gallery/tile-flooring/tile-flooring-003.webp",
+      "alt": "Tile Flooring project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 04",
+      "image": "assets/gallery/tile-flooring/tile-flooring-004.webp",
+      "alt": "Tile Flooring project photo 04",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 06",
+      "image": "assets/gallery/tile-flooring/tile-flooring-006.webp",
+      "alt": "Tile Flooring project photo 06",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 07",
+      "image": "assets/gallery/tile-flooring/tile-flooring-007.webp",
+      "alt": "Tile Flooring project photo 07",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 08",
+      "image": "assets/gallery/tile-flooring/tile-flooring-008.webp",
+      "alt": "Tile Flooring project photo 08",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 09",
+      "image": "assets/gallery/tile-flooring/tile-flooring-009.webp",
+      "alt": "Tile Flooring project photo 09",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 10",
+      "image": "assets/gallery/tile-flooring/tile-flooring-010.webp",
+      "alt": "Tile Flooring project photo 10",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 11",
+      "image": "assets/gallery/tile-flooring/tile-flooring-011.webp",
+      "alt": "Tile Flooring project photo 11",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 12",
+      "image": "assets/gallery/tile-flooring/tile-flooring-012.webp",
+      "alt": "Tile Flooring project photo 12",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 13",
+      "image": "assets/gallery/tile-flooring/tile-flooring-013.webp",
+      "alt": "Tile Flooring project photo 13",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 14",
+      "image": "assets/gallery/tile-flooring/tile-flooring-014.webp",
+      "alt": "Tile Flooring project photo 14",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 15",
+      "image": "assets/gallery/tile-flooring/tile-flooring-015.webp",
+      "alt": "Tile Flooring project photo 15",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 16",
+      "image": "assets/gallery/tile-flooring/tile-flooring-016.webp",
+      "alt": "Tile Flooring project photo 16",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 17",
+      "image": "assets/gallery/tile-flooring/tile-flooring-017.webp",
+      "alt": "Tile Flooring project photo 17",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 18",
+      "image": "assets/gallery/tile-flooring/tile-flooring-018.webp",
+      "alt": "Tile Flooring project photo 18",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 19",
+      "image": "assets/gallery/tile-flooring/tile-flooring-019.webp",
+      "alt": "Tile Flooring project photo 19",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 20",
+      "image": "assets/gallery/tile-flooring/tile-flooring-020.webp",
+      "alt": "Tile Flooring project photo 20",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 21",
+      "image": "assets/gallery/tile-flooring/tile-flooring-021.webp",
+      "alt": "Tile Flooring project photo 21",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 23",
+      "image": "assets/gallery/tile-flooring/tile-flooring-023.webp",
+      "alt": "Tile Flooring project photo 23",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 24",
+      "image": "assets/gallery/tile-flooring/tile-flooring-024.webp",
+      "alt": "Tile Flooring project photo 24",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 25",
+      "image": "assets/gallery/tile-flooring/tile-flooring-025.webp",
+      "alt": "Tile Flooring project photo 25",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 26",
+      "image": "assets/gallery/tile-flooring/tile-flooring-026.webp",
+      "alt": "Tile Flooring project photo 26",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 27",
+      "image": "assets/gallery/tile-flooring/tile-flooring-027.webp",
+      "alt": "Tile Flooring project photo 27",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 28",
+      "image": "assets/gallery/tile-flooring/tile-flooring-028.webp",
+      "alt": "Tile Flooring project photo 28",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 29",
+      "image": "assets/gallery/tile-flooring/tile-flooring-029.webp",
+      "alt": "Tile Flooring project photo 29",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Tile Flooring \u00b7 Photo 30",
+      "image": "assets/gallery/tile-flooring/tile-flooring-030.webp",
+      "alt": "Tile Flooring project photo 30",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

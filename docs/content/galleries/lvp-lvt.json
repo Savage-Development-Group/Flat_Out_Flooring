@@ -3,10 +3,219 @@
   "title": "LVP/LVT Flooring",
   "description": "Explore lvp/lvt flooring projects and ideas.",
   "cover": {
-    "image": "assets/hero.png",
-    "demoClass": "",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
+    "alt": "Wood-look flooring in an open living and kitchen area",
+    "position": "center",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 02",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
+      "alt": "Wood-look flooring in an open living and kitchen area",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 01",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-001.webp",
+      "alt": "LVP/LVT Flooring project photo 01",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 03",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-003.webp",
+      "alt": "LVP/LVT Flooring project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 04",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-004.webp",
+      "alt": "LVP/LVT Flooring project photo 04",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 05",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-005.webp",
+      "alt": "LVP/LVT Flooring project photo 05",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 06",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-006.webp",
+      "alt": "LVP/LVT Flooring project photo 06",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 07",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-007.webp",
+      "alt": "LVP/LVT Flooring project photo 07",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 08",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-008.webp",
+      "alt": "LVP/LVT Flooring project photo 08",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 09",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-009.webp",
+      "alt": "LVP/LVT Flooring project photo 09",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 10",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-010.webp",
+      "alt": "LVP/LVT Flooring project photo 10",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 11",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-011.webp",
+      "alt": "LVP/LVT Flooring project photo 11",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 12",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-012.webp",
+      "alt": "LVP/LVT Flooring project photo 12",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 13",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-013.webp",
+      "alt": "LVP/LVT Flooring project photo 13",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 14",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-014.webp",
+      "alt": "LVP/LVT Flooring project photo 14",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 15",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-015.webp",
+      "alt": "LVP/LVT Flooring project photo 15",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 16",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-016.webp",
+      "alt": "LVP/LVT Flooring project photo 16",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 17",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-017.webp",
+      "alt": "LVP/LVT Flooring project photo 17",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 18",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-018.webp",
+      "alt": "LVP/LVT Flooring project photo 18",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 19",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-019.webp",
+      "alt": "LVP/LVT Flooring project photo 19",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 20",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-020.webp",
+      "alt": "LVP/LVT Flooring project photo 20",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 21",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-021.webp",
+      "alt": "LVP/LVT Flooring project photo 21",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 22",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-022.webp",
+      "alt": "LVP/LVT Flooring project photo 22",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 23",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-023.webp",
+      "alt": "LVP/LVT Flooring project photo 23",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 24",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-024.webp",
+      "alt": "LVP/LVT Flooring project photo 24",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 25",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-025.webp",
+      "alt": "LVP/LVT Flooring project photo 25",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "LVP/LVT Flooring \u00b7 Photo 26",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-026.webp",
+      "alt": "LVP/LVT Flooring project photo 26",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

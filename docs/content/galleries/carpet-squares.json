@@ -3,10 +3,35 @@
   "title": "Carpet Squares",
   "description": "Explore carpet squares projects and ideas.",
   "cover": {
-    "image": "assets/hero.png",
-    "demoClass": "",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/carpet-squares/carpet-squares-002.webp",
+    "alt": "Patterned carpet squares in a commercial workspace",
+    "position": "center",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Carpet Squares \u00b7 Photo 02",
+      "image": "assets/gallery/carpet-squares/carpet-squares-002.webp",
+      "alt": "Patterned carpet squares in a commercial workspace",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Carpet Squares \u00b7 Photo 01",
+      "image": "assets/gallery/carpet-squares/carpet-squares-001.webp",
+      "alt": "Carpet Squares project photo 01",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Carpet Squares \u00b7 Photo 03",
+      "image": "assets/gallery/carpet-squares/carpet-squares-003.webp",
+      "alt": "Carpet Squares project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

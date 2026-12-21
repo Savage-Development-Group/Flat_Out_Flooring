@@ -3,10 +3,35 @@
   "title": "Staircases",
   "description": "Explore staircases projects and ideas.",
   "cover": {
-    "image": "assets/hero.png",
-    "demoClass": "",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/staircases/staircases-002.webp",
+    "alt": "Wood-look stair treads with a wood railing",
+    "position": "center 65%",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Staircases \u00b7 Photo 02",
+      "image": "assets/gallery/staircases/staircases-002.webp",
+      "alt": "Wood-look stair treads with a wood railing",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Staircases \u00b7 Photo 01",
+      "image": "assets/gallery/staircases/staircases-001.webp",
+      "alt": "Staircases project photo 01",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Staircases \u00b7 Photo 03",
+      "image": "assets/gallery/staircases/staircases-003.webp",
+      "alt": "Staircases project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

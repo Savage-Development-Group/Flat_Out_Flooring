@@ -3,10 +3,323 @@
   "title": "Backsplashes",
   "description": "Explore backsplashes projects and ideas.",
   "cover": {
-    "image": "",
-    "demoClass": "backsplash-photo",
-    "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-    "position": "center"
+    "image": "assets/gallery/backsplashes/backsplashes-019.webp",
+    "alt": "Herringbone tile accent above a kitchen cooktop",
+    "position": "center",
+    "demoClass": ""
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Backsplashes \u00b7 Photo 19",
+      "image": "assets/gallery/backsplashes/backsplashes-019.webp",
+      "alt": "Herringbone tile accent above a kitchen cooktop",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 01",
+      "image": "assets/gallery/backsplashes/backsplashes-001.webp",
+      "alt": "Backsplashes project photo 01",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 02",
+      "image": "assets/gallery/backsplashes/backsplashes-002.webp",
+      "alt": "Backsplashes project photo 02",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 03",
+      "image": "assets/gallery/backsplashes/backsplashes-003.webp",
+      "alt": "Backsplashes project photo 03",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 04",
+      "image": "assets/gallery/backsplashes/backsplashes-004.webp",
+      "alt": "Backsplashes project photo 04",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 05",
+      "image": "assets/gallery/backsplashes/backsplashes-005.webp",
+      "alt": "Backsplashes project photo 05",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 06",
+      "image": "assets/gallery/backsplashes/backsplashes-006.webp",
+      "alt": "Backsplashes project photo 06",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 07",
+      "image": "assets/gallery/backsplashes/backsplashes-007.webp",
+      "alt": "Backsplashes project photo 07",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 08",
+      "image": "assets/gallery/backsplashes/backsplashes-008.webp",
+      "alt": "Backsplashes project photo 08",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 09",
+      "image": "assets/gallery/backsplashes/backsplashes-009.webp",
+      "alt": "Backsplashes project photo 09",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 10",
+      "image": "assets/gallery/backsplashes/backsplashes-010.webp",
+      "alt": "Backsplashes project photo 10",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 11",
+      "image": "assets/gallery/backsplashes/backsplashes-011.webp",
+      "alt": "Backsplashes project photo 11",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 12",
+      "image": "assets/gallery/backsplashes/backsplashes-012.webp",
+      "alt": "Backsplashes project photo 12",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 13",
+      "image": "assets/gallery/backsplashes/backsplashes-013.webp",
+      "alt": "Backsplashes project photo 13",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 14",
+      "image": "assets/gallery/backsplashes/backsplashes-014.webp",
+      "alt": "Backsplashes project photo 14",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 15",
+      "image": "assets/gallery/backsplashes/backsplashes-015.webp",
+      "alt": "Backsplashes project photo 15",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 16",
+      "image": "assets/gallery/backsplashes/backsplashes-016.webp",
+      "alt": "Backsplashes project photo 16",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 17",
+      "image": "assets/gallery/backsplashes/backsplashes-017.webp",
+      "alt": "Backsplashes project photo 17",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 18",
+      "image": "assets/gallery/backsplashes/backsplashes-018.webp",
+      "alt": "Backsplashes project photo 18",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 20",
+      "image": "assets/gallery/backsplashes/backsplashes-020.webp",
+      "alt": "Backsplashes project photo 20",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 21",
+      "image": "assets/gallery/backsplashes/backsplashes-021.webp",
+      "alt": "Backsplashes project photo 21",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 22",
+      "image": "assets/gallery/backsplashes/backsplashes-022.webp",
+      "alt": "Backsplashes project photo 22",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 23",
+      "image": "assets/gallery/backsplashes/backsplashes-023.webp",
+      "alt": "Backsplashes project photo 23",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 24",
+      "image": "assets/gallery/backsplashes/backsplashes-024.webp",
+      "alt": "Backsplashes project photo 24",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 25",
+      "image": "assets/gallery/backsplashes/backsplashes-025.webp",
+      "alt": "Backsplashes project photo 25",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 26",
+      "image": "assets/gallery/backsplashes/backsplashes-026.webp",
+      "alt": "Backsplashes project photo 26",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 27",
+      "image": "assets/gallery/backsplashes/backsplashes-027.webp",
+      "alt": "Backsplashes project photo 27",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 28",
+      "image": "assets/gallery/backsplashes/backsplashes-028.webp",
+      "alt": "Backsplashes project photo 28",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 29",
+      "image": "assets/gallery/backsplashes/backsplashes-029.webp",
+      "alt": "Backsplashes project photo 29",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 30",
+      "image": "assets/gallery/backsplashes/backsplashes-030.webp",
+      "alt": "Backsplashes project photo 30",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 31",
+      "image": "assets/gallery/backsplashes/backsplashes-031.webp",
+      "alt": "Backsplashes project photo 31",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 32",
+      "image": "assets/gallery/backsplashes/backsplashes-032.webp",
+      "alt": "Backsplashes project photo 32",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 33",
+      "image": "assets/gallery/backsplashes/backsplashes-033.webp",
+      "alt": "Backsplashes project photo 33",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 34",
+      "image": "assets/gallery/backsplashes/backsplashes-034.webp",
+      "alt": "Backsplashes project photo 34",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 35",
+      "image": "assets/gallery/backsplashes/backsplashes-035.webp",
+      "alt": "Backsplashes project photo 35",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 36",
+      "image": "assets/gallery/backsplashes/backsplashes-036.webp",
+      "alt": "Backsplashes project photo 36",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 37",
+      "image": "assets/gallery/backsplashes/backsplashes-037.webp",
+      "alt": "Backsplashes project photo 37",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 38",
+      "image": "assets/gallery/backsplashes/backsplashes-038.webp",
+      "alt": "Backsplashes project photo 38",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    },
+    {
+      "title": "Backsplashes \u00b7 Photo 39",
+      "image": "assets/gallery/backsplashes/backsplashes-039.webp",
+      "alt": "Backsplashes project photo 39",
+      "position": "center",
+      "demoClass": "",
+      "description": ""
+    }
+  ]
 }

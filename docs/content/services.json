@@ -15,9 +15,9 @@
         "carpet-squares",
         "tile-flooring"
       ],
-      "image": "assets/hero.png",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
       "demoClass": "",
-      "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+      "alt": "Flooring project photo",
       "position": "center"
     },
     {
@@ -33,9 +33,9 @@
       "categories": [
         "showers"
       ],
-      "image": "",
-      "demoClass": "shower-photo",
-      "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+      "image": "assets/gallery/showers/showers-023.webp",
+      "demoClass": "",
+      "alt": "Showers project photo",
       "position": "center"
     },
     {
@@ -51,9 +51,9 @@
       "categories": [
         "backsplashes"
       ],
-      "image": "",
-      "demoClass": "backsplash-photo",
-      "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
+      "image": "assets/gallery/backsplashes/backsplashes-019.webp",
+      "demoClass": "",
+      "alt": "Backsplashes project photo",
       "position": "center"
     },
     {
@@ -69,10 +69,10 @@
       "categories": [
         "staircases"
       ],
-      "image": "assets/hero.png",
+      "image": "assets/gallery/staircases/staircases-002.webp",
       "demoClass": "",
-      "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-      "position": "center"
+      "alt": "Staircases project photo",
+      "position": "center 65%"
     },
     {
       "id": "fireplaces",
@@ -87,10 +87,10 @@
       "categories": [
         "fireplaces"
       ],
-      "image": "assets/hero.png",
+      "image": "assets/gallery/fireplaces/fireplaces-001.webp",
       "demoClass": "",
-      "alt": "Illustrative design inspiration \u2014 actual project photos coming soon",
-      "position": "center"
+      "alt": "Fireplaces project photo",
+      "position": "center 75%"
     }
   ]
 }

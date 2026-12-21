@@ -2,8 +2,8 @@
   "heroEyebrow": "Local craftsmanship. Personal care.",
   "heroTitle": "Your home.\nOur full\nattention.",
   "heroDescription": "Flooring, showers and tilework,\nwith care from start to finish.",
-  "heroImage": "assets/hero.png",
-  "heroAlt": "Illustrative warm living room with oak flooring",
+  "heroImage": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
+  "heroAlt": "Wood-look flooring in an open living space",
   "servicesEyebrow": "Made for the way you live",
   "servicesTitle": "Thoughtful work.\nBeautifully lived-in spaces.",
   "workEyebrow": "Explore by job type",
@@ -32,5 +32,5 @@
   "phone": "(262) 719-0348",
   "logo": "assets/brand-original.jpg",
   "marble": "assets/marble.png",
-  "imageNotice": "Concept imagery shown for inspiration; actual project photography is coming soon."
+  "imageNotice": "Browse our project photos by job type."
 }
