@@ -268,3 +268,7 @@ body[data-page="home"] .reviews { background: #fffdf9; padding-block: clamp(54px
   @keyframes review-reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 }
 body[data-page="home"] .reviews { max-width: none; width: 100%; }
+
+/* Compact photo-only gallery rows; category covers keep their titles. */
+.full-gallery.photo-gallery { row-gap: 16px; }
+@media (max-width: 600px) { .full-gallery.photo-gallery { row-gap: 12px; } }
