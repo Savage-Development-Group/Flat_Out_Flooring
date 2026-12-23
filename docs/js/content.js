@@ -1,5 +1,8 @@
-// Public content only. Later a CMS can write this data as JSON.
-// Each photo can use src + position instead of demoClass; images stay in assets/gallery/.
+/**
+ * Legacy design-prototype data; no current page loads this file.
+ * Do not edit this manifest to update the live gallery. Use docs/content/galleries/
+ * through Decap, or edit the JSON files directly. Retained for historical reference.
+ */
 window.FOF_CONTENT = {
   categories: ['All', 'Flooring', 'Showers & Tile', 'Backsplashes'],
   projects: [

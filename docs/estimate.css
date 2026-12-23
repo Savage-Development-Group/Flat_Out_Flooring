@@ -1,3 +1,8 @@
+/*
+ * Loaded after styles.css on all public pages. Scope dialog styles to
+ * .estimate-modal so the gallery photo viewer keeps its own presentation.
+ * Native dialog supplies modal behavior; the scrollable body fits short screens.
+ */
 body.estimate-open {
   overflow: hidden;
 }
@@ -130,6 +135,7 @@ body.estimate-open {
   opacity: 0.65;
   cursor: wait;
 }
+/* The honeypot must stay out of visual layout and keyboard navigation. Hidden success/form states share this rule. */
 .estimate-trap,
 .estimate-modal [hidden] {
   display: none !important;

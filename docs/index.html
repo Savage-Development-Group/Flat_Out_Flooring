@@ -12,6 +12,7 @@
     <title>Flatout Flooring | Care in every detail</title>
     <link rel="stylesheet" href="styles.css" />
 
+    <!-- Shared scripts rely on body[data-page] and the IDs below. Keep asset paths relative for GitHub Pages. -->
     <script defer src="js/app.js"></script>
     <script defer src="js/estimate.js"></script>
     <link rel="stylesheet" href="estimate.css" />
@@ -21,6 +22,7 @@
   <body data-page="home">
     <a class="skip" href="#main">Skip to content</a>
 
+    <!-- Header markup is duplicated across public pages; update all three when changing navigation. -->
     <header class="header">
       <div class="header-inner">
         <a class="brand" href="#" aria-label="Flatout Flooring home">
@@ -220,6 +222,7 @@
       </section>
     </main>
 
+    <!-- Homepage footer: social destinations are maintained here; the email icon is independent of estimate delivery. -->
     <footer class="reference-footer">
       <div class="reference-footer-inner">
         <a class="reference-name" href="#" aria-label="Flatout Flooring home"
@@ -282,6 +285,7 @@
       <span id="year" hidden>2026</span>
     </footer>
 
+    <!-- Shared photo dialog: app.js replaces its image and fills its accessible title on demand. -->
     <dialog id="viewer" aria-labelledby="viewer-title">
       <button id="close-viewer" aria-label="Close photo">Close ×</button>
       <div id="viewer-photo" class="viewer-photo" role="img"></div>

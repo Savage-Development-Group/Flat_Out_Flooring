@@ -1,3 +1,8 @@
+/**
+ * Homepage review carousel, populated from the Decap-managed reviews.json file.
+ * Keep quote text and attribution in content, not in the HTML template.
+ * Preview records are a fallback only when the real list is empty and showPreview is true.
+ */
 'use strict';
 (async function setupReviews() {
   const section = document.querySelector('#reviews');
@@ -35,6 +40,7 @@
     section.querySelector('h2').textContent = content.title || 'What your neighbors say about us.';
     section.querySelector('.eyebrow').textContent = content.eyebrow || 'Good work. Kind words.';
     const slides = section.querySelector('#review-slides');
+    // All review content is inserted as plain text; markup in a quote must not execute.
     const create = (tag, className, text) => {
       const element = document.createElement(tag);
       element.className = className;
@@ -58,6 +64,7 @@
     section.hidden = false;
     if (reviews.length < 2) return;
     section.querySelector('.review-controls').hidden = false;
+    // Rotation respects reduced motion and pauses during hover/focus or when the section/tab is hidden.
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     let index = 0,
       timer,
@@ -65,6 +72,7 @@
       hovered = false,
       focused = false,
       visible = false;
+    // CSS reserves space for every slide to prevent height jumps between short and long quotes.
     const show = (next) => {
       index = (next + reviews.length) % reviews.length;
       [...slides.children].forEach((slide, i) => {
@@ -73,6 +81,7 @@
       section.querySelector('#review-count').textContent =
         `${String(index + 1).padStart(2, '0')} / ${String(reviews.length).padStart(2, '0')}`;
     };
+    // Always clear the previous timer before reevaluating whether rotation should run.
     const schedule = () => {
       clearInterval(timer);
       slides.setAttribute('aria-live', paused || focused ? 'polite' : 'off');

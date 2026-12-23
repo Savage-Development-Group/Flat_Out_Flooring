@@ -1,3 +1,10 @@
+/*
+ * Shared site styles, followed by content-page and homepage-specific refinements.
+ * Cascade order is intentional: later rules override earlier design iterations.
+ * Before changing a selector, inspect later occurrences and media queries.
+ * Keep structural cleanup separate from visual changes and check all three pages.
+ */
+/* Brand tokens: prefer these variables over introducing new gold shades. */
 :root {
   --gold: #d5b177;
   --gold-mid: #b08b54;
@@ -322,6 +329,7 @@ h1 {
   color: var(--gold);
   border-color: var(--ink);
 }
+/* Base gallery layout; content-managed image ratios and responsive column overrides follow below. */
 .gallery {
   display: grid;
   grid-template-columns: 1fr 1fr;

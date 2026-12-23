@@ -59,6 +59,7 @@
         ><a href="../index.html">Back to the website</a></div
       ></main
     ><script>
+      // config.yml is JSON by design: keep its formatter override and JSON.parse compatibility.
       window.CMS_MANUAL_INIT = true;
       fetch('config.yml')
         .then((r) => r.json())
@@ -69,9 +70,11 @@
             return;
           }
           const s = document.createElement('script');
+          // Pin the editor version; validate login, media uploads and publishing before upgrading.
           s.src = 'https://cdn.jsdelivr.net/npm/decap-cms@3.17.0/dist/decap-cms.js';
           s.onload = () => {
             document.querySelector('#setup').remove();
+            // Pass the already-loaded config to prevent a second automatic configuration fetch.
             window.CMS.init({ config, load_config_file: false });
           };
           s.onerror = () => {

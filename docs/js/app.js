@@ -1,15 +1,23 @@
+/**
+ * Shared page controller for index.html, gallery.html and service.html.
+ * body[data-page] selects page-specific rendering. Public content comes from
+ * docs/content; keep those field names aligned with docs/admin/config.yml.
+ * Relative URLs are intentional: GitHub Pages serves this site under a repo path.
+ */
 'use strict';
 const $ = (s) => document.querySelector(s);
 const page = document.body.dataset.page;
 let data,
   selected = new URLSearchParams(location.search).get('category') || 'all',
   shown = 18;
+// Render CMS copy as text, not HTML; rich markup is not part of the content schema.
 const node = (tag, cls, text) => {
   const n = document.createElement(tag);
   if (cls) n.className = cls;
   if (text) n.textContent = text;
   return n;
 };
+// Accept supported same-origin image URLs. This is a rendering guard, not an upload validator.
 function safeImage(path) {
   if (!path) return '';
   const url = new URL(path, document.baseURI);
@@ -17,6 +25,7 @@ function safeImage(path) {
     ? url.href
     : '';
 }
+// Shared image frame: CSS controls crop size; each CMS position value controls the focal point.
 function photo(p, cls = 'gallery-photo') {
   const wrap = node('div', cls);
   const src = safeImage(p.image);
@@ -43,6 +52,7 @@ function setText(selector, value) {
     el.textContent = value;
   });
 }
+// Apply shared branding/contact fields on every page and homepage fields where selectors exist.
 function applyHome() {
   const h = data.home;
   const map = {
@@ -79,6 +89,7 @@ function applyHome() {
     document.documentElement.style.setProperty('--footer-logo', `url("${safeImage(h.logo)}")`);
   if (safeImage(h.marble))
     document.documentElement.style.setProperty('--marble-image', `url("${safeImage(h.marble)}")`);
+  // Footer social email is intentionally fixed in index.html; estimate routing is configured separately.
   document.querySelectorAll('a[href^="mailto:"]:not(.footer-social a)').forEach((a) => {
     a.href =
       'mailto:' + encodeURIComponent(h.email).replace('%40', '@') + '?subject=Project%20estimate';
@@ -90,6 +101,7 @@ function applyHome() {
   });
   setText('.image-disclaimer', h.imageNotice);
 }
+// Service IDs become URL parameters and must remain stable when editing marketing copy.
 function serviceCards() {
   const track = $('#service-track');
   if (!track) return;
@@ -128,6 +140,7 @@ function coverCard(c) {
   a.append(cap);
   return a;
 }
+// Native dialog provides modal focus handling; title remains available here even when grid captions are hidden.
 function openPhoto(p) {
   const v = $('#viewer'),
     old = $('#viewer-photo'),
@@ -139,6 +152,8 @@ function openPhoto(p) {
   v.showModal();
   document.body.classList.add('modal-open');
 }
+// Homepage filters and the full gallery's All view show category covers only.
+// Individual category pages render photos in batches of 18; this keeps the homepage compact.
 function renderGallery() {
   const g = $('#gallery');
   if (!g) return;
@@ -182,6 +197,7 @@ function renderGallery() {
     .querySelectorAll('#filters button')
     .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === selected)));
 }
+// Unknown category URLs fall back to All. Changing filters resets pagination and updates gallery URLs.
 function setupGallery() {
   if (!$('#filters')) return;
   if (selected !== 'all' && !data.categories.some((c) => c.id === selected)) selected = 'all';
@@ -209,6 +225,7 @@ function setupGallery() {
     };
   renderGallery();
 }
+// services[].categories references IDs from gallery.json, grouping three flooring categories under one service.
 function servicePage() {
   if (page !== 'service') return;
   const id = new URLSearchParams(location.search).get('service');
@@ -240,6 +257,7 @@ function servicePage() {
     if (c) $('#service-categories').append(coverCard(c));
   }
 }
+// Shared navigation and photo-viewer elements are required by all three public page templates.
 const menu = $('.menu-toggle'),
   nav = $('#navigation');
 menu.onclick = () => {
@@ -262,6 +280,8 @@ document.addEventListener('keydown', (e) => {
 $('#close-viewer').onclick = () => $('#viewer').close();
 $('#viewer').addEventListener('close', () => document.body.classList.remove('modal-open'));
 $('#year').textContent = new Date().getFullYear();
+// Load the category index first, then its independent CMS-managed files.
+// Render only after the complete content set is ready; surface failures without replacing the static page.
 (async () => {
   try {
     const [home, services, gallery] = await Promise.all(

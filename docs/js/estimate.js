@@ -1,8 +1,14 @@
+/**
+ * One estimate dialog per page, opened by any [data-estimate-trigger] element.
+ * Delivery uses FormSubmit; the public recipient is edited via content/estimate.json.
+ * No credentials belong in this file. See README.md for activation and handoff checks.
+ */
 (() => {
   'use strict';
   const dialog = document.createElement('dialog');
   dialog.className = 'estimate-modal';
   dialog.setAttribute('aria-labelledby', 'estimate-heading');
+  // This template is developer-owned markup only. Never interpolate CMS or user input into innerHTML.
   dialog.innerHTML = `
     <header class="estimate-heading"><p class="estimate-eyebrow">LET’S TALK ABOUT YOUR PROJECT</p><h2 id="estimate-heading">Request an estimate</h2><button type="button" class="estimate-close" aria-label="Close estimate form">×</button></header>
     <div class="estimate-body"><form id="estimate-form">
@@ -26,6 +32,7 @@
   const success = dialog.querySelector('.estimate-success');
   let busy = false;
   let opener;
+  // Delegation lets header, hero and lower-page buttons reuse the same form and submission state.
   document.addEventListener('click', (event) => {
     const trigger = event.target.closest('[data-estimate-trigger]');
     if (!trigger) return;
@@ -35,6 +42,7 @@
   });
   dialog.querySelector('.estimate-close').addEventListener('click', () => dialog.close());
   dialog.querySelector('.estimate-done').addEventListener('click', () => dialog.close());
+  // Keep unfinished inputs when closed; reset the success view after a completed request.
   dialog.addEventListener('close', () => {
     document.body.classList.remove('estimate-open');
     if (!busy && !success.hidden) {
@@ -48,12 +56,15 @@
     event.preventDefault();
     if (busy || !form.reportValidity()) return;
     const values = Object.fromEntries(new FormData(form));
+    // Honeypot complements provider-side spam filtering; client-side checks alone are not a security boundary.
     if (values._honey) return;
+    // Disable duplicate clicks while this request is pending; the provider does not receive an idempotency key.
     busy = true;
     submit.disabled = true;
     form.setAttribute('aria-busy', 'true');
     status.textContent = 'Sending your request…';
     submit.textContent = 'Sending…';
+    // Bound network waiting, but a timeout cannot prove the provider did not receive the request.
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 30000);
     try {
@@ -72,10 +83,12 @@
             ...values,
             _subject: 'Flatout Flooring — new estimate request',
             _template: 'table',
+            // Update this canonical form URL when moving to the owner's domain; recheck provider activation.
             _url: 'https://savage-development-group.github.io/Flat_Out_Flooring/',
           }),
         },
       );
+      // Success means provider acceptance, not verified inbox delivery. Recipient activation is a separate step.
       const result = await response.json();
       if (!response.ok || ![true, 'true'].includes(result.success))
         throw new Error('Submission not accepted');
@@ -84,6 +97,7 @@
       form.hidden = true;
       success.hidden = false;
       success.focus();
+      // Preserve inputs on failure and avoid automatic retries, which could send duplicate requests.
     } catch (error) {
       status.textContent =
         'We couldn’t confirm your request was sent. Your details are still here. Please try again, or contact us directly. If you already received a confirmation, avoid sending twice.';

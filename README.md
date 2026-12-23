@@ -1,68 +1,170 @@
-# Flatout Flooring — local Modern Craftsman website
+# Flatout Flooring website
 
-Plain HTML, CSS, JavaScript. No package installation, build step, backend, analytics, cookies, or secret keys. Site files are in `docs/`, ready for GitHub Pages branch publishing from `/docs`. All links/assets are relative so a repository subpath works.
+Static HTML, CSS and vanilla JavaScript, published from `main` → `/docs` with GitHub Pages.
+There is no application build step or self-hosted backend. Decap CMS with Turbo manages
+Git-backed content; FormSubmit handles estimate requests separately.
 
-## Preview
+- Repository: `Savage-Development-Group/Flat_Out_Flooring`
+- Preview site: https://savage-development-group.github.io/Flat_Out_Flooring/
+- Content editor: https://savage-development-group.github.io/Flat_Out_Flooring/admin/
 
-Run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` from this folder, then open http://127.0.0.1:8000. Stop with Ctrl+C.
+## Local development
 
-## Content and photography
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
 
-- `docs/index.html`: homepage copy, contact details, navigation, footer.
-- `docs/styles.css`: layout and theme. Gold colors are actual pixels from supplied logo: #D5B177 (light), #DEB87A (highlight), #B08B54 (mid).
-- `docs/assets/brand-original.jpg`: supplied artwork, used without redrawing the logo.
-- `docs/js/content.js`: gallery category and project entries. Add a project with `title`, `category`, `src`, `position`, `alt`, and `description`. The current `demoClass` images are temporary CSS windows into the approved concept; replace with standalone real photographs using `src`.
-- Add approved, resized, metadata-stripped photos to `docs/assets/gallery/`. Keep private originals outside `docs/` in ignored `originals/`. Use descriptive lowercase filenames, optimized WebP or JPEG, and useful alt descriptions.
-- Contact buttons open email/calling apps; there is no simulated form submission.
+Open http://127.0.0.1:8000. Serve over HTTP instead of opening HTML files directly:
+content is loaded with `fetch`. Local content edits appear after refreshing; CMS edits
+are GitHub commits and require pulling the latest changes into the local checkout.
 
-## Admin editing later
+## Source map
 
-A Git-backed CMS can manage project records, photos and homepage copy while GitHub Pages stays static. A CMS requires authenticated Git access through a properly configured OAuth service/provider; GitHub Pages cannot run that service. No fake admin login is included. When a provider is chosen, move editable copy and gallery records into CMS-supported JSON/YAML and configure authenticated collection editing. Never put OAuth secrets or GitHub tokens in browser code.
+| Location | Responsibility |
+| --- | --- |
+| `docs/index.html` | Homepage structure, section IDs, social links and footer |
+| `docs/gallery.html` | Category filters, photo grid and load-more control |
+| `docs/service.html` | Service details selected by the `service` URL parameter |
+| `docs/js/app.js` | Shared branding, content loading, services, galleries, navigation and photo viewer |
+| `docs/js/reviews.js` | Review rendering, arrows and visibility-aware rotation |
+| `docs/js/estimate.js` | Shared estimate modal, validation and email-service request |
+| `docs/styles.css` | Shared theme, page-specific refinements and responsive layouts |
+| `docs/estimate.css` | Estimate dialog styles, loaded after the main stylesheet |
+| `docs/content/` | Public editable content; see the field map below |
+| `docs/admin/index.html` | Decap loader and connection/error states |
+| `docs/admin/config.yml` | Decap collection definitions and public Turbo configuration |
+| `docs/assets/gallery/` | Optimized public project images |
+| `docs/js/content.js` | Unused prototype manifest; not a live content source |
 
-## Before publishing
+All three public pages load the shared controller and contain its required navigation,
+photo-viewer and year elements. `body[data-page]` determines page-specific rendering.
+Header and non-home footer markup is duplicated, not generated; keep related templates
+in sync when changing shared navigation. Homepage footer styling is intentionally distinct.
 
-1. Replace illustrative photos and remove concept/disclaimer copy only after actual photos are installed.
-2. Confirm services, business wording and contact information with owner.
-3. Remove `noindex,nofollow` from index.html when ready for search engines.
-4. Review `git status` and staged changes. `.gitignore` excludes local credentials, private material, originals and design outputs; it does not protect already tracked files or anything deliberately placed in the public site.
-5. Create a GitHub repository and publish from branch `/docs` via Settings → Pages. Free Pages uses a public repository. Only approved public website material belongs in Git.
-6. Configure custom domain and HTTPS later. No CNAME has been added and nothing is published by this project.
+Use relative paths for site assets and content so deployment under `/Flat_Out_Flooring/`
+continues to work. CMS text is rendered with `textContent`; do not replace this with
+HTML interpolation. The image helper permits supported same-origin image URLs, but is
+not a substitute for reviewing uploaded files.
 
-The sticky header is in CSS. Other styles can replace the theme/layout without changing gallery functionality. No production service or domain was changed.
+## Editable content and schema
 
-## Content editor and expanded gallery (December 2026)
+| File | Important fields and relationships |
+| --- | --- |
+| `content/home.json` | Hero, about, process, contact copy, logo, marble, business email and phone |
+| `content/services.json` | `services[]`: stable `id`, title, headline, description, features, image and category IDs |
+| `content/gallery.json` | Ordered category index; each `id` selects a file in `content/galleries/` |
+| `content/galleries/<id>.json` | Category title, description, independent `cover`, ordered `photos[]` |
+| `content/reviews.json` | Section title/eyebrow, `showPreview`, and `reviews[]` with quote, name and optional project/source label |
+| `content/estimate.json` | `recipient`: destination email for estimate submissions |
 
-The live content source is now `docs/content/home.json`, `services.json`, and `gallery.json`. The old JS manifest is no longer loaded. All homepage photography (hero, service cards, category covers), logo and marble background can be replaced through the configured Decap image fields. Text fields cover hero, service cards/pages, about, process, gallery introduction and contact.
+Paths in this table are relative to `docs/`. JSON cannot contain comments. Document new
+fields here and add matching widgets to `admin/config.yml` whenever the schema changes.
+**Despite its `.yml` extension, the admin configuration must remain JSON:** the loader
+uses `response.json()`. Prettier has an explicit override to preserve this format.
 
-- `/admin/`: Decap editor. Until a real Turbo site ID is configured, shows an honest connection checklist instead of a broken login.
-- `docs/admin/config.yml`: JSON syntax (valid YAML), pinned Decap 3.17.0 with Turbo backend. Set `backend.turbo_site_id` to the public site UUID. No tokens are needed in source.
-- Turbo repository: `Savage-Development-Group/Flat_Out_Flooring`; branch `main`; config path `docs/admin/config.yml`.
-- Allow admin URLs `http://127.0.0.1:8000/admin/` and `https://savage-development-group.github.io/Flat_Out_Flooring/admin/` in Turbo.
-- Each of seven category records has an independent `cover` and ordered `photos` list. A cover is not automatically included in the full gallery: add it to the photos list too if desired.
-- Five service cards link to service details. Flooring links to LVP/LVT, Carpet Squares and Tile Flooring categories.
-- The home All tab displays exactly one cover per category. The full gallery All view also displays category covers; choosing a category shows 18 photos at a time, with Load more and an enlarged image viewer. Real uploaded photos use lazy-loaded image elements.
-- Initial ~145 photos should be imported together by category after resizing and stripping metadata, avoiding 145 separate CMS saves. There are no client photos included yet. Ongoing additions can be made in each category’s Photos list and saved as a batch.
-- CMS saves update GitHub; a local checkout needs `git pull` to see remote edits. GitHub Pages updates independently after publishing.
+Category IDs are `lvp-lvt`, `carpet-squares`, `staircases`, `tile-flooring`, `fireplaces`,
+`backsplashes` and `showers`. IDs also appear in deep links and service relationships;
+changing an ID requires updating all references and considering existing shared links.
 
-Only public-ready web assets belong in docs. Git ignore patterns do not remove previously committed material. Hosted authentication still requires the user’s Turbo account and repository authorization.
+The homepage and full-gallery All view show one cover per category. A selected category
+on the full gallery renders 18 photos initially; Load more adds another 18. A category
+cover is independent of its photos list. Include it in that list if it should also appear
+in the full gallery. Photo titles are retained for accessible button labels and the enlarged
+viewer, even though grid captions are hidden. `position` controls the image crop focal point.
 
-### Dedicated Gallery editor
+The initial import contains 145 project photos. Keep new web images reasonably sized
+(the import used WebP with a maximum dimension of 1800px), remove unnecessary metadata,
+and provide useful alt text. Originals belong in ignored `originals/`, not `docs/`.
+Removing a gallery record does not delete its media file, which may be used elsewhere.
 
-The CMS sidebar now has **Gallery**, with one entry per job type. Each entry manages its homepage cover plus the ordered Photos list. Photos require an image, title and alt description; captions are optional. Add multiple entries and save the category once. Removing a photo entry removes it from the gallery but does not automatically delete the image from the Media library (it might be used elsewhere).
+Reviews currently contain three supplied testimonials with abbreviated names and no dates.
+`showPreview` is false. The placeholder fallback only runs when the real list is empty and
+that flag is true. Rotation pauses on hover, focus, reduced motion, and hidden tabs or
+sections. Hidden slides retain layout space to avoid height jumps.
 
-Category content is stored in `docs/content/galleries/<category-id>.json`. `docs/content/gallery.json` is now only the category index. The website loads these individual category files; the old nested Gallery entry under Website content has been removed. Reload the admin after deployment to see the Gallery sidebar section.
+## Decap / Turbo administration
 
-## Code formatting
+Turbo is connected to this repository on `main`, with config path `docs/admin/config.yml`.
+The public Turbo site UUID is stored in that configuration; it is not a password.
+The editor library version is pinned in `docs/admin/index.html`.
 
-Use two spaces for indentation and keep HTML, CSS, and JavaScript expanded and readable.
-The shared `.editorconfig` and `.prettierrc.json` files define the project style.
-Use Prettier 3.10.3 for consistent results:
+Allowed admin URLs include:
+
+- `http://127.0.0.1:8000/admin/`
+- `https://savage-development-group.github.io/Flat_Out_Flooring/admin/`
+
+CMS saves create repository changes. Before developer edits, check for CMS commits and
+pull when the working tree is ready. Resolve content conflicts carefully; do not overwrite
+an owner's newer edits with an old local copy. Before a Decap version upgrade, check sign-in,
+editing, image upload and publishing in addition to the public website.
+
+## Estimate form and handoff
+
+Any element with `data-estimate-trigger` opens the same native dialog on that page.
+Name, phone, email and job description are required; requested start date is optional.
+The form blocks repeated clicks while sending and keeps entered values after an error.
+A honeypot complements the provider's spam filtering; it does not replace server-side controls.
+
+The public destination is `content/estimate.json`, editable in Turbo under
+**Website content → Estimate form delivery**. It currently points to
+`damian@savagedevgroup.com` for testing. This is separate from the business contact email
+and the footer's explicit `mailto:flatoutflooringllc@gmail.com` link.
+
+Delivery uses https://formsubmit.co/ through its AJAX endpoint. A new recipient requires
+email activation. Provider acceptance triggers the success view; it does not prove inbox
+delivery. A timeout also does not prove the request was never received, so the code does
+not automatically retry.
+
+**Outstanding verification as of December 23, 2026:** the initial network test timed out;
+activation and end-to-end inbox delivery have not been confirmed. Do not treat the form
+as production-ready until a labeled test has been received in the intended mailbox.
+
+Before handing over:
+
+1. Change the recipient to the owner's approved address and complete provider activation.
+2. Send a clearly labeled test; verify inbox delivery, field contents and reply behavior.
+3. Check provider spam controls and current service requirements.
+4. When changing domains, update the canonical `_url` in `js/estimate.js` and verify activation again.
+
+## Styling and code conventions
+
+Use two-space indentation, descriptive comments for non-obvious behavior, and plain-text
+CMS values. Explain dependencies and intent rather than narrating every statement.
+`.editorconfig` and `.prettierrc.json` define the shared style. With Prettier 3.10.3:
 
 ```sh
 npx prettier@3.10.3 --write 'docs/**/*.{html,css,js,json,yml}'
 npx prettier@3.10.3 --check 'docs/**/*.{html,css,js,json,yml}'
 ```
 
-Formatting is a development-only step; the website still requires no build process.
-`docs/admin/config.yml` must remain JSON despite its extension because the admin page
-loads it with `response.json()`. The formatter override preserves this requirement.
+Formatting is development-only; no package installation is required to serve the website.
+The HTML formatter preserves whitespace-sensitive boundaries. Gold theme variables live
+at the top of `styles.css`. Later rules contain intentional design refinements and override
+earlier selectors. Search all occurrences and media queries before adjusting a component;
+consolidate the cascade only as a separately verified refactor. Keep estimate dialog styles
+scoped so they do not affect the photo viewer.
+
+## Verification and deployment
+
+Before pushing changes:
+
+- Run the formatter check and `node --check` on changed JavaScript files.
+- Parse edited JSON, including `admin/config.yml`; preserve schema relationships.
+- Inspect the homepage, a service page and a category gallery on desktop and mobile.
+- Check navigation, category filters, Load more, photo-dialog close/Escape, review arrows,
+  and estimate-modal entry points. Test email delivery only with clearly labeled requests.
+- Review `git diff --check`, the staged diff, and `git status` before committing.
+
+Push to `origin/main`; GitHub Pages deployment follows separately. A successful Git push
+is not itself proof that the latest deployment is live. Check the Pages deployment and
+refresh the public site. For rollback, revert the relevant commit rather than force-pushing
+shared history, especially when CMS edits may have landed since deployment.
+
+Public HTML still includes `noindex,nofollow` while the site is being prepared. Remove it
+from the appropriate pages only when the owner is ready for indexing. Configure the domain,
+HTTPS and additional Turbo admin URL when moving off the GitHub Pages preview address.
+
+Everything under `docs/` is public. Keep credentials, client notes and original uploads out
+of that folder. `.gitignore` excludes local private material but cannot protect files already
+tracked or deliberately added to Git. No OAuth secret or email-service credential belongs
+in browser code.
