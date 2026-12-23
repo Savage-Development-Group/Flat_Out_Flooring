@@ -51,3 +51,18 @@ Only public-ready web assets belong in docs. Git ignore patterns do not remove p
 The CMS sidebar now has **Gallery**, with one entry per job type. Each entry manages its homepage cover plus the ordered Photos list. Photos require an image, title and alt description; captions are optional. Add multiple entries and save the category once. Removing a photo entry removes it from the gallery but does not automatically delete the image from the Media library (it might be used elsewhere).
 
 Category content is stored in `docs/content/galleries/<category-id>.json`. `docs/content/gallery.json` is now only the category index. The website loads these individual category files; the old nested Gallery entry under Website content has been removed. Reload the admin after deployment to see the Gallery sidebar section.
+
+## Code formatting
+
+Use two spaces for indentation and keep HTML, CSS, and JavaScript expanded and readable.
+The shared `.editorconfig` and `.prettierrc.json` files define the project style.
+Use Prettier 3.10.3 for consistent results:
+
+```sh
+npx prettier@3.10.3 --write 'docs/**/*.{html,css,js,json,yml}'
+npx prettier@3.10.3 --check 'docs/**/*.{html,css,js,json,yml}'
+```
+
+Formatting is a development-only step; the website still requires no build process.
+`docs/admin/config.yml` must remain JSON despite its extension because the admin page
+loads it with `response.json()`. The formatter override preserves this requirement.

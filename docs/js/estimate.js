@@ -26,7 +26,7 @@
   const success = dialog.querySelector('.estimate-success');
   let busy = false;
   let opener;
-  document.addEventListener('click', event => {
+  document.addEventListener('click', (event) => {
     const trigger = event.target.closest('[data-estimate-trigger]');
     if (!trigger) return;
     opener = trigger;
@@ -37,34 +37,62 @@
   dialog.querySelector('.estimate-done').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => {
     document.body.classList.remove('estimate-open');
-    if (!busy && !success.hidden) { form.hidden = false; success.hidden = true; status.textContent = ''; }
+    if (!busy && !success.hidden) {
+      form.hidden = false;
+      success.hidden = true;
+      status.textContent = '';
+    }
     opener?.focus();
   });
-  form.addEventListener('submit', async event => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (busy || !form.reportValidity()) return;
     const values = Object.fromEntries(new FormData(form));
     if (values._honey) return;
-    busy = true; submit.disabled = true; form.setAttribute('aria-busy', 'true');
-    status.textContent = 'Sending your request…'; submit.textContent = 'Sending…';
+    busy = true;
+    submit.disabled = true;
+    form.setAttribute('aria-busy', 'true');
+    status.textContent = 'Sending your request…';
+    submit.textContent = 'Sending…';
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 30000);
     try {
-      const configResponse = await fetch('content/estimate.json', {signal: controller.signal});
+      const configResponse = await fetch('content/estimate.json', { signal: controller.signal });
       if (!configResponse.ok) throw new Error('Configuration unavailable');
       const config = await configResponse.json();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(config.recipient)) throw new Error('Invalid recipient');
-      const response = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(config.recipient), {
-        method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, signal: controller.signal,
-        body: JSON.stringify({...values, _subject: 'Flatout Flooring — new estimate request', _template: 'table', _url: 'https://savage-development-group.github.io/Flat_Out_Flooring/'})
-      });
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(config.recipient))
+        throw new Error('Invalid recipient');
+      const response = await fetch(
+        'https://formsubmit.co/ajax/' + encodeURIComponent(config.recipient),
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          signal: controller.signal,
+          body: JSON.stringify({
+            ...values,
+            _subject: 'Flatout Flooring — new estimate request',
+            _template: 'table',
+            _url: 'https://savage-development-group.github.io/Flat_Out_Flooring/',
+          }),
+        },
+      );
       const result = await response.json();
-      if (!response.ok || ![true, 'true'].includes(result.success)) throw new Error('Submission not accepted');
-      form.reset(); status.textContent = ''; form.hidden = true; success.hidden = false; success.focus();
+      if (!response.ok || ![true, 'true'].includes(result.success))
+        throw new Error('Submission not accepted');
+      form.reset();
+      status.textContent = '';
+      form.hidden = true;
+      success.hidden = false;
+      success.focus();
     } catch (error) {
-      status.textContent = 'We couldn’t confirm your request was sent. Your details are still here. Please try again, or contact us directly. If you already received a confirmation, avoid sending twice.';
+      status.textContent =
+        'We couldn’t confirm your request was sent. Your details are still here. Please try again, or contact us directly. If you already received a confirmation, avoid sending twice.';
     } finally {
-      clearTimeout(timeout); busy = false; submit.disabled = false; submit.textContent = 'Send estimate request'; form.removeAttribute('aria-busy');
+      clearTimeout(timeout);
+      busy = false;
+      submit.disabled = false;
+      submit.textContent = 'Send estimate request';
+      form.removeAttribute('aria-busy');
     }
   });
 })();

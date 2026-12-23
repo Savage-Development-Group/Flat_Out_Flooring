@@ -1,73 +1,85 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Flatout Flooring — flooring, showers and tilework with care in every detail."
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#111110" />
+    <title>Flatout Flooring | Care in every detail</title>
+    <link rel="stylesheet" href="styles.css" />
 
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Flatout Flooring — flooring, showers and tilework with care in every detail.">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#111110">
-  <title>Flatout Flooring | Care in every detail</title>
-  <link rel="stylesheet" href="styles.css">
+    <script defer src="js/app.js"></script>
+    <script defer src="js/estimate.js"></script>
+    <link rel="stylesheet" href="estimate.css" />
+  </head>
 
-  <script defer src="js/app.js"></script>
-  <script defer src="js/estimate.js"></script>
-  <link rel="stylesheet" href="estimate.css">
-</head>
+  <body data-page="service">
+    <a class="skip" href="#main">Skip to content</a>
 
-<body data-page="service">
-  <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Flatout Flooring home">
+          <img src="assets/brand-original.jpg" alt="Flatout Flooring" width="1280" height="810" />
+        </a>
 
-  <header class="header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Flatout Flooring home">
-        <img src="assets/brand-original.jpg" alt="Flatout Flooring" width="1280" height="810">
-      </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">
+          Menu <span aria-hidden="true">☰</span>
+        </button>
 
-      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">
-        Menu <span aria-hidden="true">☰</span>
-      </button>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="index.html#services">Services</a>
+          <a href="gallery.html">Our work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+          <button class="button" type="button" data-estimate-trigger>Request an estimate</button>
+        </nav>
+      </div>
+    </header>
 
-      <nav id="navigation" aria-label="Main navigation">
-        <a href="index.html#services">Services</a>
-        <a href="gallery.html">Our work</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#contact">Contact</a>
-        <button class="button" type="button" data-estimate-trigger>Request an estimate</button>
-      </nav>
-    </div>
-  </header>
+    <main id="main"
+      ><section id="service-detail" class="section"></section
+      ><section class="section"
+        ><p class="eyebrow">Explore the possibilities</p><h2>See the details up close.</h2
+        ><div id="service-categories" class="category-links"></div
+        ><button class="button" type="button" data-estimate-trigger
+          >Discuss your project</button
+        ></section
+      ></main
+    ><footer>
+      <div class="footer-inner">
+        <a class="footer-brand" href="index.html">
+          Flatout Flooring<span>Care in every detail.</span>
+        </a>
 
-  <main id="main"><section id="service-detail" class="section"></section><section class="section"><p class="eyebrow">Explore the possibilities</p><h2>See the details up close.</h2><div id="service-categories" class="category-links"></div><button class="button" type="button" data-estimate-trigger>Discuss your project</button></section></main><footer>
-    <div class="footer-inner">
-      <a class="footer-brand" href="index.html">
-        Flatout Flooring<span>Care in every detail.</span>
-      </a>
+        <nav aria-label="Footer navigation">
+          <a href="index.html#services">Services</a>
+          <a href="gallery.html">Our work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
 
-      <nav aria-label="Footer navigation">
-        <a href="index.html#services">Services</a>
-        <a href="gallery.html">Our work</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
+        <a class="footer-email" href="mailto:Flatoutflooringllc@gmail.com"
+          >Flatoutflooringllc@gmail.com</a
+        >
+      </div>
 
-      <a class="footer-email" href="mailto:Flatoutflooringllc@gmail.com">Flatoutflooringllc@gmail.com</a>
-    </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Flatout Flooring</span>
+        <span>Care in every detail.</span>
+      </div>
+    </footer>
 
-    <div class="footer-bottom">
-      <span>© <span id="year">2026</span> Flatout Flooring</span>
-      <span>Care in every detail.</span>
-    </div>
-  </footer>
-
-  <dialog id="viewer" aria-labelledby="viewer-title">
-    <button id="close-viewer" aria-label="Close photo">Close ×</button>
-    <div id="viewer-photo" class="viewer-photo" role="img"></div>
-    <div class="viewer-caption">
-      <h2 id="viewer-title"></h2>
-      <p id="viewer-description"></p>
-    </div>
-  </dialog>
-</body>
-
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <button id="close-viewer" aria-label="Close photo">Close ×</button>
+      <div id="viewer-photo" class="viewer-photo" role="img"></div>
+      <div class="viewer-caption">
+        <h2 id="viewer-title"></h2>
+        <p id="viewer-description"></p>
+      </div>
+    </dialog>
+  </body>
 </html>

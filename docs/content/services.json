@@ -5,16 +5,8 @@
       "title": "Flooring",
       "headline": "Beautiful floors, made for everyday life.",
       "description": "From LVP and LVT to carpet squares and tile, find a floor that fits your space and the way you use it.",
-      "features": [
-        "LVP / LVT",
-        "Carpet squares",
-        "Tile flooring"
-      ],
-      "categories": [
-        "lvp-lvt",
-        "carpet-squares",
-        "tile-flooring"
-      ],
+      "features": ["LVP / LVT", "Carpet squares", "Tile flooring"],
+      "categories": ["lvp-lvt", "carpet-squares", "tile-flooring"],
       "image": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
       "demoClass": "",
       "alt": "Flooring project photo",
@@ -25,14 +17,8 @@
       "title": "Showers",
       "headline": "A fresh start to every day.",
       "description": "Bring comfort and character to your bathroom with thoughtful tile layouts and a carefully planned shower space.",
-      "features": [
-        "Tile layouts",
-        "Shower systems",
-        "Finishing details"
-      ],
-      "categories": [
-        "showers"
-      ],
+      "features": ["Tile layouts", "Shower systems", "Finishing details"],
+      "categories": ["showers"],
       "image": "assets/gallery/showers/showers-023.webp",
       "demoClass": "",
       "alt": "Showers project photo",
@@ -43,14 +29,8 @@
       "title": "Backsplashes",
       "headline": "Small details. A lasting impression.",
       "description": "Give your kitchen a distinctive finishing touch with a backsplash that brings your materials and colors together.",
-      "features": [
-        "Material selection",
-        "Pattern and layout",
-        "Clean transitions"
-      ],
-      "categories": [
-        "backsplashes"
-      ],
+      "features": ["Material selection", "Pattern and layout", "Clean transitions"],
+      "categories": ["backsplashes"],
       "image": "assets/gallery/backsplashes/backsplashes-019.webp",
       "demoClass": "",
       "alt": "Backsplashes project photo",
@@ -61,14 +41,8 @@
       "title": "Staircases",
       "headline": "Connect your home beautifully.",
       "description": "Bring a cohesive look to the transitions between levels. Talk with us about your staircase, materials, and finish details.",
-      "features": [
-        "Material coordination",
-        "Transitions",
-        "Finish details"
-      ],
-      "categories": [
-        "staircases"
-      ],
+      "features": ["Material coordination", "Transitions", "Finish details"],
+      "categories": ["staircases"],
       "image": "assets/gallery/staircases/staircases-002.webp",
       "demoClass": "",
       "alt": "Staircases project photo",
@@ -79,14 +53,8 @@
       "title": "Fireplaces",
       "headline": "Make the hearth the focal point.",
       "description": "Create a welcoming centerpiece with tile and stone finishes that complement the character of your home.",
-      "features": [
-        "Tile and stone",
-        "Surround design",
-        "Thoughtful detailing"
-      ],
-      "categories": [
-        "fireplaces"
-      ],
+      "features": ["Tile and stone", "Surround design", "Thoughtful detailing"],
+      "categories": ["fireplaces"],
       "image": "assets/gallery/fireplaces/fireplaces-001.webp",
       "demoClass": "",
       "alt": "Fireplaces project photo",

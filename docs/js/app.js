@@ -1,21 +1,297 @@
 'use strict';
-const $ = s => document.querySelector(s);
+const $ = (s) => document.querySelector(s);
 const page = document.body.dataset.page;
-let data, selected = new URLSearchParams(location.search).get('category') || 'all', shown = 18;
-const node = (tag, cls, text) => {const n=document.createElement(tag); if(cls)n.className=cls;if(text)n.textContent=text;return n;};
-function safeImage(path){if(!path)return '';const url=new URL(path,document.baseURI);return url.origin===location.origin&&url.pathname.match(/\.(png|jpe?g|webp|avif|gif)$/i)?url.href:'';}
-function photo(p,cls='gallery-photo') {const wrap=node('div',cls);const src=safeImage(p.image);if(src){const img=node('img');img.src=src;img.alt=p.alt||'';img.loading='lazy';img.decoding='async';img.style.objectPosition=p.position||'center';wrap.append(img);}else if(['shower-photo','backsplash-photo'].includes(p.demoClass)){wrap.classList.add(p.demoClass);wrap.setAttribute('role','img');wrap.setAttribute('aria-label',p.alt||'Concept image');}else{wrap.classList.add('empty-photo');wrap.append(node('span','','Project photos coming soon'));}return wrap;}
-function setText(selector,value){document.querySelectorAll(selector).forEach(el=>{el.textContent=value;});}
-function applyHome(){const h=data.home;const map={'.hero .eyebrow':h.heroEyebrow,'.hero h1':h.heroTitle,'.hero-description':h.heroDescription,'.section-heading .eyebrow':h.servicesEyebrow,'.section-heading h2':h.servicesTitle,'#work .eyebrow':h.workEyebrow,'#work h2':h.workTitle,'.section-note':h.workNote,'#about h2':h.aboutTitle,'#about-text':h.aboutText,'.process h2':h.processTitle,'.contact h2':h.contactTitle,'.contact-inner>p:not(.eyebrow)':h.contactText};for(const [s,v]of Object.entries(map))setText(s,v);if($('.hero-photo')){const url=safeImage(h.heroImage);$('.hero-photo').style.backgroundImage=url?`url("${url}")`:'none';$('.hero-photo').setAttribute('aria-label',h.heroAlt);}
- document.querySelectorAll('.process-grid article').forEach((el,i)=>{if(h.process[i]){el.querySelector('h3').textContent=h.process[i].title;el.querySelector('p').textContent=h.process[i].text;}});
- document.querySelectorAll('.brand img').forEach(img=>{if(safeImage(h.logo))img.src=h.logo;});if(safeImage(h.logo))document.documentElement.style.setProperty('--footer-logo',`url("${safeImage(h.logo)}")`);if(safeImage(h.marble))document.documentElement.style.setProperty('--marble-image',`url("${safeImage(h.marble)}")`);
- document.querySelectorAll('a[href^="mailto:"]:not(.footer-social a)').forEach(a=>{a.href='mailto:'+encodeURIComponent(h.email).replace('%40','@')+'?subject=Project%20estimate';if(a.classList.contains('footer-email'))a.textContent=h.email;});document.querySelectorAll('a[href^="tel:"]').forEach(a=>{a.href='tel:'+h.phone.replace(/[^+0-9]/g,'');a.textContent=h.phone;});setText('.image-disclaimer',h.imageNotice);}
-function serviceCards(){const track=$('#service-track');if(!track)return;for(const s of data.services){const a=node('a','service');a.href='service.html?service='+encodeURIComponent(s.id);a.append(photo(s,'photo'));const body=node('div','service-copy');body.append(node('h3','',s.title),node('span','gold-line'),node('p','',s.description),node('span','small-link','Explore '+s.title.toLowerCase()));a.append(body);track.append(a);}const prev=$('#services-prev'),next=$('#services-next');const update=()=>{prev.disabled=track.scrollLeft<2;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-3;};prev.onclick=()=>track.scrollBy({left:-track.clientWidth*.85,behavior:'smooth'});next.onclick=()=>track.scrollBy({left:track.clientWidth*.85,behavior:'smooth'});track.addEventListener('scroll',update);window.addEventListener('resize',update);update();}
-function coverCard(c){const a=node('a','gallery-card');a.href='gallery.html?category='+encodeURIComponent(c.id);a.append(photo(c.cover));const cap=node('div','caption');cap.append(node('strong','',c.title));a.append(cap);return a;}
-function openPhoto(p){const v=$('#viewer'),old=$('#viewer-photo'),newPhoto=photo(p,'viewer-photo');newPhoto.id='viewer-photo';old.replaceWith(newPhoto);setText('#viewer-title',p.title);setText('#viewer-description',p.description||'');v.showModal();document.body.classList.add('modal-open');}
-function renderGallery(){const g=$('#gallery');if(!g)return;g.replaceChildren();const cats=data.categories.filter(c=>selected==='all'||c.id===selected);const isCovers=page==='home'||selected==='all';g.classList.toggle('photo-gallery',!isCovers);if(isCovers){for(const c of cats)g.append(coverCard(c));setText('#gallery-status',`${cats.length} ${cats.length===1?'category':'categories'}`);}else{const items=cats.flatMap(c=>c.photos||[]);for(const p of items.slice(0,shown)){const b=node('button','gallery-card');b.type='button';b.setAttribute('aria-label','View '+p.title);b.append(photo(p));b.onclick=()=>openPhoto(p);g.append(b);}setText('#gallery-status',`${Math.min(shown,items.length)} of ${items.length} photos`);if(!items.length){const empty=node('div','gallery-empty');empty.append(node('h2','','The next chapter is coming.'),node('p','','Project photos will appear here as they are added. In the meantime, let’s talk about your ideas.'));const a=node('a','text-link','Discuss your project');a.href='index.html#contact';empty.append(a);g.append(empty);}if($('#load-more'))$('#load-more').hidden=shown>=items.length;}
- if(isCovers&&$('#load-more'))$('#load-more').hidden=true;document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===selected)));}
-function setupGallery(){if(!$('#filters'))return;if(selected!=='all'&&!data.categories.some(c=>c.id===selected))selected='all';for(const c of [{id:'all',title:'All'},...data.categories]){const b=node('button','',c.title);b.type='button';b.dataset.id=c.id;b.onclick=()=>{selected=c.id;shown=18;if(page==='gallery')history.replaceState(null,'','gallery.html'+(selected==='all'?'':'?category='+encodeURIComponent(selected)));renderGallery();};$('#filters').append(b);}if($('#load-more'))$('#load-more').onclick=()=>{shown+=18;renderGallery();};renderGallery();}
-function servicePage(){if(page!=='service')return;const id=new URLSearchParams(location.search).get('service');const s=data.services.find(x=>x.id===id);const host=$('#service-detail');if(!s){host.append(node('h1','','Choose your next project.'));for(const item of data.services){const a=node('a','button',item.title);a.href='service.html?service='+item.id;host.append(a);}return;}document.title=s.title+' | Flatout Flooring';host.classList.add('service-hero');const copy=node('div');copy.append(node('p','eyebrow','Flatout Flooring / '+s.title),node('h1','',s.headline),node('p','intro-copy',s.description));const ul=node('ul','service-features');s.features.forEach(f=>ul.append(node('li','',f)));copy.append(ul);host.append(copy,photo(s,'service-detail-photo'));for(const id of s.categories){const c=data.categories.find(x=>x.id===id);if(c)$('#service-categories').append(coverCard(c));}}
-const menu=$('.menu-toggle'),nav=$('#navigation');menu.onclick=()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);};nav.onclick=e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}};document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});$('#close-viewer').onclick=()=>$('#viewer').close();$('#viewer').addEventListener('close',()=>document.body.classList.remove('modal-open'));$('#year').textContent=new Date().getFullYear();
-(async()=>{try{const [home,services,gallery]=await Promise.all(['home','services','gallery'].map(async name=>{const r=await fetch('content/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('Content unavailable');return r.json();}));const categories=await Promise.all(gallery.categories.map(async c=>{const r=await fetch("content/galleries/"+encodeURIComponent(c.id)+".json",{cache:"no-cache"});if(!r.ok)throw Error("Gallery category unavailable");return r.json();}));data={home,services:services.services,categories};applyHome();serviceCards();setupGallery();servicePage();}catch(e){const p=node('p','content-error','Content could not be loaded. Please refresh or contact us directly.');$('#main').prepend(p);console.error(e);}})();
+let data,
+  selected = new URLSearchParams(location.search).get('category') || 'all',
+  shown = 18;
+const node = (tag, cls, text) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text) n.textContent = text;
+  return n;
+};
+function safeImage(path) {
+  if (!path) return '';
+  const url = new URL(path, document.baseURI);
+  return url.origin === location.origin && url.pathname.match(/\.(png|jpe?g|webp|avif|gif)$/i)
+    ? url.href
+    : '';
+}
+function photo(p, cls = 'gallery-photo') {
+  const wrap = node('div', cls);
+  const src = safeImage(p.image);
+  if (src) {
+    const img = node('img');
+    img.src = src;
+    img.alt = p.alt || '';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.style.objectPosition = p.position || 'center';
+    wrap.append(img);
+  } else if (['shower-photo', 'backsplash-photo'].includes(p.demoClass)) {
+    wrap.classList.add(p.demoClass);
+    wrap.setAttribute('role', 'img');
+    wrap.setAttribute('aria-label', p.alt || 'Concept image');
+  } else {
+    wrap.classList.add('empty-photo');
+    wrap.append(node('span', '', 'Project photos coming soon'));
+  }
+  return wrap;
+}
+function setText(selector, value) {
+  document.querySelectorAll(selector).forEach((el) => {
+    el.textContent = value;
+  });
+}
+function applyHome() {
+  const h = data.home;
+  const map = {
+    '.hero .eyebrow': h.heroEyebrow,
+    '.hero h1': h.heroTitle,
+    '.hero-description': h.heroDescription,
+    '.section-heading .eyebrow': h.servicesEyebrow,
+    '.section-heading h2': h.servicesTitle,
+    '#work .eyebrow': h.workEyebrow,
+    '#work h2': h.workTitle,
+    '.section-note': h.workNote,
+    '#about h2': h.aboutTitle,
+    '#about-text': h.aboutText,
+    '.process h2': h.processTitle,
+    '.contact h2': h.contactTitle,
+    '.contact-inner>p:not(.eyebrow)': h.contactText,
+  };
+  for (const [s, v] of Object.entries(map)) setText(s, v);
+  if ($('.hero-photo')) {
+    const url = safeImage(h.heroImage);
+    $('.hero-photo').style.backgroundImage = url ? `url("${url}")` : 'none';
+    $('.hero-photo').setAttribute('aria-label', h.heroAlt);
+  }
+  document.querySelectorAll('.process-grid article').forEach((el, i) => {
+    if (h.process[i]) {
+      el.querySelector('h3').textContent = h.process[i].title;
+      el.querySelector('p').textContent = h.process[i].text;
+    }
+  });
+  document.querySelectorAll('.brand img').forEach((img) => {
+    if (safeImage(h.logo)) img.src = h.logo;
+  });
+  if (safeImage(h.logo))
+    document.documentElement.style.setProperty('--footer-logo', `url("${safeImage(h.logo)}")`);
+  if (safeImage(h.marble))
+    document.documentElement.style.setProperty('--marble-image', `url("${safeImage(h.marble)}")`);
+  document.querySelectorAll('a[href^="mailto:"]:not(.footer-social a)').forEach((a) => {
+    a.href =
+      'mailto:' + encodeURIComponent(h.email).replace('%40', '@') + '?subject=Project%20estimate';
+    if (a.classList.contains('footer-email')) a.textContent = h.email;
+  });
+  document.querySelectorAll('a[href^="tel:"]').forEach((a) => {
+    a.href = 'tel:' + h.phone.replace(/[^+0-9]/g, '');
+    a.textContent = h.phone;
+  });
+  setText('.image-disclaimer', h.imageNotice);
+}
+function serviceCards() {
+  const track = $('#service-track');
+  if (!track) return;
+  for (const s of data.services) {
+    const a = node('a', 'service');
+    a.href = 'service.html?service=' + encodeURIComponent(s.id);
+    a.append(photo(s, 'photo'));
+    const body = node('div', 'service-copy');
+    body.append(
+      node('h3', '', s.title),
+      node('span', 'gold-line'),
+      node('p', '', s.description),
+      node('span', 'small-link', 'Explore ' + s.title.toLowerCase()),
+    );
+    a.append(body);
+    track.append(a);
+  }
+  const prev = $('#services-prev'),
+    next = $('#services-next');
+  const update = () => {
+    prev.disabled = track.scrollLeft < 2;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 3;
+  };
+  prev.onclick = () => track.scrollBy({ left: -track.clientWidth * 0.85, behavior: 'smooth' });
+  next.onclick = () => track.scrollBy({ left: track.clientWidth * 0.85, behavior: 'smooth' });
+  track.addEventListener('scroll', update);
+  window.addEventListener('resize', update);
+  update();
+}
+function coverCard(c) {
+  const a = node('a', 'gallery-card');
+  a.href = 'gallery.html?category=' + encodeURIComponent(c.id);
+  a.append(photo(c.cover));
+  const cap = node('div', 'caption');
+  cap.append(node('strong', '', c.title));
+  a.append(cap);
+  return a;
+}
+function openPhoto(p) {
+  const v = $('#viewer'),
+    old = $('#viewer-photo'),
+    newPhoto = photo(p, 'viewer-photo');
+  newPhoto.id = 'viewer-photo';
+  old.replaceWith(newPhoto);
+  setText('#viewer-title', p.title);
+  setText('#viewer-description', p.description || '');
+  v.showModal();
+  document.body.classList.add('modal-open');
+}
+function renderGallery() {
+  const g = $('#gallery');
+  if (!g) return;
+  g.replaceChildren();
+  const cats = data.categories.filter((c) => selected === 'all' || c.id === selected);
+  const isCovers = page === 'home' || selected === 'all';
+  g.classList.toggle('photo-gallery', !isCovers);
+  if (isCovers) {
+    for (const c of cats) g.append(coverCard(c));
+    setText('#gallery-status', `${cats.length} ${cats.length === 1 ? 'category' : 'categories'}`);
+  } else {
+    const items = cats.flatMap((c) => c.photos || []);
+    for (const p of items.slice(0, shown)) {
+      const b = node('button', 'gallery-card');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'View ' + p.title);
+      b.append(photo(p));
+      b.onclick = () => openPhoto(p);
+      g.append(b);
+    }
+    setText('#gallery-status', `${Math.min(shown, items.length)} of ${items.length} photos`);
+    if (!items.length) {
+      const empty = node('div', 'gallery-empty');
+      empty.append(
+        node('h2', '', 'The next chapter is coming.'),
+        node(
+          'p',
+          '',
+          'Project photos will appear here as they are added. In the meantime, let’s talk about your ideas.',
+        ),
+      );
+      const a = node('a', 'text-link', 'Discuss your project');
+      a.href = 'index.html#contact';
+      empty.append(a);
+      g.append(empty);
+    }
+    if ($('#load-more')) $('#load-more').hidden = shown >= items.length;
+  }
+  if (isCovers && $('#load-more')) $('#load-more').hidden = true;
+  document
+    .querySelectorAll('#filters button')
+    .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === selected)));
+}
+function setupGallery() {
+  if (!$('#filters')) return;
+  if (selected !== 'all' && !data.categories.some((c) => c.id === selected)) selected = 'all';
+  for (const c of [{ id: 'all', title: 'All' }, ...data.categories]) {
+    const b = node('button', '', c.title);
+    b.type = 'button';
+    b.dataset.id = c.id;
+    b.onclick = () => {
+      selected = c.id;
+      shown = 18;
+      if (page === 'gallery')
+        history.replaceState(
+          null,
+          '',
+          'gallery.html' + (selected === 'all' ? '' : '?category=' + encodeURIComponent(selected)),
+        );
+      renderGallery();
+    };
+    $('#filters').append(b);
+  }
+  if ($('#load-more'))
+    $('#load-more').onclick = () => {
+      shown += 18;
+      renderGallery();
+    };
+  renderGallery();
+}
+function servicePage() {
+  if (page !== 'service') return;
+  const id = new URLSearchParams(location.search).get('service');
+  const s = data.services.find((x) => x.id === id);
+  const host = $('#service-detail');
+  if (!s) {
+    host.append(node('h1', '', 'Choose your next project.'));
+    for (const item of data.services) {
+      const a = node('a', 'button', item.title);
+      a.href = 'service.html?service=' + item.id;
+      host.append(a);
+    }
+    return;
+  }
+  document.title = s.title + ' | Flatout Flooring';
+  host.classList.add('service-hero');
+  const copy = node('div');
+  copy.append(
+    node('p', 'eyebrow', 'Flatout Flooring / ' + s.title),
+    node('h1', '', s.headline),
+    node('p', 'intro-copy', s.description),
+  );
+  const ul = node('ul', 'service-features');
+  s.features.forEach((f) => ul.append(node('li', '', f)));
+  copy.append(ul);
+  host.append(copy, photo(s, 'service-detail-photo'));
+  for (const id of s.categories) {
+    const c = data.categories.find((x) => x.id === id);
+    if (c) $('#service-categories').append(coverCard(c));
+  }
+}
+const menu = $('.menu-toggle'),
+  nav = $('#navigation');
+menu.onclick = () => {
+  const open = menu.getAttribute('aria-expanded') !== 'true';
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+};
+nav.onclick = (e) => {
+  if (e.target.closest('a')) {
+    nav.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+  }
+};
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    nav.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+  }
+});
+$('#close-viewer').onclick = () => $('#viewer').close();
+$('#viewer').addEventListener('close', () => document.body.classList.remove('modal-open'));
+$('#year').textContent = new Date().getFullYear();
+(async () => {
+  try {
+    const [home, services, gallery] = await Promise.all(
+      ['home', 'services', 'gallery'].map(async (name) => {
+        const r = await fetch('content/' + name + '.json', { cache: 'no-cache' });
+        if (!r.ok) throw Error('Content unavailable');
+        return r.json();
+      }),
+    );
+    const categories = await Promise.all(
+      gallery.categories.map(async (c) => {
+        const r = await fetch('content/galleries/' + encodeURIComponent(c.id) + '.json', {
+          cache: 'no-cache',
+        });
+        if (!r.ok) throw Error('Gallery category unavailable');
+        return r.json();
+      }),
+    );
+    data = { home, services: services.services, categories };
+    applyHome();
+    serviceCards();
+    setupGallery();
+    servicePage();
+  } catch (e) {
+    const p = node(
+      'p',
+      'content-error',
+      'Content could not be loaded. Please refresh or contact us directly.',
+    );
+    $('#main').prepend(p);
+    console.error(e);
+  }
+})();

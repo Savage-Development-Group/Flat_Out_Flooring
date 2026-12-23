@@ -1,1 +1,89 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Flatout Flooring | Content editor</title><style>body{font:17px/1.6 Arial;margin:0;background:#f7f3eb;color:#171815}.setup{max-width:700px;margin:70px auto;padding:35px}h1{line-height:1.1}a{color:#795a26}code{background:#eee7da;padding:3px}button{padding:14px;background:#d5b177;border:0;font:inherit}</style></head><body><main id="setup" class="setup"><h1>Flatout Flooring editor</h1><p id="status">Checking editor connection…</p><div id="instructions" hidden><p>The content editor is configured, but hosted sign-in still needs your GitHub repository and Decap Turbo site connection.</p><ol><li>Create the site repository and enable GitHub Pages from <code>/docs</code>.</li><li>Sign in to <a href="https://turbo.decapcms.org/" target="_blank" rel="noopener">Decap Turbo</a> on the Free plan.</li><li>Connect only this repository. Create a site with config path <code>docs/admin/config.yml</code>.</li><li>Add the published admin URL and <code>http://127.0.0.1:8000/admin/</code> to allowed admin URLs.</li><li>Set the public site ID in <code>docs/admin/config.yml</code>.</li></ol><p>No password or API key belongs in this file.</p><a href="../index.html">Back to the website</a></div></main><script>window.CMS_MANUAL_INIT=true;fetch('config.yml').then(r=>r.json()).then(config=>{if(config.backend.turbo_site_id==='REPLACE_WITH_TURBO_SITE_ID'){document.querySelector('#status').textContent='Repository connection needed';document.querySelector('#instructions').hidden=false;return;}const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/decap-cms@3.17.0/dist/decap-cms.js';s.onload=()=>{document.querySelector('#setup').remove();window.CMS.init({config,load_config_file:false});};s.onerror=()=>{document.querySelector('#status').textContent='The editor could not load. Check your connection and refresh.';};document.head.append(s);}).catch(()=>{document.querySelector('#status').textContent='Editor configuration could not be loaded. Please refresh.';});</script></body></html>
+<!doctype html>
+<html lang="en"
+  ><head
+    ><meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><meta name="robots" content="noindex,nofollow" /><title
+      >Flatout Flooring | Content editor</title
+    ><style>
+      body {
+        font: 17px/1.6 Arial;
+        margin: 0;
+        background: #f7f3eb;
+        color: #171815;
+      }
+      .setup {
+        max-width: 700px;
+        margin: 70px auto;
+        padding: 35px;
+      }
+      h1 {
+        line-height: 1.1;
+      }
+      a {
+        color: #795a26;
+      }
+      code {
+        background: #eee7da;
+        padding: 3px;
+      }
+      button {
+        padding: 14px;
+        background: #d5b177;
+        border: 0;
+        font: inherit;
+      }
+    </style></head
+  ><body
+    ><main id="setup" class="setup"
+      ><h1>Flatout Flooring editor</h1><p id="status">Checking editor connection…</p
+      ><div id="instructions" hidden
+        ><p
+          >The content editor is configured, but hosted sign-in still needs your GitHub repository
+          and Decap Turbo site connection.</p
+        ><ol
+          ><li>Create the site repository and enable GitHub Pages from <code>/docs</code>.</li
+          ><li
+            >Sign in to
+            <a href="https://turbo.decapcms.org/" target="_blank" rel="noopener">Decap Turbo</a> on
+            the Free plan.</li
+          ><li
+            >Connect only this repository. Create a site with config path
+            <code>docs/admin/config.yml</code>.</li
+          ><li
+            >Add the published admin URL and <code>http://127.0.0.1:8000/admin/</code> to allowed
+            admin URLs.</li
+          ><li>Set the public site ID in <code>docs/admin/config.yml</code>.</li></ol
+        ><p>No password or API key belongs in this file.</p
+        ><a href="../index.html">Back to the website</a></div
+      ></main
+    ><script>
+      window.CMS_MANUAL_INIT = true;
+      fetch('config.yml')
+        .then((r) => r.json())
+        .then((config) => {
+          if (config.backend.turbo_site_id === 'REPLACE_WITH_TURBO_SITE_ID') {
+            document.querySelector('#status').textContent = 'Repository connection needed';
+            document.querySelector('#instructions').hidden = false;
+            return;
+          }
+          const s = document.createElement('script');
+          s.src = 'https://cdn.jsdelivr.net/npm/decap-cms@3.17.0/dist/decap-cms.js';
+          s.onload = () => {
+            document.querySelector('#setup').remove();
+            window.CMS.init({ config, load_config_file: false });
+          };
+          s.onerror = () => {
+            document.querySelector('#status').textContent =
+              'The editor could not load. Check your connection and refresh.';
+          };
+          document.head.append(s);
+        })
+        .catch(() => {
+          document.querySelector('#status').textContent =
+            'Editor configuration could not be loaded. Please refresh.';
+        });
+    </script></body
+  ></html
+>
