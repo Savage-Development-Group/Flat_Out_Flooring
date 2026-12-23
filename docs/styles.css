@@ -272,3 +272,7 @@ body[data-page="home"] .reviews { max-width: none; width: 100%; }
 /* Compact photo-only gallery rows; category covers keep their titles. */
 .full-gallery.photo-gallery { row-gap: 16px; }
 @media (max-width: 600px) { .full-gallery.photo-gallery { row-gap: 12px; } }
+
+/* Keep the gallery footer close to the final photo row. */
+body[data-page="gallery"] .work { padding-bottom: 28px; }
+body[data-page="gallery"] #load-more { margin-bottom: 0; }
