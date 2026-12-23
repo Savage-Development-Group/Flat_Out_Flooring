@@ -155,6 +155,10 @@ Before pushing changes:
   and estimate-modal entry points. Test email delivery only with clearly labeled requests.
 - Review `git diff --check`, the staged diff, and `git status` before committing.
 
+The three public pages use a `?v=` content-hash suffix on the shared stylesheet URL.
+When changing `styles.css`, refresh that suffix in all three HTML files so returning
+visitors request the updated CSS instead of reusing an older cached copy.
+
 Push to `origin/main`; GitHub Pages deployment follows separately. A successful Git push
 is not itself proof that the latest deployment is live. Check the Pages deployment and
 refresh the public site. For rollback, revert the relevant commit rather than force-pushing
