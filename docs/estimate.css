@@ -1,0 +1,27 @@
+body.estimate-open { overflow: hidden; }
+.estimate-modal { box-sizing: border-box; width: min(640px, calc(100% - 28px)); max-width: 640px; max-height: calc(100dvh - 28px); margin: auto; padding: 0; border: 1px solid #b78e4e; border-radius: 10px; background: #f8f5ed; color: #171713; overflow-y: auto; box-shadow: 0 24px 90px #0009; }
+.estimate-modal::backdrop { background: #000b; backdrop-filter: blur(4px); }
+.estimate-modal .estimate-heading { position: relative; padding: 28px 56px 25px 30px; background: #080808 var(--marble-image) center / cover; border-bottom: 1px solid #b78e4e; color: #d5b177; }
+.estimate-modal .estimate-eyebrow { font-size: 10px; letter-spacing: .16em; margin: 0 0 10px; font-weight: 700; }
+.estimate-modal h2 { font-family: Palatino, 'Palatino Linotype', Georgia, serif; font-size: clamp(27px, 5vw, 36px); line-height: 1.15; margin: 0; }
+.estimate-close { position: absolute; right: 10px; top: 10px; width: 44px; height: 44px; background: transparent; color: #d5b177; border: 0; font-size: 30px; cursor: pointer; }
+.estimate-body { padding: 24px 30px 30px; }
+.estimate-intro { margin: 0 0 22px; font-size: 15px; line-height: 1.5; }
+.estimate-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.estimate-fields label { display: flex; flex-direction: column; gap: 7px; font-size: 14px; font-weight: 700; min-width: 0; }
+.estimate-wide { grid-column: 1 / -1; }
+.estimate-fields label span, .estimate-fields small { font-weight: 400; font-size: 12px; color: #645e52; }
+.estimate-fields input, .estimate-fields textarea { box-sizing: border-box; width: 100%; min-width: 0; min-height: 46px; border: 1px solid #bdb3a2; border-radius: 6px; background: #fffdf8; color: #171713; font: inherit; font-size: 16px; font-weight: 400; padding: 11px 12px; }
+.estimate-fields textarea { resize: vertical; }
+.estimate-modal :focus-visible { outline: 2px solid #957239; outline-offset: 3px; }
+.estimate-privacy { font-size: 12px; line-height: 1.5; color: #645e52; margin: 18px 0 8px; }
+.estimate-status { font-size: 14px; line-height: 1.5; margin: 0 0 14px; }
+.estimate-modal .button { background: #d5b177; color: #131510; border: 1px solid #d5b177; border-radius: 6px; min-height: 46px; padding: 12px 20px; cursor: pointer; font-weight: 700; }
+.estimate-submit { width: 100%; }
+.estimate-submit:disabled { opacity: .65; cursor: wait; }
+.estimate-trap, .estimate-modal [hidden] { display: none !important; }
+.estimate-success { text-align: center; padding: 26px 0; }
+.estimate-check { display: inline-grid; place-items: center; border: 1px solid #b78e4e; border-radius: 50%; width: 56px; height: 56px; color: #806022; font-size: 28px; }
+.estimate-success h3 { font-size: 25px; margin: 20px 0 12px; }
+.estimate-success p { font-size: 16px; line-height: 1.6; }
+@media (max-width: 480px) { .estimate-fields { grid-template-columns: 1fr; gap: 14px; } .estimate-body { padding: 20px; } .estimate-modal .estimate-heading { padding-left: 20px; } }

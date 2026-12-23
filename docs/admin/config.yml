@@ -283,6 +283,19 @@
               ]
             }
           ]
+        },
+        {
+          "name": "estimate",
+          "label": "Estimate form delivery",
+          "file": "docs/content/estimate.json",
+          "fields": [
+            {
+              "name": "recipient",
+              "label": "Receive estimate requests at",
+              "widget": "string",
+              "hint": "Changing this address requires activating the new recipient through the FormSubmit confirmation email."
+            }
+          ]
         }
       ]
     },
