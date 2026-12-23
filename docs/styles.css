@@ -309,7 +309,7 @@ body[data-page="home"] #gallery .gallery-card .caption { padding-bottom: 0; }
 
 /* Compact, accessible social links replace the footer tagline. */
 .reference-note.footer-social { display: flex; align-items: center; gap: 2px; }
-.footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--gold); border-radius: 6px; }
+.footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #f0ebe0; border-radius: 6px; transition: color .2s, background .2s; }
 .footer-social svg { width: 22px; height: 22px; }
-.footer-social a:hover { color: #f6dfba; background: #d5b17714; }
+.footer-social a:hover { color: var(--gold); background: #d5b17714; }
 .footer-social a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
