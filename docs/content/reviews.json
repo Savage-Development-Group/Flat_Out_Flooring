@@ -1,6 +1,22 @@
 {
   "title": "What your neighbors\nsay about us.",
   "eyebrow": "Good work. Kind words.",
-  "showPreview": true,
-  "reviews": []
+  "showPreview": false,
+  "reviews": [
+    {
+      "name": "Kristen R.",
+      "quote": "Dillon helped us achieve the tile shower of our dreams! He was timely, professional, and worked with us to problem solve when challenges arose. The finished product looks incredible and we would hire Dillon again in an instant.",
+      "project": "Google review"
+    },
+    {
+      "name": "Carol B.",
+      "quote": "Dillon was very helpful in helping us achieve the look we hoped for. He is very knowledgeable, hard working and passionate about his work. He explained in detail the steps along the way and answered any questions we had. We highly recommend his work.",
+      "project": "Google review"
+    },
+    {
+      "name": "Terry B.",
+      "quote": "Dillon is an artist. Beautiful work. Clean and very professional. Highly recommend him. Very pleased with his communication and punctual. Works great with other trades.",
+      "project": "Google review"
+    }
+  ]
 }
