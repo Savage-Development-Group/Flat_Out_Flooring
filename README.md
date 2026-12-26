@@ -29,6 +29,7 @@ are GitHub commits and require pulling the latest changes into the local checkou
 | `docs/js/reviews.js` | Review rendering, arrows and visibility-aware rotation |
 | `docs/js/estimate.js` | Shared estimate modal, validation and email-service request |
 | `docs/styles.css` | Shared theme, page-specific refinements and responsive layouts |
+| `docs/luxury.css` | Active black/gold theme and shared Palatino typography; loaded last |
 | `docs/estimate.css` | Estimate dialog styles, loaded after the main stylesheet |
 | `docs/content/` | Public editable content; see the field map below |
 | `docs/admin/index.html` | Decap loader and connection/error states |
@@ -172,3 +173,6 @@ Everything under `docs/` is public. Keep credentials, client notes and original 
 of that folder. `.gitignore` excludes local private material but cannot protect files already
 tracked or deliberately added to Git. No OAuth secret or email-service credential belongs
 in browser code.
+
+The luxury theme preserves content and section order. Update its content-hash URL in all
+three public HTML files whenever `luxury.css` changes, just as for `styles.css`.

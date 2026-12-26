@@ -1,0 +1,106 @@
+/*
+ * Active luxury theme. Loaded last on public pages to preserve the established
+ * content/layout while replacing the earlier light palette and mixed typography.
+ * Keep this layer separate from structural styles; the admin UI is unaffected.
+ */
+body[data-page] {
+  --luxury-font: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --cream: #080808;
+  --paper: #111111;
+  --ink: #f0ebe0;
+  --muted: #c7bfb0;
+  background: #080808;
+  color: var(--ink);
+}
+
+/* Override historical font shorthands without changing their sizes or spacing. */
+body[data-page],
+body[data-page] * {
+  font-family: var(--luxury-font) !important;
+}
+
+body[data-page] main > section:is(.section, .hero, .contact, #about, #work) {
+  border-top: 0;
+  border-bottom: 1px solid var(--gold-mid);
+}
+body[data-page] main > .section {
+  max-width: none;
+  padding-inline: max(40px, calc((100% - 1200px) / 2));
+}
+body[data-page='home'] :is(.services, #work, .reviews, .contact),
+body[data-page='gallery'] main,
+body[data-page='service'] main {
+  background: #080808;
+  color: var(--ink);
+}
+body[data-page] :is(h1, h2, h3),
+body[data-page='home'] :is(.reviews-heading h2, .service-copy h3, .caption strong) {
+  color: var(--gold);
+}
+body[data-page] :is(.section-note, .eyebrow, .review-attribution span, .review-count),
+body[data-page='home'] :is(.service-copy p, .reviews-notice, .reviews-heading .eyebrow) {
+  color: var(--muted);
+}
+body[data-page] :is(.gallery-card, .intro-copy, .service-features, .review-slide blockquote) {
+  color: var(--ink);
+}
+body[data-page] :is(.small-link, .browse-gallery, .review-attribution strong) {
+  color: var(--gold);
+}
+body[data-page] :is(.carousel-controls button, .review-arrow) {
+  background: #111111;
+  color: var(--gold);
+  border-color: var(--gold-mid);
+}
+body[data-page] :is(.carousel-controls button, .review-arrow):hover {
+  background: #252017;
+}
+body[data-page] .empty-photo {
+  background: #161616;
+  color: var(--muted);
+}
+body[data-page] footer {
+  background: #050505;
+  color: var(--ink);
+  border-top: 0;
+}
+body[data-page] .footer-bottom {
+  border-color: var(--gold-mid);
+  color: var(--muted);
+}
+body[data-page] .footer-brand,
+body[data-page] .footer-inner nav {
+  color: var(--gold);
+}
+
+/* Photo and estimate dialogs use the same dark palette as their parent pages. */
+body[data-page] dialog {
+  background: #0c0c0c;
+  color: var(--ink);
+  border: 1px solid var(--gold-mid);
+  color-scheme: dark;
+}
+body[data-page] :is(.estimate-fields label span, .estimate-fields small, .estimate-privacy) {
+  color: var(--muted);
+}
+body[data-page] :is(.estimate-fields input, .estimate-fields textarea) {
+  background: #171717;
+  color: var(--ink);
+  border-color: #8b744f;
+}
+body[data-page] .estimate-fields ::placeholder {
+  color: #b9b2a7;
+  opacity: 1;
+}
+body[data-page] .estimate-check {
+  color: var(--gold);
+}
+body[data-page] :focus-visible {
+  outline-color: var(--gold-light);
+}
+
+@media (max-width: 760px) {
+  body[data-page] main > .section {
+    padding-inline: 23px;
+  }
+}
