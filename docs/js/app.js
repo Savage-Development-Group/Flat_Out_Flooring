@@ -258,23 +258,27 @@ function servicePage() {
 // Shared navigation and photo-viewer elements are required by all three public page templates.
 const menu = $('.menu-toggle'),
   nav = $('#navigation');
-menu.onclick = () => {
-  const open = menu.getAttribute('aria-expanded') !== 'true';
+// Keep visual state, accessible state and the toggle label synchronized.
+function setMenuOpen(open) {
   menu.setAttribute('aria-expanded', String(open));
+  menu.querySelector('.menu-label').textContent = open ? 'Close' : 'Menu';
   nav.classList.toggle('open', open);
+}
+menu.onclick = () => setMenuOpen(menu.getAttribute('aria-expanded') !== 'true');
+nav.onclick = (event) => {
+  if (event.target.closest('a, [data-estimate-trigger]')) setMenuOpen(false);
 };
-nav.onclick = (e) => {
-  if (e.target.closest('a')) {
-    nav.classList.remove('open');
-    menu.setAttribute('aria-expanded', 'false');
-  }
-};
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    nav.classList.remove('open');
-    menu.setAttribute('aria-expanded', 'false');
+document.addEventListener('click', (event) => {
+  if (!event.target.closest('.header')) setMenuOpen(false);
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    setMenuOpen(false);
+    menu.focus();
   }
 });
+// Do not retain a hidden open menu when switching between desktop and mobile.
+matchMedia('(max-width: 900px)').addEventListener('change', () => setMenuOpen(false));
 $('#close-viewer').onclick = () => $('#viewer').close();
 $('#viewer').addEventListener('close', () => document.body.classList.remove('modal-open'));
 $('#year').textContent = new Date().getFullYear();

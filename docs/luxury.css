@@ -132,3 +132,102 @@ body[data-page='home'] .hero-copy h1 {
   margin: 0 0 30px;
   overflow-wrap: break-word;
 }
+
+/* Compact luxury navigation: contained panel with generous touch targets.
+ * The panel scrolls independently on short screens; desktop navigation is unchanged.
+ */
+@media (max-width: 900px) {
+  body[data-page] .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 104px;
+    min-height: 46px;
+    padding: 10px 16px;
+    border: 1px solid var(--gold-mid);
+    border-radius: 8px;
+    background: #090909cc;
+    color: var(--gold-light);
+    letter-spacing: 0.06em;
+  }
+  body[data-page] .menu-toggle span {
+    margin: 0;
+  }
+  .menu-icon {
+    position: relative;
+    width: 19px;
+    height: 14px;
+  }
+  .menu-icon::before,
+  .menu-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 19px;
+    height: 1px;
+    background: currentColor;
+    transition:
+      transform 0.2s,
+      top 0.2s;
+  }
+  .menu-icon::before {
+    top: 3px;
+  }
+  .menu-icon::after {
+    top: 11px;
+  }
+  [aria-expanded='true'] .menu-icon::before {
+    top: 7px;
+    transform: rotate(45deg);
+  }
+  [aria-expanded='true'] .menu-icon::after {
+    top: 7px;
+    transform: rotate(-45deg);
+  }
+  body[data-page] .header nav {
+    display: none;
+    position: absolute;
+    inset: calc(100% + 10px) 16px auto auto;
+    width: min(420px, calc(100% - 32px));
+    max-height: calc(100dvh - 160px);
+    overflow-y: auto;
+    padding: 14px 22px 22px;
+    gap: 0;
+    align-items: stretch;
+    border: 1px solid #b08b5470;
+    border-top: 2px solid var(--gold-light);
+    border-radius: 12px;
+    background: linear-gradient(135deg, #191610, #090909 65%);
+    box-shadow: 0 20px 50px #000b;
+  }
+  body[data-page] .header nav.open {
+    display: flex;
+  }
+  body[data-page] .header nav > a:not(.button) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 58px;
+    padding: 14px 4px;
+    border-bottom: 1px solid #b08b5438;
+    color: #f0ebe0;
+    font-size: 19px;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0.02em;
+  }
+  body[data-page] .header nav > a::after {
+    content: '↗';
+    color: var(--gold);
+    font-size: 20px;
+  }
+  body[data-page] .header nav > a:hover {
+    color: var(--gold-light);
+  }
+  body[data-page] .header nav .button {
+    margin-top: 20px;
+    min-height: 48px;
+    width: 100%;
+  }
+}
