@@ -8,7 +8,7 @@
   "workTitle": "A little inspiration\nfor your home.",
   "workNote": "A closer look at what\u2019s possible.",
   "aboutTitle": "Meet Dillon.",
-  "aboutText": "Dillon is the owner and operator of a fully insured, small, veteran-owned business located in Sussex, WI. With every project, he takes a hands-on, personalized approach to dial in what\u2019s needed to tailor your project to your specific needs. Communication is something he prides himself on to make your project a stress-free process that you can be excited about throughout. The goal is simple: a space you\u2019ll love coming home to.",
+  "aboutText": "Dillon is the owner and operator of a fully insured, small, veteran-owned business located in Sussex, WI. With every project, he takes a hands-on, personalized approach to dial in what\u2019s needed to tailor your project to your specific needs. Communication is something he prides himself on to make your project a stress-free process that you can be excited about throughout.",
   "processTitle": "A simple, straightforward process.",
   "process": [
     {
@@ -30,5 +30,6 @@
   "phone": "(262) 719-0348",
   "logo": "assets/brand-original.jpg",
   "marble": "assets/marble.png",
-  "imageNotice": "Browse our project photos by job type."
+  "imageNotice": "Browse our project photos by job type.",
+  "aboutClosing": "The goal is simple: a space you\u2019ll love coming home to."
 }

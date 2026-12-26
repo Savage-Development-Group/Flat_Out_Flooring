@@ -64,6 +64,7 @@ function applyHome() {
     '.section-note': h.workNote,
     '#about h2': h.aboutTitle,
     '#about-text': h.aboutText,
+    '#about-closing': h.aboutClosing || '',
     '.process h2': h.processTitle,
     '.contact h2': h.contactTitle,
     '.contact-inner>p:not(.eyebrow)': h.contactText,

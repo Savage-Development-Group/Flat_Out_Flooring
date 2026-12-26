@@ -236,3 +236,12 @@ body[data-page='home'] .hero-copy h1 {
     width: 100%;
   }
 }
+
+/* Give the owner's closing promise a distinct, content-editable emphasis. */
+body[data-page='home'] #about .about-closing {
+  margin-top: 24px;
+  color: var(--gold);
+}
+.about-closing:empty {
+  display: none;
+}

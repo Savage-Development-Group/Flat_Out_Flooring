@@ -74,6 +74,12 @@
               "widget": "text"
             },
             {
+              "name": "aboutClosing",
+              "label": "About closing statement",
+              "widget": "text",
+              "required": false
+            },
+            {
               "name": "processTitle",
               "label": "Process Title",
               "widget": "string"
