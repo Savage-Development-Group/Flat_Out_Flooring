@@ -218,9 +218,14 @@ body[data-page='home'] .hero-copy h1 {
     letter-spacing: 0.02em;
   }
   body[data-page] .header nav > a::after {
-    content: '↗';
-    color: var(--gold);
-    font-size: 20px;
+    content: '';
+    width: 7px;
+    height: 7px;
+    margin-right: 4px;
+    border-top: 1.5px solid var(--gold);
+    border-right: 1.5px solid var(--gold);
+    transform: rotate(45deg);
+    flex-shrink: 0;
   }
   body[data-page] .header nav > a:hover {
     color: var(--gold-light);
