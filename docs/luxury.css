@@ -24,7 +24,7 @@ body[data-page] * {
  */
 body[data-page] main > section:is(.section, .hero, .contact, #about, #work) {
   border-top: 0;
-  border-bottom: 3px solid var(--gold-mid);
+  border-bottom: 2px solid var(--gold-mid);
   border-image: linear-gradient(
       90deg,
       var(--gold-mid) 0%,
