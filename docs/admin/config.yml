@@ -59,11 +59,6 @@
               "widget": "string"
             },
             {
-              "name": "workNote",
-              "label": "Work Note",
-              "widget": "string"
-            },
-            {
               "name": "aboutTitle",
               "label": "About Title",
               "widget": "text"

@@ -61,7 +61,6 @@ function applyHome() {
     '.section-heading h2': h.servicesTitle,
     '#work .eyebrow': h.workEyebrow,
     '#work h2': h.workTitle,
-    '.section-note': h.workNote,
     '#about h2': h.aboutTitle,
     '#about-text': h.aboutText,
     '#about-closing': h.aboutClosing || '',
