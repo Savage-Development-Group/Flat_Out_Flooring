@@ -56,9 +56,7 @@ function setText(selector, value) {
 function applyHome() {
   const h = data.home;
   const map = {
-    '.hero .eyebrow': h.heroEyebrow,
     '.hero h1': h.heroTitle,
-    '.hero-description': h.heroDescription,
     '.section-heading .eyebrow': h.servicesEyebrow,
     '.section-heading h2': h.servicesTitle,
     '#work .eyebrow': h.workEyebrow,

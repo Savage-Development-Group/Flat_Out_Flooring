@@ -18,18 +18,8 @@
           "file": "docs/content/home.json",
           "fields": [
             {
-              "name": "heroEyebrow",
-              "label": "Hero Eyebrow",
-              "widget": "string"
-            },
-            {
               "name": "heroTitle",
               "label": "Hero Title",
-              "widget": "text"
-            },
-            {
-              "name": "heroDescription",
-              "label": "Hero Description",
               "widget": "text"
             },
             {

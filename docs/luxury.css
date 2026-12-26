@@ -124,3 +124,11 @@ body[data-page] .header::before {
   opacity: 1;
   filter: grayscale(1) brightness(1.65) contrast(1.08);
 }
+
+/* Simplified hero: heading flows straight into the actions without empty copy slots. */
+body[data-page='home'] .hero-copy h1 {
+  font-size: clamp(44px, 4.7vw, 72px);
+  line-height: 1.08;
+  margin: 0 0 30px;
+  overflow-wrap: break-word;
+}
