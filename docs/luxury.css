@@ -19,9 +19,21 @@ body[data-page] * {
   font-family: var(--luxury-font) !important;
 }
 
+/* A metallic divider uses the existing logo palette, brightest at its center.
+ * Border-image avoids extra elements or conflicts with the marble pseudo-elements.
+ */
 body[data-page] main > section:is(.section, .hero, .contact, #about, #work) {
   border-top: 0;
-  border-bottom: 1px solid var(--gold-mid);
+  border-bottom: 3px solid var(--gold-mid);
+  border-image: linear-gradient(
+      90deg,
+      var(--gold-mid) 0%,
+      var(--gold) 30%,
+      var(--gold-light) 50%,
+      var(--gold) 70%,
+      var(--gold-mid) 100%
+    )
+    1;
 }
 body[data-page] main > .section {
   max-width: none;
