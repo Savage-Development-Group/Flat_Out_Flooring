@@ -10,21 +10,52 @@
   dialog.setAttribute('aria-labelledby', 'estimate-heading');
   // This template is developer-owned markup only. Never interpolate CMS or user input into innerHTML.
   dialog.innerHTML = `
-    <header class="estimate-heading"><p class="estimate-eyebrow">LET’S TALK ABOUT YOUR PROJECT</p><h2 id="estimate-heading">Request an estimate</h2><button type="button" class="estimate-close" aria-label="Close estimate form">×</button></header>
-    <div class="estimate-body"><form id="estimate-form">
-      <p class="estimate-intro">Tell us what you have in mind. We’ll be in touch to discuss the details.</p>
-      <div class="estimate-fields">
-        <label class="estimate-wide">Name<input name="name" autocomplete="name" required maxlength="120"></label>
-        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required maxlength="40"></label>
-        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
-        <label class="estimate-wide">Requested start date <span>(optional)</span><input name="requested_start_date" type="date"><small>Not sure yet? Leave this blank.</small></label>
-        <label class="estimate-wide">Job description<textarea name="description" rows="4" required maxlength="5000" placeholder="What would you like done? Include the job type, location and any helpful details."></textarea></label>
+    <header class="estimate-heading">
+      <h2 id="estimate-heading">Let’s talk about your project</h2>
+      <button type="button" class="estimate-close" aria-label="Close estimate form">×</button>
+    </header>
+    <div class="estimate-body">
+      <form id="estimate-form">
+        <div class="estimate-fields">
+          <label class="estimate-wide">
+            Name
+            <input name="name" autocomplete="name" required maxlength="120">
+          </label>
+          <label>
+            Phone number
+            <input name="phone" type="tel" autocomplete="tel" required maxlength="40">
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required maxlength="254">
+          </label>
+          <label class="estimate-wide">
+            Address
+            <input name="address" autocomplete="street-address" required maxlength="300">
+          </label>
+          <label class="estimate-wide">
+            Desired start date
+            <input name="desired_start_date" type="date" required>
+          </label>
+          <label class="estimate-wide">
+            Job description
+            <textarea name="description" rows="4" required maxlength="5000"
+              placeholder="What type of project are you looking to have done? Any details help!"></textarea>
+          </label>
+        </div>
+        <div class="estimate-trap" aria-hidden="true">
+          <label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <p id="estimate-status" class="estimate-status" role="status" aria-live="polite"></p>
+        <button class="button estimate-submit" type="submit">Send estimate request</button>
+      </form>
+      <div class="estimate-success" hidden tabindex="-1">
+        <span class="estimate-check" aria-hidden="true">✓</span>
+        <h3>Request sent successfully!</h3>
+        <p>Your request has been accepted. Thank you for telling us about your project.</p>
+        <button type="button" class="button estimate-done">Done</button>
       </div>
-      <div class="estimate-trap" aria-hidden="true"><label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
-      <p class="estimate-privacy">Your details will be sent through FormSubmit to our team to respond to your request.</p>
-      <p id="estimate-status" class="estimate-status" role="status" aria-live="polite"></p>
-      <button class="button estimate-submit" type="submit">Send estimate request</button>
-    </form><div class="estimate-success" hidden tabindex="-1"><span class="estimate-check" aria-hidden="true">✓</span><h3>Request sent successfully!</h3><p>Your request has been accepted. Thank you for telling us about your project.</p><button type="button" class="button estimate-done">Done</button></div></div>`;
+    </div>`;
   document.body.append(dialog);
   const form = dialog.querySelector('form');
   const status = dialog.querySelector('#estimate-status');

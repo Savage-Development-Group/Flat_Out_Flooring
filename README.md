@@ -102,7 +102,7 @@ editing, image upload and publishing in addition to the public website.
 ## Estimate form and handoff
 
 Any element with `data-estimate-trigger` opens the same native dialog on that page.
-Name, phone, email and job description are required; requested start date is optional.
+Name, phone, email, address, desired start date and job description are all required.
 The form blocks repeated clicks while sending and keeps entered values after an error.
 A honeypot complements the provider's spam filtering; it does not replace server-side controls.
 
