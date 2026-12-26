@@ -116,3 +116,11 @@ body[data-page] :focus-visible {
     padding-inline: 23px;
   }
 }
+
+/* Match the extended header marble to the brighter veins in the original logo.
+ * Filter only the texture layer so the logo, text and gold controls stay unchanged.
+ */
+body[data-page] .header::before {
+  opacity: 1;
+  filter: grayscale(1) brightness(1.65) contrast(1.08);
+}
