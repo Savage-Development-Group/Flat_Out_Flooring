@@ -65,7 +65,7 @@ body.estimate-open {
 }
 .estimate-fields {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 1fr 1fr;
   gap: 18px;
 }
 .estimate-fields label {
@@ -86,23 +86,6 @@ body.estimate-open {
   color: #645e52;
 }
 .estimate-fields input,
-/* iOS date controls can retain native intrinsic sizing and exceed their label.
- * Remove that appearance while retaining type=date and its native picker.
- */
-.estimate-fields input[type='date'] {
-  -webkit-appearance: none;
-  appearance: none;
-  display: block;
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  min-inline-size: 0;
-  box-sizing: border-box;
-}
-.estimate-fields input[type='date']::-webkit-date-and-time-value {
-  min-width: 0;
-  text-align: left;
-}
 .estimate-fields textarea {
   box-sizing: border-box;
   width: 100%;
@@ -116,23 +99,6 @@ body.estimate-open {
   font-size: 16px;
   font-weight: 400;
   padding: 11px 12px;
-}
-/* iOS date controls can retain native intrinsic sizing and exceed their label.
- * Remove that appearance while retaining type=date and its native picker.
- */
-.estimate-fields input[type='date'] {
-  -webkit-appearance: none;
-  appearance: none;
-  display: block;
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  min-inline-size: 0;
-  box-sizing: border-box;
-}
-.estimate-fields input[type='date']::-webkit-date-and-time-value {
-  min-width: 0;
-  text-align: left;
 }
 .estimate-fields textarea {
   resize: vertical;
@@ -207,4 +173,14 @@ body.estimate-open {
   .estimate-modal .estimate-heading {
     padding-left: 20px;
   }
+}
+
+/* Keep the native date appearance; constrain its outer width to the label.
+ * WebKit's fill-available sizing accounts for the native control's padding.
+ */
+.estimate-fields input[type='date'] {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  width: -webkit-fill-available;
 }
