@@ -9,19 +9,23 @@
   "workNote": "A closer look at what\u2019s possible.",
   "aboutTitle": "Meet Dillon.",
   "aboutText": "Dillon is the owner and operator of a fully insured, small, veteran-owned business located in Sussex, WI. With every project, he takes a hands-on, personalized approach to dial in what\u2019s needed to tailor your project to your specific needs. Communication is something he prides himself on to make your project a stress-free process that you can be excited about throughout.",
-  "processTitle": "A simple, straightforward process.",
+  "processTitle": "Our Process",
   "process": [
     {
-      "title": "Talk with us.",
-      "text": "Share your ideas, your space, and what matters most to you."
+      "title": "Let\u2019s Get Together",
+      "text": "Share your inspiration and what details matter most to you."
     },
     {
-      "title": "Make a plan.",
-      "text": "Work through materials, details, and the next steps together."
+      "title": "Make a Plan",
+      "text": "We finalize all selections, answer any remaining questions and agree on a start date."
     },
     {
-      "title": "Enjoy your space.",
-      "text": "Thoughtful installation and finishing details bring it all together."
+      "title": "Work Begins",
+      "text": "Consistent communication prior to and throughout your project keeps you informed and eager to enjoy your finished project."
+    },
+    {
+      "title": "Enjoy",
+      "text": "Feel the value in smiles when you use your new space."
     }
   ],
   "contactTitle": "Ready To Transform\nYour Space?",

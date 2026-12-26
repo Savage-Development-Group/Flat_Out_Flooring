@@ -100,8 +100,9 @@
                   "widget": "text"
                 }
               ],
-              "min": 3,
-              "max": 3
+              "min": 4,
+              "max": 4,
+              "hint": "Four steps, in order: conversation, planning, work, and enjoying the finished space. Icons follow this order."
             },
             {
               "name": "contactTitle",

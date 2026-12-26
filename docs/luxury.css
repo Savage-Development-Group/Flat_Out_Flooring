@@ -298,3 +298,28 @@ body[data-page='home'] .service-area {
     margin-bottom: 24px;
   }
 }
+
+/* Four process steps: one row on desktop, paired on tablet, stacked on phones. */
+body[data-page='home'] .process-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+}
+body[data-page='home'] .process-grid article {
+  max-width: none;
+  margin: 0;
+}
+@media (max-width: 1000px) {
+  body[data-page='home'] .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 28px;
+  }
+}
+@media (max-width: 540px) {
+  body[data-page='home'] .process-grid {
+    grid-template-columns: 1fr;
+  }
+  body[data-page='home'] .process-grid article {
+    max-width: 360px;
+    margin-inline: auto;
+  }
+}
