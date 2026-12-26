@@ -245,3 +245,56 @@ body[data-page='home'] #about .about-closing {
 .about-closing:empty {
   display: none;
 }
+
+/* Service locations use real list markup and adapt without truncating longer names. */
+body[data-page='home'] .service-area {
+  background: #080808;
+}
+.service-area h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.service-area-cities {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 32px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.service-area-cities li {
+  position: relative;
+  padding: 16px 0 16px 22px;
+  border-bottom: 1px solid #b08b5433;
+  color: #f0ebe0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.service-area-cities li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 27px;
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+@media (max-width: 900px) {
+  .service-area-cities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 24px;
+  }
+}
+@media (max-width: 480px) {
+  .service-area-cities {
+    gap: 0 16px;
+  }
+  .service-area-cities li {
+    font-size: 16px;
+    padding-left: 16px;
+  }
+  .service-area h2 {
+    margin-bottom: 24px;
+  }
+}

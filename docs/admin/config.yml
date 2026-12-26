@@ -149,6 +149,21 @@
               "name": "imageNotice",
               "label": "Image Notice",
               "widget": "string"
+            },
+            {
+              "name": "serviceAreaTitle",
+              "label": "Service area heading",
+              "widget": "string"
+            },
+            {
+              "name": "serviceAreaCities",
+              "label": "Service area cities and regions",
+              "widget": "list",
+              "field": {
+                "name": "city",
+                "label": "City or region",
+                "widget": "string"
+              }
             }
           ]
         },

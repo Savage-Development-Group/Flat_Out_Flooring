@@ -99,6 +99,12 @@ function applyHome() {
     a.textContent = h.phone;
   });
   setText('.image-disclaimer', h.imageNotice);
+  // Keep the static list as a fallback for older CMS records lacking these fields.
+  if (h.serviceAreaTitle) setText('#service-area-heading', h.serviceAreaTitle);
+  const serviceArea = $('#service-area-cities');
+  if (serviceArea && Array.isArray(h.serviceAreaCities)) {
+    serviceArea.replaceChildren(...h.serviceAreaCities.map((city) => node('li', '', city)));
+  }
 }
 // Service IDs become URL parameters and must remain stable when editing marketing copy.
 function serviceCards() {

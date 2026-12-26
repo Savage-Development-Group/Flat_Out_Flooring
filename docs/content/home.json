@@ -31,5 +31,28 @@
   "logo": "assets/brand-original.jpg",
   "marble": "assets/marble.png",
   "imageNotice": "Browse our project photos by job type.",
-  "aboutClosing": "The goal is simple: a space you\u2019ll love coming home to."
+  "aboutClosing": "The goal is simple: a space you\u2019ll love coming home to.",
+  "serviceAreaTitle": "Our Service Area",
+  "serviceAreaCities": [
+    "Stonebank",
+    "Slinger",
+    "Dousman",
+    "Elm Grove",
+    "Hartland",
+    "Menomonee Falls",
+    "Nashotah",
+    "New Berlin",
+    "Sussex",
+    "Wales",
+    "Hartford",
+    "Mukwonago",
+    "Merton",
+    "Brookfield",
+    "Delafield",
+    "Oconomowoc",
+    "Pewaukee",
+    "North Lake",
+    "Waukesha County",
+    "Lake Country area and surrounding cities"
+  ]
 }
