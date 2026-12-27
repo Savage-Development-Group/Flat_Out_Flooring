@@ -1,64 +1,96 @@
 {
   "services": [
     {
-      "id": "flooring",
-      "title": "Flooring",
-      "headline": "Beautiful floors, made for everyday life.",
-      "description": "From LVP and LVT to carpet squares and tile, find a floor that fits your space and the way you use it.",
-      "features": ["LVP / LVT", "Carpet squares", "Tile flooring"],
-      "categories": ["lvp-lvt", "carpet-squares", "tile-flooring"],
-      "image": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
-      "demoClass": "",
+      "position": "center",
       "alt": "Flooring project photo",
-      "position": "center"
+      "headline": "Beautiful floors, made for everyday life.",
+      "demoClass": "",
+      "title": "Flooring",
+      "id": "flooring",
+      "image": "assets/gallery/lvp-lvt/lvp-lvt-002.webp",
+      "categories": [
+        "lvp-lvt",
+        "carpet-squares",
+        "tile-flooring"
+      ],
+      "description": "From Tile to LVP/LVT and carpet squares, find a floor that fits your space and the way you use it.",
+      "features": [
+        "LVP / LVT",
+        "Carpet squares",
+        "Tile flooring"
+      ]
     },
     {
-      "id": "showers",
-      "title": "Showers",
-      "headline": "A fresh start to every day.",
-      "description": "Bring comfort and character to your bathroom with thoughtful tile layouts and a carefully planned shower space.",
-      "features": ["Tile layouts", "Shower systems", "Finishing details"],
-      "categories": ["showers"],
-      "image": "assets/gallery/showers/showers-023.webp",
-      "demoClass": "",
+      "position": "center",
       "alt": "Showers project photo",
-      "position": "center"
+      "headline": "A fresh start to every day.",
+      "demoClass": "",
+      "title": "Showers",
+      "id": "showers",
+      "image": "assets/gallery/showers/showers-023.webp",
+      "categories": [
+        "showers"
+      ],
+      "description": "Bring luxury and character to your bathroom with intentional tile layouts and a carefully planned shower space.",
+      "features": [
+        "Tile layouts",
+        "Shower systems",
+        "Finishing details"
+      ]
     },
     {
-      "id": "backsplashes",
-      "title": "Backsplashes",
-      "headline": "Small details. A lasting impression.",
-      "description": "Give your kitchen a distinctive finishing touch with a backsplash that brings your materials and colors together.",
-      "features": ["Material selection", "Pattern and layout", "Clean transitions"],
-      "categories": ["backsplashes"],
-      "image": "assets/gallery/backsplashes/backsplashes-019.webp",
-      "demoClass": "",
+      "position": "center",
       "alt": "Backsplashes project photo",
-      "position": "center"
+      "headline": "Small details. A lasting impression.",
+      "demoClass": "",
+      "title": "Backsplashes",
+      "id": "backsplashes",
+      "image": "assets/gallery/backsplashes/backsplashes-019.webp",
+      "categories": [
+        "backsplashes"
+      ],
+      "description": "Elevate your kitchen with a personal finishing touch by adding a backsplash that brings your materials and colors together. ",
+      "features": [
+        "Material selection",
+        "Pattern and layout",
+        "Clean transitions"
+      ]
     },
     {
-      "id": "staircases",
-      "title": "Staircases",
-      "headline": "Connect your home beautifully.",
-      "description": "Bring a cohesive look to the transitions between levels. Talk with us about your staircase, materials, and finish details.",
-      "features": ["Material coordination", "Transitions", "Finish details"],
-      "categories": ["staircases"],
-      "image": "assets/gallery/staircases/staircases-002.webp",
-      "demoClass": "",
+      "position": "center 65%",
       "alt": "Staircases project photo",
-      "position": "center 65%"
+      "headline": "Connect your home beautifully.",
+      "demoClass": "",
+      "title": "Staircases",
+      "id": "staircases",
+      "image": "assets/gallery/staircases/staircases-002.webp",
+      "categories": [
+        "staircases"
+      ],
+      "description": "Give your outdated staircase a facelift utilizing overlay engineered stair treads and risers",
+      "features": [
+        "Material coordination",
+        "Transitions",
+        "Finish details"
+      ]
     },
     {
-      "id": "fireplaces",
-      "title": "Fireplaces",
-      "headline": "Make the hearth the focal point.",
-      "description": "Create a welcoming centerpiece with tile and stone finishes that complement the character of your home.",
-      "features": ["Tile and stone", "Surround design", "Thoughtful detailing"],
-      "categories": ["fireplaces"],
-      "image": "assets/gallery/fireplaces/fireplaces-001.webp",
-      "demoClass": "",
+      "position": "center 75%",
       "alt": "Fireplaces project photo",
-      "position": "center 75%"
+      "headline": "Make the hearth the focal point.",
+      "demoClass": "",
+      "title": "Fireplaces",
+      "id": "fireplaces",
+      "image": "assets/gallery/fireplaces/fireplaces-001.webp",
+      "categories": [
+        "fireplaces"
+      ],
+      "description": "Create a bold focal point with tile or stone finishes that commands respect for the character of your home",
+      "features": [
+        "Tile and stone",
+        "Surround design",
+        "Thoughtful detailing"
+      ]
     }
   ]
 }
