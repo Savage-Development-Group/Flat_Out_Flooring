@@ -87,16 +87,19 @@ function applyHome() {
     document.documentElement.style.setProperty('--footer-logo', `url("${safeImage(h.logo)}")`);
   if (safeImage(h.marble))
     document.documentElement.style.setProperty('--marble-image', `url("${safeImage(h.marble)}")`);
-  // Footer social email is intentionally fixed in index.html; estimate routing is configured separately.
-  document.querySelectorAll('a[href^="mailto:"]:not(.footer-social a)').forEach((a) => {
-    a.href =
-      'mailto:' + encodeURIComponent(h.email).replace('%40', '@') + '?subject=Project%20estimate';
-    if (a.classList.contains('footer-email')) a.textContent = h.email;
+  // Update contact text inside its span so inline icons survive CMS refreshes.
+  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+    a.href = 'mailto:' + encodeURIComponent(h.email).replace('%40', '@');
+    const label = a.querySelector('[data-footer-email]');
+    if (label) label.textContent = h.email;
   });
   document.querySelectorAll('a[href^="tel:"]').forEach((a) => {
     a.href = 'tel:' + h.phone.replace(/[^+0-9]/g, '');
-    a.textContent = h.phone;
+    const label = a.querySelector('[data-footer-phone]');
+    if (label) label.textContent = h.phone;
+    else a.textContent = h.phone;
   });
+  if (h.footerDescription) setText('.unified-footer-description', h.footerDescription);
   setText('.image-disclaimer', h.imageNotice);
   // Keep the static list as a fallback for older CMS records lacking these fields.
   if (h.serviceAreaTitle) setText('#service-area-heading', h.serviceAreaTitle);
@@ -287,7 +290,7 @@ document.addEventListener('keydown', (event) => {
 matchMedia('(max-width: 900px)').addEventListener('change', () => setMenuOpen(false));
 $('#close-viewer').onclick = () => $('#viewer').close();
 $('#viewer').addEventListener('close', () => document.body.classList.remove('modal-open'));
-$('#year').textContent = new Date().getFullYear();
+// Footer copyright year is fixed at 2020 by owner request.
 // Load the category index first, then its independent CMS-managed files.
 // Render only after the complete content set is ready; surface failures without replacing the static page.
 (async () => {

@@ -38,9 +38,10 @@ are GitHub commits and require pulling the latest changes into the local checkou
 | `docs/js/content.js` | Unused prototype manifest; not a live content source |
 
 All three public pages load the shared controller and contain its required navigation,
-photo-viewer and year elements. `body[data-page]` determines page-specific rendering.
-Header and non-home footer markup is duplicated, not generated; keep related templates
-in sync when changing shared navigation. Homepage footer styling is intentionally distinct.
+photo-viewer elements. `body[data-page]` determines page-specific rendering.
+Header and footer markup is duplicated, not generated; keep all three templates
+in sync when changing navigation or footer layout. The unified footer uses a fixed
+© 2020 copyright line at the owner’s request.
 
 Use relative paths for site assets and content so deployment under `/Flat_Out_Flooring/`
 continues to work. CMS text is rendered with `textContent`; do not replace this with
@@ -109,7 +110,7 @@ A honeypot complements the provider's spam filtering; it does not replace server
 The public destination is `content/estimate.json`, editable in Turbo under
 **Website content → Estimate form delivery**. It currently points to
 `damian@savagedevgroup.com` for testing. This is separate from the business contact email
-and the footer's explicit `mailto:flatoutflooringllc@gmail.com` link.
+and the footer contact links, which use the business email and phone from home.json.
 
 Delivery uses https://formsubmit.co/ through its AJAX endpoint. A new recipient requires
 email activation. Provider acceptance triggers the success view; it does not prove inbox
@@ -176,3 +177,7 @@ in browser code.
 
 The luxury theme preserves content and section order. Update its content-hash URL in all
 three public HTML files whenever `luxury.css` changes, just as for `styles.css`.
+
+The unified footer description is editable through `footerDescription` in homepage content.
+Its service list and Facebook/Instagram destinations are maintained in all three HTML templates.
+Contact updates target inner text spans to preserve the phone and envelope icons.

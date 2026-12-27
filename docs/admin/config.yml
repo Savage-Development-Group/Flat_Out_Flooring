@@ -160,6 +160,11 @@
                 "label": "City or region",
                 "widget": "string"
               }
+            },
+            {
+              "name": "footerDescription",
+              "label": "Footer company description",
+              "widget": "text"
             }
           ]
         },
