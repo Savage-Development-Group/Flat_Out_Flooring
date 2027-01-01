@@ -669,7 +669,11 @@ body[data-page='gallery'] .gallery-intro h1 {
 }
 body[data-page='gallery'] .gallery-intro {
   border-bottom: 0;
-  padding-bottom: 0;
+  padding-block: clamp(40px, 6vw, 72px);
+  text-align: center;
+}
+body[data-page='gallery'] .gallery-intro h1 {
+  max-width: none;
 }
 body[data-page='gallery'] .gallery-intro + .work {
   padding-top: 32px;
