@@ -763,7 +763,7 @@ body.modal-open {
    a separate unbranded texture extends naturally across header and footer. */
 .header:before,
 .contact:before {
-  background-image: url('assets/marble.png');
+  background-image: url('assets/marble.webp');
   background-size: cover;
   background-position: center;
   filter: none;
@@ -772,7 +772,7 @@ body.modal-open {
 /* Content-managed pages and consistent image frames */
 .header:before,
 .contact:before {
-  background-image: var(--marble-image, url('assets/marble.png'));
+  background-image: var(--marble-image, url('assets/marble.webp'));
 }
 h1,
 h2,
@@ -1113,7 +1113,7 @@ body[data-page='home'] #about:before {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: var(--marble-image, url('assets/marble.png')) center/cover;
+  background: var(--marble-image, url('assets/marble.webp')) center/cover;
   opacity: 0.15;
 }
 body[data-page='home'] #about .eyebrow {
@@ -1291,7 +1291,7 @@ body[data-page='home'] .contact {
 }
 body[data-page='home'] .contact:before {
   display: block;
-  background-image: var(--marble-image, url('assets/marble.png'));
+  background-image: var(--marble-image, url('assets/marble.webp'));
   background-position: center;
   background-size: cover;
   opacity: 0.75;
@@ -1762,7 +1762,7 @@ body[data-page='home'] .process:before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: var(--marble-image, url('assets/marble.png')) center/cover;
+  background: var(--marble-image, url('assets/marble.webp')) center/cover;
   filter: grayscale(1);
   opacity: 0.16;
 }

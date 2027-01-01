@@ -48,7 +48,7 @@ The hero image is the background on `.hero-photo`; keep its `aria-label` accurat
 
 Reviews are `figure.review-slide` blocks in `index.html`. Edit the blockquote and
 attribution there. Only the first slide starts without `hidden`; JavaScript handles
-rotation, arrows, and reduced-motion preferences. Update slide aria-label counts
+rotation, Pause/Play, arrows, and reduced-motion preferences. Update slide aria-label counts
 when adding or removing reviews.
 
 ## Service pages and SEO
@@ -93,3 +93,16 @@ that connection in the account settings if it is no longer needed.
 
 Everything under `docs/` is public. `.gitignore` excludes local originals, client notes,
 credentials and `output/` review artifacts; it cannot protect already-tracked files.
+
+
+## Launch preparation and audit
+
+See `audits/2027-01-01.md` for the SEO, accessibility and responsive audit, evidence,
+limitations and launch checklist. Indexing and the test recipient remain unchanged.
+
+`python3 scripts/prepare-launch.py --base-url https://YOUR-APPROVED-DOMAIN/ --output /tmp/fof-launch`
+creates a **separate** launch candidate with canonical URLs, sitemap, robots.txt,
+social metadata and factual business structured data. It refuses to overwrite an existing
+folder or the preview source. Review it before deploying. It does not configure DNS,
+HTTPS, redirects, Search Console, or the owner's email recipient. Those remain launch tasks.
+The duplicate gallery entry canonicalizes to `gallery-lvp-lvt.html` in that candidate.

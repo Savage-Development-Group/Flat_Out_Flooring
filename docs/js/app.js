@@ -35,6 +35,7 @@ if (document.body.dataset.page === 'home') {
       document.querySelectorAll('#gallery [data-category]').forEach((card) => {
         card.hidden = card.dataset.category !== button.dataset.id;
       });
+      $('#gallery-status').textContent = `${button.textContent.trim()} gallery selected.`;
     });
   });
 }

@@ -31,7 +31,12 @@
       success.hidden = true;
       status.textContent = '';
     }
-    opener?.focus();
+    // A mobile navigation trigger is hidden after the menu closes.
+    // Return focus to the visible menu toggle instead of losing the keyboard position.
+    const returnTarget = opener?.getClientRects().length
+      ? opener
+      : document.querySelector('.menu-toggle');
+    returnTarget?.focus();
   });
   form.addEventListener('submit', async (event) => {
     event.preventDefault();

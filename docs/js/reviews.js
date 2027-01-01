@@ -7,10 +7,12 @@
   const reviews = [...slides.children];
   if (reviews.length < 2) return;
   // Rotation respects reduced motion and pauses during hover/focus or when the section/tab is hidden.
+  const rotationButton = section.querySelector('#review-pause');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0,
     timer,
     paused = reducedMotion.matches,
+    explicitPlay = false,
     hovered = false,
     focused = false,
     visible = false;
@@ -26,15 +28,25 @@
   // Always clear the previous timer before reevaluating whether rotation should run.
   const schedule = () => {
     clearInterval(timer);
-    slides.setAttribute('aria-live', paused || focused ? 'polite' : 'off');
-    if (!paused && !hovered && !focused && visible && !document.hidden)
-      timer = setInterval(() => show(index + 1), 7000);
+    const playing = !paused && (explicitPlay || (!hovered && !focused));
+    slides.setAttribute('aria-live', playing ? 'off' : 'polite');
+    rotationButton.textContent = paused ? 'Play reviews' : 'Pause reviews';
+    if (playing && visible && !document.hidden) timer = setInterval(() => show(index + 1), 7000);
+  };
+  rotationButton.onclick = () => {
+    paused = !paused;
+    explicitPlay = !paused;
+    schedule();
   };
   section.querySelector('#review-prev').onclick = () => {
+    paused = true;
+    explicitPlay = false;
     show(index - 1);
     schedule();
   };
   section.querySelector('#review-next').onclick = () => {
+    paused = true;
+    explicitPlay = false;
     show(index + 1);
     schedule();
   };
@@ -46,8 +58,13 @@
     hovered = false;
     schedule();
   });
-  section.addEventListener('focusin', () => {
+  section.addEventListener('focusin', (event) => {
     focused = true;
+    // Keyboard interaction stops rotation until the visitor explicitly starts it again.
+    if (event.target !== rotationButton || event.target.matches(':focus-visible')) {
+      paused = true;
+      explicitPlay = false;
+    }
     schedule();
   });
   section.addEventListener('focusout', (event) => {
@@ -59,6 +76,7 @@
   document.addEventListener('visibilitychange', schedule);
   reducedMotion.addEventListener('change', (event) => {
     paused = event.matches;
+    explicitPlay = false;
     schedule();
   });
   new IntersectionObserver(

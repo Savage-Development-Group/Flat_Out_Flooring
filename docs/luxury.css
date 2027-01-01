@@ -901,7 +901,7 @@ body[data-page='service'] .service-contact {
   text-align: center;
   background:
     linear-gradient(#0009, #0009),
-    var(--marble-image, url('assets/marble.png')) center / cover;
+    var(--marble-image, url('assets/marble.webp')) center / cover;
 }
 .service-contact .contact-inner {
   max-width: 800px;
@@ -1023,4 +1023,44 @@ body[data-page='service'] .service-overview {
   .service-project-grid-labeled .gallery-photo {
     aspect-ratio: 4 / 3;
   }
+}
+
+/* Audit fixes: visible keyboard focus, readable rotation control, and a usable service index. */
+body[data-page] .skip {
+  color: #080808;
+  z-index: 1000;
+}
+body[data-page] .review-pause {
+  color: var(--gold);
+}
+body[data-page] .service-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+body[data-page] .service-index h1 {
+  flex-basis: 100%;
+  margin-bottom: 12px;
+}
+/* Focused content must remain visible below the sticky navigation. */
+main :is(a, button, summary, input, textarea) {
+  scroll-margin-top: 150px;
+}
+@media (max-width: 900px) {
+  main :is(a, button, summary, input, textarea) {
+    scroll-margin-top: 110px;
+  }
+}
+
+/* Let long headings reflow when visitors increase letter/word spacing. */
+.hero > div,
+.service-overview > div {
+  min-width: 0;
+}
+body[data-page='home'] .hero-copy h1,
+.service-overview h1 {
+  overflow-wrap: anywhere;
+}
+body[data-page] .contact h2 {
+  overflow-wrap: anywhere;
 }
