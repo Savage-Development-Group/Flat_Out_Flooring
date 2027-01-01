@@ -57,7 +57,6 @@ function applyHome() {
   const h = data.home;
   const map = {
     '.hero h1': h.heroTitle,
-    '.section-heading .eyebrow': h.servicesEyebrow,
     '.section-heading h2': h.servicesTitle,
     '#work h2': h.workTitle,
     '.gallery-intro h1': h.workTitle,

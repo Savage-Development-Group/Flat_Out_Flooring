@@ -39,11 +39,6 @@
               "widget": "string"
             },
             {
-              "name": "servicesEyebrow",
-              "label": "Services Eyebrow",
-              "widget": "string"
-            },
-            {
               "name": "servicesTitle",
               "label": "Services Title",
               "widget": "text"

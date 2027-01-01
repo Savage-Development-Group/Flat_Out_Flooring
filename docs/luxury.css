@@ -730,3 +730,17 @@ body[data-page='gallery'] .gallery-intro + .work {
     margin-bottom: 40px;
   }
 }
+
+/* Give the single services heading equal breathing room above and below. */
+body[data-page='home'] #services {
+  padding-top: clamp(40px, 5vw, 65px);
+}
+body[data-page='home'] #services .section-heading {
+  margin-bottom: clamp(40px, 5vw, 65px);
+  text-align: center;
+}
+body[data-page='home'] #services .section-heading h2 {
+  max-width: none;
+  margin: 0;
+  color: var(--gold);
+}
