@@ -709,16 +709,32 @@ body[data-page='gallery'] .gallery-intro h1 {
   white-space: pre-line;
   margin: 0;
 }
-body[data-page='gallery'] .gallery-intro {
-  border-bottom: 0;
-  padding-block: clamp(40px, 6vw, 72px);
-  text-align: center;
+/* A compact editorial introduction flows directly into the category controls.
+ * Override the shared section divider so the heading is not boxed into a separate band. */
+body[data-page='gallery'] main#main > section.gallery-intro {
+  border: 0;
+  border-image: none;
+  padding-top: clamp(32px, 4vw, 52px);
+  padding-bottom: 0;
+  text-align: left;
 }
 body[data-page='gallery'] .gallery-intro h1 {
-  max-width: none;
+  max-width: 720px;
+  white-space: normal;
+  text-wrap: balance;
+  font-size: clamp(32px, 3.5vw, 46px);
+  line-height: 1.15;
+}
+body[data-page='gallery'] .gallery-intro::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, var(--gold-light), var(--gold-mid));
 }
 body[data-page='gallery'] .gallery-intro + .work {
-  padding-top: 32px;
+  padding-top: 26px;
 }
 
 /* Balance the homepage gallery heading between its top divider and category controls on phones. */
