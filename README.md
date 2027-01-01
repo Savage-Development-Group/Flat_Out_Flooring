@@ -58,8 +58,10 @@ Homepage service photos and titles link directly to those pages. Content is avai
 without JavaScript. Old `service.html?service=...` and `gallery.html?category=...` links
 are supported by a small allowlisted redirect in `app.js`.
 
-The current article styling is intentionally preserved. The proposed shorter accordion
-layout is only a design mockup in `output/`; it has not been applied to the site.
+Service pages use a short visible overview, highlights, real project photos, and native
+`details`/`summary` disclosures. Supporting article text and FAQs remain in the HTML and
+are accessible without JavaScript. Edit the visible summary and expandable details in
+the same service HTML file. The shared footer is unchanged.
 
 Pages retain `noindex,nofollow` during development. Remove that directive when the owner
 approves search indexing; configure canonical URLs, sitemap, domain and HTTPS for launch.

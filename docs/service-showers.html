@@ -16,7 +16,7 @@
     <script defer="" src="js/app.js?v=501b6f3256ef"></script>
     <script defer="" src="js/estimate.js?v=f931ab0495c9"></script>
     <link href="estimate.css?v=9f92e77bd1cb" rel="stylesheet" />
-    <link href="luxury.css?v=e0217363059f" rel="stylesheet" />
+    <link href="luxury.css?v=65fa356a32d9" rel="stylesheet" />
   </head>
   <body data-page="service">
     <a class="skip" href="#main">Skip to content</a>
@@ -38,101 +38,163 @@
         </nav>
       </div>
     </header>
-    <main id="main"
-      ><section class="section service-hero" id="service-detail"
+    <main id="main">
+      <!-- Core service information stays visible. Supporting details use native HTML disclosures. -->
+      <section id="service-detail" class="section service-hero service-overview"
         ><div
-          ><p class="eyebrow">Flatout Flooring / Showers</p
-          ><h1>Custom Tile Showers in Sussex, WI: A Space Designed Around Your Routine</h1
+          ><p class="eyebrow">Flatout Flooring / Sussex, WI</p><h1>Custom Tile Showers</h1
           ><p class="intro-copy"
-            >A shower should feel thoughtfully planned every time you use it. From the tile pattern
-            to the finishing details, a successful project brings your style and practical
-            priorities together. Flatout Flooring works with homeowners in Sussex and surrounding
-            communities to create shower spaces with a personalized approach and clear
-            communication.</p
-          ><ul class="service-features"
-            ><li>Tile layouts</li
-            ><li>Shower systems</li
-            ><li>Finishing details</li></ul
+            >Bring your bathroom together with a shower designed around your style and routine.
+            Flatout Flooring serves Sussex, WI and surrounding communities with personalized
+            tilework and clear communication.</p
+          ><button class="button" type="button" data-estimate-trigger
+            >Request an estimate</button
           ></div
         ><div class="service-detail-photo"
           ><img
             alt="Showers project photo"
             decoding="async"
-            loading="lazy"
+            fetchpriority="high"
+            loading="eager"
             src="assets/gallery/showers/showers-023.webp"
-            style="object-position: center" /></div></section
-      ><section class="section service-article"
-        ><article aria-label="Showers project guide" class="service-article-inner"
-          ><section class="service-article-section"
-            ><h2>Begin with your vision for the bathroom</h2
-            ><p
-              >Think about what you enjoy in your current bathroom and what you would change. You
-              may want a more cohesive palette, a different tile layout, or a space that feels more
-              open. Bring inspiration photos, but also share the everyday details that matter to
-              you. A beautiful reference image is most useful when it is connected to the way you
-              want your own space to work.</p
-            ></section
-          ><section class="service-article-section"
-            ><h2>Choose a tile layout with intention</h2
-            ><p
-              >Tile size, color, texture, and grout lines all influence the finished appearance.
-              Consider how the shower relates to the bathroom floor, cabinetry, and other surfaces.
-              Discuss corners, edges, and any planned niches or accents before selections are
-              finalized. Thinking through these details together helps the design feel considered
-              from every angle.</p
-            ></section
-          ><section class="service-article-section"
-            ><h2>Look beyond the visible finish</h2
-            ><p
-              >A shower project includes important details beneath the tile as well as the surface
-              you see. Existing conditions, the shower system, drainage, and the scope of related
-              work should be reviewed during planning. Ask what is included in the proposal and how
-              any plumbing, glass, or other work will be coordinated. Clear expectations are as
-              important as the visual design.</p
-            ></section
-          ><section class="service-article-section"
-            ><h2>Know what to expect as work moves forward</h2
-            ><p
-              >Dillon emphasizes consistent communication before work begins and throughout the
-              project. Finalizing selections and discussing the schedule helps everyone understand
-              the next steps. Explore completed shower photos below, then get in touch with your
-              ideas and desired timing to start a conversation about your bathroom.</p
-            ></section
-          ><section class="service-faq"
-            ><h2>Common questions about showers</h2
-            ><details class="service-faq-item"
-              ><summary>Can I use inspiration photos to plan my shower?</summary
-              ><p
-                >Absolutely. Share the details you like about each image, such as the color, layout,
-                or overall feeling. Dillon can discuss how those ideas relate to your space and
-                project scope.</p
-              ></details
-            ><details class="service-faq-item"
-              ><summary>Does a shower estimate include the entire bathroom?</summary
-              ><p
-                >The scope is specific to your project. Identify whether you want shower tile only
-                or additional work, and confirm what is included before moving forward.</p
-              ></details
-            ></section
-          ></article
+            style="object-position: center" /></div
+      ></section>
+      <section class="section service-highlights"
+        ><h2>Thoughtful details. Beautiful results.</h2
+        ><div class="service-highlights-grid"
+          ><article
+            ><span class="gold-line" aria-hidden="true"></span><h3>Your style</h3
+            ><p>Tile layouts and finishes chosen around your vision.</p></article
+          ><article
+            ><span class="gold-line" aria-hidden="true"></span><h3>Considered details</h3
+            ><p>Plan edges, niches and accents before work begins.</p></article
+          ><article
+            ><span class="gold-line" aria-hidden="true"></span><h3>Clear communication</h3
+            ><p>Know the next steps throughout your project.</p></article
+          ></div
         ></section
-      ><section class="section"
-        ><p class="eyebrow">Explore the possibilities</p><h2>See the details up close.</h2
-        ><div class="category-links" id="service-categories"
-          ><a class="gallery-card" data-category="showers" href="gallery-showers.html"
+      >
+      <section class="section service-projects"
+        ><h2>See our work up close.</h2
+        ><div class="service-project-grid"
+          ><a
+            class="service-project"
+            href="gallery-showers.html"
+            aria-label="View custom tile showers project gallery"
             ><div class="gallery-photo"
               ><img
                 alt="Marble-look shower tile beside a freestanding bathtub"
                 decoding="async"
                 loading="lazy"
                 src="assets/gallery/showers/showers-023.webp"
-                style="object-position: center" /></div
-            ><div class="caption"><strong>Showers</strong></div></a
-          ></div
-        ><button class="button" data-estimate-trigger="" type="button"
-          >Discuss your project</button
+                style="object-position: center" /></div></a
+          ><a
+            class="service-project"
+            href="gallery-showers.html"
+            aria-label="View custom tile showers project gallery"
+            ><div class="gallery-photo"
+              ><img
+                alt="Showers project photo 01"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/showers/showers-001.webp"
+                style="object-position: center" /></div></a
+          ><a
+            class="service-project"
+            href="gallery-showers.html"
+            aria-label="View custom tile showers project gallery"
+            ><div class="gallery-photo"
+              ><img
+                alt="Showers project photo 02"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/showers/showers-002.webp"
+                style="object-position: center" /></div></a></div
+        ><div class="service-gallery-links"
+          ><a class="text-link" href="gallery-showers.html">View showers gallery</a></div
         ></section
-      ></main
+      >
+      <section class="section service-guide"
+        ><h2>A few details before you begin.</h2
+        ><details class="service-disclosure"
+          ><summary>Planning your project</summary
+          ><div class="service-disclosure-body"
+            ><section class="service-article-section"
+              ><h2>Begin with your vision for the bathroom</h2
+              ><p
+                >Think about what you enjoy in your current bathroom and what you would change. You
+                may want a more cohesive palette, a different tile layout, or a space that feels
+                more open. Bring inspiration photos, but also share the everyday details that matter
+                to you. A beautiful reference image is most useful when it is connected to the way
+                you want your own space to work.</p
+              ></section
+            ></div
+          ></details
+        ><details class="service-disclosure"
+          ><summary>Materials and finishing details</summary
+          ><div class="service-disclosure-body"
+            ><section class="service-article-section"
+              ><h2>Choose a tile layout with intention</h2
+              ><p
+                >Tile size, color, texture, and grout lines all influence the finished appearance.
+                Consider how the shower relates to the bathroom floor, cabinetry, and other
+                surfaces. Discuss corners, edges, and any planned niches or accents before
+                selections are finalized. Thinking through these details together helps the design
+                feel considered from every angle.</p
+              ></section
+            ></div
+          ></details
+        ><details class="service-disclosure"
+          ><summary>What to expect</summary
+          ><div class="service-disclosure-body"
+            ><section class="service-article-section"
+              ><h2>Look beyond the visible finish</h2
+              ><p
+                >A shower project includes important details beneath the tile as well as the surface
+                you see. Existing conditions, the shower system, drainage, and the scope of related
+                work should be reviewed during planning. Ask what is included in the proposal and
+                how any plumbing, glass, or other work will be coordinated. Clear expectations are
+                as important as the visual design.</p
+              ></section
+            ><section class="service-article-section"
+              ><h2>Know what to expect as work moves forward</h2
+              ><p
+                >Dillon emphasizes consistent communication before work begins and throughout the
+                project. Finalizing selections and discussing the schedule helps everyone understand
+                the next steps. Explore completed shower photos below, then get in touch with your
+                ideas and desired timing to start a conversation about your bathroom.</p
+              ></section
+            ></div
+          ></details
+        ><details class="service-disclosure"
+          ><summary>Common questions</summary
+          ><div class="service-disclosure-body"
+            ><section class="service-answer"
+              ><h3>Can I use inspiration photos to plan my shower?</h3
+              ><p
+                >Absolutely. Share the details you like about each image, such as the color, layout,
+                or overall feeling. Dillon can discuss how those ideas relate to your space and
+                project scope.</p
+              ></section
+            ><section class="service-answer"
+              ><h3>Does a shower estimate include the entire bathroom?</h3
+              ><p
+                >The scope is specific to your project. Identify whether you want shower tile only
+                or additional work, and confirm what is included before moving forward.</p
+              ></section
+            ></div
+          ></details
+        ></section
+      >
+      <section class="contact service-contact"
+        ><div class="contact-inner"
+          ><h2>Ready To Transform Your Space?</h2
+          ><p>Let’s talk about your ideas, your space, and the details that matter to you.</p
+          ><button class="button" type="button" data-estimate-trigger
+            >Request an Estimate</button
+          ></div
+        ></section
+      > </main
     ><!-- Shared footer: synchronize contact changes across all public HTML pages. -->
     <footer class="unified-footer">
       <div class="unified-footer-main">

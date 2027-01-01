@@ -776,3 +776,168 @@ body[data-page='home'] #services .section-heading h2 {
 #gallery .gallery-card[hidden] {
   display: none;
 }
+
+/* Service landing pages: concise overview, real project photos, and native details.
+ * These selectors are scoped away from the homepage and shared footer. */
+body[data-page='service'] .service-overview {
+  padding-block: clamp(36px, 5vw, 68px);
+}
+body[data-page='service'] .service-overview h1 {
+  font-size: clamp(38px, 4.5vw, 64px);
+  max-width: 620px;
+}
+body[data-page='service'] .service-overview .intro-copy {
+  margin-block: 22px 28px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+.service-overview .service-detail-photo {
+  height: clamp(320px, 36vw, 480px);
+  overflow: hidden;
+  border-radius: 8px;
+}
+body[data-page='service'] :is(.service-highlights, .service-projects, .service-guide) {
+  padding-block: clamp(32px, 4vw, 52px);
+}
+body[data-page='service'] :is(.service-highlights, .service-projects, .service-guide) > h2 {
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
+.service-highlights-grid,
+.service-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.service-highlights-grid h3 {
+  font-size: 23px;
+  margin-block: 16px 10px;
+}
+.service-highlights-grid p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #f0ebe0;
+}
+.service-highlights-grid .gold-line {
+  margin: 0;
+}
+.service-project {
+  display: block;
+  overflow: hidden;
+  border-radius: 7px;
+}
+.service-project .gallery-photo {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+.service-project img {
+  transition: transform 180ms ease;
+}
+.service-project:hover img {
+  transform: scale(1.025);
+}
+.service-gallery-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  margin-top: 22px;
+}
+.service-disclosure {
+  border: 1px solid var(--gold-mid);
+  border-radius: 6px;
+  background: #0c0c0c;
+  margin-top: 12px;
+}
+.service-disclosure summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 19px 22px;
+  color: var(--gold);
+  font-size: 21px;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+.service-disclosure summary::-webkit-details-marker {
+  display: none;
+}
+.service-disclosure summary::after {
+  content: '+';
+  font-size: 27px;
+  flex-shrink: 0;
+}
+.service-disclosure[open] > summary::after {
+  content: '−';
+}
+.service-disclosure summary:hover {
+  color: var(--gold-light);
+  background: #17140e;
+  border-radius: 6px;
+}
+.service-disclosure-body {
+  padding: 0 22px 24px;
+  max-width: 880px;
+}
+.service-disclosure-body h2,
+.service-disclosure-body h3 {
+  font-size: 22px;
+  line-height: 1.35;
+  margin: 20px 0 12px;
+}
+.service-disclosure-body p {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #f0ebe0;
+  margin-top: 12px;
+}
+.service-disclosure-body .service-article-section + .service-article-section {
+  margin-top: 24px;
+}
+body[data-page='service'] .service-contact {
+  padding: 46px 23px;
+  text-align: center;
+  background:
+    linear-gradient(#0009, #0009),
+    var(--marble-image, url('assets/marble.png')) center / cover;
+}
+.service-contact .contact-inner {
+  max-width: 800px;
+  margin: auto;
+}
+.service-contact h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+.service-contact p {
+  color: #f0ebe0;
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+@media (max-width: 600px) {
+  .service-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .service-project-grid {
+    gap: 10px;
+  }
+  .service-project .gallery-photo {
+    aspect-ratio: 3 / 4;
+  }
+  .service-disclosure summary {
+    padding: 16px;
+    font-size: 19px;
+  }
+  .service-disclosure-body {
+    padding-inline: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-project img {
+    transition: none;
+  }
+}
