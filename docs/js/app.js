@@ -108,35 +108,26 @@ function applyHome() {
     serviceArea.replaceChildren(...h.serviceAreaCities.map((city) => node('li', '', city)));
   }
 }
-// Service IDs become URL parameters and must remain stable when editing marketing copy.
+// Service IDs remain stable deep links. Only each photo links to its detail page;
+// alternating rows are handled by CSS without changing the reading order.
 function serviceCards() {
   const track = $('#service-track');
   if (!track) return;
-  for (const s of data.services) {
-    const a = node('a', 'service');
-    a.href = 'service.html?service=' + encodeURIComponent(s.id);
-    a.append(photo(s, 'photo'));
-    const body = node('div', 'service-copy');
-    body.append(
-      node('h3', '', s.title),
+  for (const service of data.services) {
+    const article = node('article', 'service');
+    const link = node('a', 'service-photo-link');
+    link.href = 'service.html?service=' + encodeURIComponent(service.id);
+    link.setAttribute('aria-label', 'Learn more about ' + service.title.toLowerCase());
+    link.append(photo(service, 'photo'));
+    const copy = node('div', 'service-copy');
+    copy.append(
+      node('h3', '', service.title),
       node('span', 'gold-line'),
-      node('p', '', s.description),
-      node('span', 'small-link', 'Explore ' + s.title.toLowerCase()),
+      node('p', '', service.description),
     );
-    a.append(body);
-    track.append(a);
+    article.append(link, copy);
+    track.append(article);
   }
-  const prev = $('#services-prev'),
-    next = $('#services-next');
-  const update = () => {
-    prev.disabled = track.scrollLeft < 2;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 3;
-  };
-  prev.onclick = () => track.scrollBy({ left: -track.clientWidth * 0.85, behavior: 'smooth' });
-  next.onclick = () => track.scrollBy({ left: track.clientWidth * 0.85, behavior: 'smooth' });
-  track.addEventListener('scroll', update);
-  window.addEventListener('resize', update);
-  update();
 }
 function coverCard(c) {
   const a = node('a', 'gallery-card');

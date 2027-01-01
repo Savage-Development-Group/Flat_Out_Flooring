@@ -444,3 +444,65 @@ body[data-page] .unified-footer a:hover {
     justify-self: stretch;
   }
 }
+
+/* Services follow the page flow. Alternating photo placement is visual only;
+ * mobile returns each row to photo-then-copy order for predictable reading.
+ */
+body[data-page='home'] .service-track {
+  display: grid;
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(36px, 5vw, 68px);
+  overflow: visible;
+  scroll-snap-type: none;
+  padding: 0;
+}
+body[data-page='home'] .service-track .service {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+  border-radius: 0;
+  overflow: visible;
+}
+.service-photo-link {
+  display: block;
+  min-width: 0;
+  border-radius: 8px;
+}
+body[data-page='home'] .service-track .photo {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  width: 100%;
+}
+body[data-page='home'] .service-track .service-copy {
+  padding: 16px 0;
+}
+body[data-page='home'] .service-track .service-copy h3 {
+  font-size: clamp(30px, 3.4vw, 46px);
+}
+body[data-page='home'] .service-track .service-copy p {
+  font-size: clamp(17px, 1.6vw, 21px);
+  line-height: 1.7;
+  max-width: 480px;
+}
+body[data-page='home'] .service:nth-child(even) .service-photo-link {
+  grid-column: 2;
+  grid-row: 1;
+}
+body[data-page='home'] .service:nth-child(even) .service-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+@media (max-width: 600px) {
+  body[data-page='home'] .service-track .service {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  body[data-page='home'] .service:nth-child(even) .service-photo-link,
+  body[data-page='home'] .service:nth-child(even) .service-copy {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
