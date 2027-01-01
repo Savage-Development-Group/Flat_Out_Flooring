@@ -658,3 +658,19 @@ body[data-page] #viewer button:focus-visible {
     right: calc(50% - 56px);
   }
 }
+
+/* One CMS-managed gallery heading is shared by the homepage and full gallery. */
+body[data-page='home'] #work h2,
+body[data-page='gallery'] .gallery-intro h1 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.08;
+  white-space: pre-line;
+  margin: 0;
+}
+body[data-page='gallery'] .gallery-intro {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+body[data-page='gallery'] .gallery-intro + .work {
+  padding-top: 32px;
+}

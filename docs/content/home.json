@@ -4,15 +4,14 @@
   "heroAlt": "Wood-look flooring in an open living space",
   "servicesEyebrow": "Made for the way you live",
   "servicesTitle": "Thoughtful work.\nBeautifully lived-in spaces.",
-  "workEyebrow": "Explore by job type",
   "workTitle": "A little inspiration\nfor your home.",
   "aboutTitle": "Meet Dillon.",
-  "aboutText": "Dillon is the owner and operator of Flatout Flooring, a fully insured, small, veteran-owned business based in Sussex, WI. He brings a hands-on, personalized approach to every project, taking the time to understand your vision and the details that matter most to you. With clear communication and careful attention from start to finish, he works to make the process feel straightforward\u2014and as rewarding as the finished space.",
+  "aboutText": "Dillon is the owner and operator of Flatout Flooring, a fully insured, small, veteran-owned business based in Sussex, WI. He brings a hands-on, personalized approach to every project, taking the time to understand your vision and the details that matter most to you. With clear communication and careful attention from start to finish, he works to make the process feel straightforward—and as rewarding as the finished space.",
   "processTitle": "Our Process",
   "process": [
     {
-      "title": "Let\u2019s Get Together",
-      "text": "Share your vision and the details that matter most to you. We\u2019ll explore how to bring it all together."
+      "title": "Let’s Get Together",
+      "text": "Share your vision and the details that matter most to you. We’ll explore how to bring it all together."
     },
     {
       "title": "Make a Plan",
@@ -24,17 +23,17 @@
     },
     {
       "title": "Enjoy",
-      "text": "See the value in every detail\u2014and feel it in the smiles your new space brings."
+      "text": "See the value in every detail—and feel it in the smiles your new space brings."
     }
   ],
   "contactTitle": "Ready To Transform\nYour Space?",
-  "contactText": "Let\u2019s bring your vision to life with flooring and tile solutions tailored to your space.",
+  "contactText": "Let’s bring your vision to life with flooring and tile solutions tailored to your space.",
   "email": "Flatoutflooringllc@gmail.com",
   "phone": "(262) 719-0348",
   "logo": "assets/brand-original.jpg",
   "marble": "assets/marble.png",
   "imageNotice": "Browse our project photos by job type.",
-  "aboutClosing": "The goal is simple: a space you\u2019ll love coming home to.",
+  "aboutClosing": "The goal is simple: a space you’ll love coming home to.",
   "serviceAreaTitle": "Our Service Area",
   "serviceAreaCities": [
     "Stonebank",

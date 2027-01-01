@@ -49,11 +49,6 @@
               "widget": "text"
             },
             {
-              "name": "workEyebrow",
-              "label": "Work Eyebrow",
-              "widget": "string"
-            },
-            {
               "name": "workTitle",
               "label": "Work Title",
               "widget": "string"
