@@ -445,6 +445,21 @@ body[data-page] .unified-footer a:hover {
     margin: 0;
   }
 }
+/* Wide screens have room for a single specialties line and larger introductory copy.
+ * Keep the existing compact desktop, tablet and mobile arrangements below this breakpoint. */
+@media (min-width: 1400px) {
+  .unified-footer-main {
+    grid-template-columns: max-content minmax(0, 1fr) 290px;
+    column-gap: 36px;
+  }
+  .unified-footer-services {
+    white-space: nowrap;
+  }
+  .unified-footer-description {
+    font-size: 17px;
+    line-height: 1.75;
+  }
+}
 @media (max-width: 1050px) {
   .unified-footer-main {
     grid-template-columns: minmax(0, 1fr) minmax(290px, 1fr);
