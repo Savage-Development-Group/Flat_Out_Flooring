@@ -238,18 +238,50 @@ function servicePage() {
     }
     return;
   }
-  document.title = s.title + ' | Flatout Flooring';
+  // Article fields belong only to detail pages; homepage cards retain description.
+  const article = s.article;
+  document.title = s.title + ' in Sussex, WI | Flatout Flooring';
+  if (article?.metaDescription) {
+    document.querySelector('meta[name="description"]').content = article.metaDescription;
+  }
   host.classList.add('service-hero');
   const copy = node('div');
   copy.append(
     node('p', 'eyebrow', 'Flatout Flooring / ' + s.title),
-    node('h1', '', s.headline),
-    node('p', 'intro-copy', s.description),
+    node('h1', '', article?.title || s.headline),
+    node('p', 'intro-copy', article?.intro || s.description),
   );
   const ul = node('ul', 'service-features');
   s.features.forEach((f) => ul.append(node('li', '', f)));
   copy.append(ul);
   host.append(copy, photo(s, 'service-detail-photo'));
+  // Plain-text CMS sections avoid arbitrary HTML and keep a consistent heading hierarchy.
+  if (article) {
+    const reading = node('section', 'section service-article');
+    const content = node('article', 'service-article-inner');
+    content.setAttribute('aria-label', s.title + ' project guide');
+    for (const section of article.sections || []) {
+      const block = node('section', 'service-article-section');
+      block.append(node('h2', '', section.heading));
+      for (const paragraph of section.body.split(/\n\s*\n/)) {
+        if (paragraph.trim()) block.append(node('p', '', paragraph.trim()));
+      }
+      content.append(block);
+    }
+    if (article.faqs?.length) {
+      const faq = node('section', 'service-faq');
+      faq.append(node('h2', '', 'Common questions about ' + s.title.toLowerCase()));
+      for (const item of article.faqs) {
+        const entry = node('details', 'service-faq-item');
+        entry.append(node('summary', '', item.question), node('p', '', item.answer));
+        faq.append(entry);
+      }
+      content.append(faq);
+    }
+    reading.append(content);
+    host.after(reading);
+  }
+
   for (const id of s.categories) {
     const c = data.categories.find((x) => x.id === id);
     if (c) $('#service-categories').append(coverCard(c));

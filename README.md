@@ -181,3 +181,12 @@ three public HTML files whenever `luxury.css` changes, just as for `styles.css`.
 The unified footer description is editable through `footerDescription` in homepage content.
 Its service list and Facebook/Instagram destinations are maintained in all three HTML templates.
 Contact updates target inner text spans to preserve the phone and envelope icons.
+
+## Service article editing
+
+Each service has an `article` object in `docs/content/services.json`: `title`, `intro`,
+`metaDescription`, `sections` (heading/body), and `faqs` (question/answer). These fields
+render only on the service detail page. `description` remains the homepage card copy.
+The editor labels distinguish the two. Article bodies are plain text; blank lines create
+paragraphs. Service detail titles and meta descriptions update for the selected service.
+The preview pages still carry noindex until the owner approves public search indexing.

@@ -198,8 +198,9 @@
                 },
                 {
                   "name": "description",
-                  "label": "Description",
-                  "widget": "text"
+                  "label": "Homepage description",
+                  "widget": "text",
+                  "hint": "Short copy on the homepage. The detail page uses the separate Article fields below."
                 },
                 {
                   "name": "image",
@@ -240,6 +241,64 @@
                   "name": "categories",
                   "label": "Categories",
                   "widget": "list"
+                },
+                {
+                  "name": "article",
+                  "label": "Service page article (does not change homepage copy)",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "title",
+                      "label": "Article heading",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "intro",
+                      "label": "Article introduction",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "metaDescription",
+                      "label": "Search description",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "sections",
+                      "label": "Article sections",
+                      "widget": "list",
+                      "summary": "{{fields.heading}}",
+                      "fields": [
+                        {
+                          "name": "heading",
+                          "label": "Section heading",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "body",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Use a blank line between paragraphs. Plain text only."
+                        }
+                      ]
+                    },
+                    {
+                      "name": "faqs",
+                      "label": "Common questions",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "question",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "answer",
+                          "label": "Answer",
+                          "widget": "text"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
