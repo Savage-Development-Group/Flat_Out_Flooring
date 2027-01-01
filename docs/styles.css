@@ -317,14 +317,14 @@ h1 {
   flex-wrap: wrap;
   margin-bottom: 30px;
 }
-.filters button {
+.filters :is(button, .gallery-filter) {
   border: 1px solid #c9c1b1;
   background: transparent;
   padding: 10px 20px;
   border-radius: 2px;
   font-size: 14px;
 }
-.filters button[aria-pressed='true'] {
+.filters :is(button, .gallery-filter)[aria-pressed='true'] {
   background: var(--ink);
   color: var(--gold);
   border-color: var(--ink);
@@ -742,7 +742,7 @@ body.modal-open {
   .viewer-photo {
     height: 40vh;
   }
-  .filters button {
+  .filters :is(button, .gallery-filter) {
     padding: 9px 13px;
   }
   .hero .button {
@@ -1144,7 +1144,7 @@ body[data-page='home'] .caption strong {
   font-size: 23px;
   font-weight: 500;
 }
-body[data-page='home'] .filters button {
+body[data-page='home'] .filters :is(button, .gallery-filter) {
   border-radius: 25px;
 }
 body[data-page='home'] .process {
@@ -2380,8 +2380,8 @@ body[data-page='gallery'] #load-more {
 }
 
 /* Category selectors share the header estimate button styling. */
-.filters button,
-body[data-page='home'] .filters button {
+.filters :is(button, .gallery-filter),
+body[data-page='home'] .filters :is(button, .gallery-filter) {
   background: var(--gold);
   color: #131510;
   border: 1px solid var(--gold);
@@ -2397,17 +2397,17 @@ body[data-page='home'] .filters button {
     background 0.2s,
     color 0.2s;
 }
-.filters button:hover,
-body[data-page='home'] .filters button:hover {
+.filters :is(button, .gallery-filter):hover,
+body[data-page='home'] .filters :is(button, .gallery-filter):hover {
   background: var(--gold-light);
 }
-.filters button[aria-pressed='true'],
-body[data-page='home'] .filters button[aria-pressed='true'] {
+.filters :is(button, .gallery-filter)[aria-pressed='true'],
+body[data-page='home'] .filters :is(button, .gallery-filter)[aria-pressed='true'] {
   background: #050505;
   color: var(--gold-light);
   border-color: var(--gold-mid);
 }
-.filters button:focus-visible {
+.filters :is(button, .gallery-filter):focus-visible {
   outline: 2px solid #79603b;
   outline-offset: 3px;
 }

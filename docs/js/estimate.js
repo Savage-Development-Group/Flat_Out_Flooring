@@ -1,62 +1,12 @@
 /**
  * One estimate dialog per page, opened by any [data-estimate-trigger] element.
- * Delivery uses FormSubmit; the public recipient is edited via content/estimate.json.
+ * Delivery uses FormSubmit; the public recipient is set on the HTML dialog’s data-recipient attribute.
  * No credentials belong in this file. See README.md for activation and handoff checks.
  */
 (() => {
   'use strict';
-  const dialog = document.createElement('dialog');
-  dialog.className = 'estimate-modal';
-  dialog.setAttribute('aria-labelledby', 'estimate-heading');
-  // This template is developer-owned markup only. Never interpolate CMS or user input into innerHTML.
-  dialog.innerHTML = `
-    <header class="estimate-heading">
-      <h2 id="estimate-heading">Let’s talk about your project</h2>
-      <button type="button" class="estimate-close" aria-label="Close estimate form">×</button>
-    </header>
-    <div class="estimate-body">
-      <form id="estimate-form">
-        <div class="estimate-fields">
-          <label class="estimate-wide">
-            Name
-            <input name="name" autocomplete="name" required maxlength="120">
-          </label>
-          <label>
-            Phone number
-            <input name="phone" type="tel" autocomplete="tel" required maxlength="40">
-          </label>
-          <label>
-            Email
-            <input name="email" type="email" autocomplete="email" required maxlength="254">
-          </label>
-          <label class="estimate-wide">
-            Address
-            <input name="address" autocomplete="street-address" required maxlength="300">
-          </label>
-          <label class="estimate-wide">
-            Desired start date
-            <input name="desired_start_date" type="date" required>
-          </label>
-          <label class="estimate-wide">
-            Job description
-            <textarea name="description" rows="4" required maxlength="5000"
-              placeholder="What type of project are you looking to have done? Any details help!"></textarea>
-          </label>
-        </div>
-        <div class="estimate-trap" aria-hidden="true">
-          <label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
-        </div>
-        <p id="estimate-status" class="estimate-status" role="status" aria-live="polite"></p>
-        <button class="button estimate-submit" type="submit">Send estimate request</button>
-      </form>
-      <div class="estimate-success" hidden tabindex="-1">
-        <span class="estimate-check" aria-hidden="true">✓</span>
-        <h3>Request sent successfully!</h3>
-        <p>Your request has been accepted. Thank you for telling us about your project.</p>
-        <button type="button" class="button estimate-done">Done</button>
-      </div>
-    </div>`;
-  document.body.append(dialog);
+  const dialog = document.querySelector('.estimate-modal');
+  if (!dialog) return;
   const form = dialog.querySelector('form');
   const status = dialog.querySelector('#estimate-status');
   const submit = dialog.querySelector('.estimate-submit');
@@ -99,9 +49,7 @@
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 30000);
     try {
-      const configResponse = await fetch('content/estimate.json', { signal: controller.signal });
-      if (!configResponse.ok) throw new Error('Configuration unavailable');
-      const config = await configResponse.json();
+      const config = { recipient: dialog.dataset.recipient };
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(config.recipient))
         throw new Error('Invalid recipient');
       const response = await fetch(

@@ -5,13 +5,5 @@
   "singleQuote": true,
   "printWidth": 100,
   "trailingComma": "all",
-  "htmlWhitespaceSensitivity": "strict",
-  "overrides": [
-    {
-      "files": "docs/admin/config.yml",
-      "options": {
-        "parser": "json"
-      }
-    }
-  ]
+  "htmlWhitespaceSensitivity": "strict"
 }

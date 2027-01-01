@@ -1,79 +1,197 @@
 <!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <meta
-      name="description"
       content="Flatout Flooring — flooring, showers and tilework with care in every detail."
+      name="description"
     />
-    <meta name="robots" content="noindex,nofollow" />
-    <meta name="theme-color" content="#111110" />
+    <meta content="noindex,nofollow" name="robots" />
+    <meta content="#111110" name="theme-color" />
     <title>Flatout Flooring | Care in every detail</title>
-    <link rel="stylesheet" href="styles.css?v=c5ac88878dcf" />
-
+    <link href="styles.css?v=ec77d576c4bc" rel="stylesheet" />
     <!-- Shared scripts rely on body[data-page] and the IDs below. Keep asset paths relative for GitHub Pages. -->
-    <script defer src="js/app.js?v=3e533a87ee43"></script>
-    <script defer src="js/estimate.js?v=253e666f5da3"></script>
-    <link rel="stylesheet" href="estimate.css?v=9f92e77bd1cb" />
-    <link rel="stylesheet" href="luxury.css?v=b0f93ff1d1a5" />
-    <script defer src="js/reviews.js"></script>
+    <script defer="" src="js/app.js?v=501b6f3256ef"></script>
+    <script defer="" src="js/estimate.js?v=f931ab0495c9"></script>
+    <link href="estimate.css?v=9f92e77bd1cb" rel="stylesheet" />
+    <link href="luxury.css?v=e0217363059f" rel="stylesheet" />
+    <script defer="" src="js/reviews.js?v=5459337b8a3c"></script>
   </head>
-
   <body data-page="home">
     <a class="skip" href="#main">Skip to content</a>
-
     <!-- Header markup is duplicated across public pages; update all three when changing navigation. -->
     <header class="header">
       <div class="header-inner">
-        <a class="brand" href="#" aria-label="Flatout Flooring home">
-          <img src="assets/brand-original.jpg" alt="Flatout Flooring" width="1280" height="810" />
+        <a aria-label="Flatout Flooring home" class="brand" href="#">
+          <img alt="Flatout Flooring" height="810" src="assets/brand-original.jpg" width="1280" />
         </a>
-
-        <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">
-          <span class="menu-label">Menu</span><span class="menu-icon" aria-hidden="true"></span>
+        <button aria-controls="navigation" aria-expanded="false" class="menu-toggle">
+          <span class="menu-label">Menu</span><span aria-hidden="true" class="menu-icon"></span>
         </button>
-
-        <nav id="navigation" aria-label="Main navigation">
+        <nav aria-label="Main navigation" id="navigation">
           <a href="#services">Services</a>
           <a href="#work">Our work</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
-          <button class="button" type="button" data-estimate-trigger>Request an estimate</button>
+          <button class="button" data-estimate-trigger="" type="button">Request an estimate</button>
         </nav>
       </div>
     </header>
-
+    <!-- Page content is authored here; no runtime content fetch is required. -->
     <main id="main">
       <section class="hero">
         <div class="hero-copy">
           <h1>Flooring, Showers, Backsplashes, and More</h1>
-          <button class="button" type="button" data-estimate-trigger>Request an estimate</button>
+          <button class="button" data-estimate-trigger="" type="button">Request an estimate</button>
           <a class="text-link" href="#work">Explore our work</a>
         </div>
-
         <div
+          aria-label="Wood-look flooring in an open living space"
           class="hero-photo"
           role="img"
-          aria-label="Illustrative warm living room with oak flooring"
+          style="background-image: url('assets/gallery/lvp-lvt/lvp-lvt-002.webp')"
         >
         </div>
       </section>
-
-      <section id="services" class="section services">
+      <section class="section services" id="services">
         <div class="section-heading">
           <h2>Made for the way you live</h2>
         </div>
-
-        <div id="service-track" class="service-track" aria-label="Services"></div
-      ></section>
-
-      <section id="about" class="about section">
+        <div aria-label="Services" class="service-track" id="service-track"
+          ><article class="service"
+            ><a
+              aria-label="Learn more about flooring"
+              class="service-photo-link"
+              href="service-flooring.html"
+              ><div class="photo"
+                ><img
+                  alt="Flooring project photo"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/gallery/lvp-lvt/lvp-lvt-002.webp"
+                  style="object-position: center" /></div></a
+            ><div class="service-copy"
+              ><h3><a class="service-title-link" href="service-flooring.html">Flooring</a></h3
+              ><span class="gold-line"></span
+              ><p
+                >From Tile to LVP/LVT and carpet squares, find a floor that fits your space and the
+                way you use it.</p
+              ></div
+            ></article
+          ><article class="service"
+            ><a
+              aria-label="Learn more about showers"
+              class="service-photo-link"
+              href="service-showers.html"
+              ><div class="photo"
+                ><img
+                  alt="Showers project photo"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/gallery/showers/showers-023.webp"
+                  style="object-position: center" /></div></a
+            ><div class="service-copy"
+              ><h3><a class="service-title-link" href="service-showers.html">Showers</a></h3
+              ><span class="gold-line"></span
+              ><p
+                >Bring luxury and character to your bathroom with intentional tile layouts and a
+                carefully planned shower space.</p
+              ></div
+            ></article
+          ><article class="service"
+            ><a
+              aria-label="Learn more about backsplashes"
+              class="service-photo-link"
+              href="service-backsplashes.html"
+              ><div class="photo"
+                ><img
+                  alt="Backsplashes project photo"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/gallery/backsplashes/backsplashes-019.webp"
+                  style="object-position: center" /></div></a
+            ><div class="service-copy"
+              ><h3
+                ><a class="service-title-link" href="service-backsplashes.html">Backsplashes</a></h3
+              ><span class="gold-line"></span
+              ><p
+                >Elevate your kitchen with a personal finishing touch by adding a backsplash that
+                brings your materials and colors together.
+              </p></div
+            ></article
+          ><article class="service"
+            ><a
+              aria-label="Learn more about staircases"
+              class="service-photo-link"
+              href="service-staircases.html"
+              ><div class="photo"
+                ><img
+                  alt="Staircases project photo"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/gallery/staircases/staircases-002.webp"
+                  style="object-position: center 65%" /></div></a
+            ><div class="service-copy"
+              ><h3><a class="service-title-link" href="service-staircases.html">Staircases</a></h3
+              ><span class="gold-line"></span
+              ><p
+                >Give your outdated staircase a facelift utilizing overlay engineered stair treads
+                and risers</p
+              ></div
+            ></article
+          ><article class="service"
+            ><a
+              aria-label="Learn more about fireplaces"
+              class="service-photo-link"
+              href="service-fireplaces.html"
+              ><div class="photo"
+                ><img
+                  alt="Fireplaces project photo"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/gallery/fireplaces/fireplaces-001.webp"
+                  style="object-position: center 75%" /></div></a
+            ><div class="service-copy"
+              ><h3><a class="service-title-link" href="service-fireplaces.html">Fireplaces</a></h3
+              ><span class="gold-line"></span
+              ><p
+                >Create a bold focal point with tile or stone finishes that commands respect for the
+                character of your home</p
+              ></div
+            ></article
+          ><article class="service"
+            ><a
+              aria-label="Learn more about self leveling"
+              class="service-photo-link"
+              href="service-self-leveling.html"
+              ><div class="photo"
+                ><img
+                  alt="Smooth self-leveling floor around support columns in a renovated basement"
+                  decoding="async"
+                  loading="lazy"
+                  src="assets/gallery/self-leveling/self-leveling-002.jpg"
+                  style="object-position: center 65%" /></div></a
+            ><div class="service-copy"
+              ><h3
+                ><a class="service-title-link" href="service-self-leveling.html"
+                  >Self Leveling</a
+                ></h3
+              ><span class="gold-line"></span
+              ><p
+                >Prepare your space for a beautiful finish with self leveling that creates a
+                smoother foundation for your new flooring.</p
+              ></div
+            ></article
+          ></div
+        ></section
+      >
+      <section class="about section" id="about">
         <div>
           <p class="eyebrow">The person behind the work</p>
           <h2>Meet Dillon.</h2>
         </div>
-
         <div class="about-copy">
           <p id="about-text"
             >Dillon is the owner and operator of Flatout Flooring, a fully insured, small,
@@ -83,58 +201,128 @@
             works to make the process feel straightforward—and as rewarding as the finished
             space.</p
           >
-          <p id="about-closing" class="about-closing"
+          <p class="about-closing" id="about-closing"
             >The goal is simple: a space you’ll love coming home to.</p
           >
           <a class="text-link" href="#contact">Let’s talk about your project</a>
         </div>
       </section>
-
-      <section id="work" class="section work">
+      <section class="section work" id="work">
         <div class="heading-row">
           <div>
-            <h2>Find your inspiration.</h2>
+            <h2>A little inspiration<br />for your home.</h2>
           </div>
         </div>
-
-        <div
-          id="filters"
-          class="filters"
-          role="group"
-          aria-label="Filter gallery by job type"
-        ></div>
-        <p id="gallery-status" class="sr-only" aria-live="polite"></p>
-        <div id="gallery" class="gallery"></div>
-
-        <noscript>
-          <p
-            >Enable JavaScript to browse the categorized gallery. Call us to discuss your
-            project.</p
-          >
-        </noscript>
+        <div aria-label="Filter gallery by job type" class="filters" id="filters" role="group"
+          ><button aria-pressed="false" data-id="lvp-lvt" type="button">LVP/LVT Flooring</button
+          ><button aria-pressed="false" data-id="carpet-squares" type="button"
+            >Carpet Squares</button
+          ><button aria-pressed="false" data-id="staircases" type="button">Staircases</button
+          ><button aria-pressed="false" data-id="tile-flooring" type="button">Tile Flooring</button
+          ><button aria-pressed="false" data-id="fireplaces" type="button">Fireplaces</button
+          ><button aria-pressed="false" data-id="backsplashes" type="button">Backsplashes</button
+          ><button aria-pressed="false" data-id="showers" type="button">Showers</button
+          ><button aria-pressed="false" data-id="self-leveling" type="button"
+            >Self Leveling</button
+          ></div
+        >
+        <p aria-live="polite" class="sr-only" id="gallery-status"></p>
+        <div class="gallery" id="gallery"
+          ><a class="gallery-card" data-category="lvp-lvt" href="gallery-lvp-lvt.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Wood-look flooring in an open living and kitchen area"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/lvp-lvt/lvp-lvt-002.webp"
+                style="object-position: center" /></div
+            ><div class="caption"><strong>LVP/LVT Flooring</strong></div></a
+          ><a class="gallery-card" data-category="carpet-squares" href="gallery-carpet-squares.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Patterned carpet squares in a commercial workspace"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/carpet-squares/carpet-squares-002.webp"
+                style="object-position: center" /></div
+            ><div class="caption"><strong>Carpet Squares</strong></div></a
+          ><a class="gallery-card" data-category="staircases" href="gallery-staircases.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Wood-look stair treads with a wood railing"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/staircases/staircases-002.webp"
+                style="object-position: center 65%" /></div
+            ><div class="caption"><strong>Staircases</strong></div></a
+          ><a class="gallery-card" data-category="tile-flooring" href="gallery-tile-flooring.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Light rectangular floor tiles in a finished bathroom"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/tile-flooring/tile-flooring-005.webp"
+                style="object-position: center bottom" /></div
+            ><div class="caption"><strong>Tile Flooring</strong></div></a
+          ><a class="gallery-card" data-category="fireplaces" href="gallery-fireplaces.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Stone feature wall with a linear fireplace"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/fireplaces/fireplaces-001.webp"
+                style="object-position: center 75%" /></div
+            ><div class="caption"><strong>Fireplaces</strong></div></a
+          ><a class="gallery-card" data-category="backsplashes" href="gallery-backsplashes.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Herringbone tile accent above a kitchen cooktop"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/backsplashes/backsplashes-019.webp"
+                style="object-position: center" /></div
+            ><div class="caption"><strong>Backsplashes</strong></div></a
+          ><a class="gallery-card" data-category="showers" href="gallery-showers.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Marble-look shower tile beside a freestanding bathtub"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/showers/showers-023.webp"
+                style="object-position: center" /></div
+            ><div class="caption"><strong>Showers</strong></div></a
+          ><a class="gallery-card" data-category="self-leveling" href="gallery-self-leveling.html"
+            ><div class="gallery-photo"
+              ><img
+                alt="Smooth self-leveling floor around support columns in a renovated basement"
+                decoding="async"
+                loading="lazy"
+                src="assets/gallery/self-leveling/self-leveling-002.jpg"
+                style="object-position: center 65%" /></div
+            ><div class="caption"><strong>Self Leveling</strong></div></a
+          ></div
+        >
       </section>
-
       <section class="section process">
         <div class="heading-row">
           <h2>Our Process</h2>
           <span class="rule"></span>
         </div>
-
         <div class="process-grid">
           <article>
-            <span class="process-icon" aria-hidden="true"
+            <span aria-hidden="true" class="process-icon"
               ><svg
-                viewBox="0 0 26 26"
+                aria-hidden="true"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="1.6"
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                aria-hidden="true"
+                stroke-width="1.6"
+                viewbox="0 0 26 26"
               >
-                <circle cx="9" cy="8" r="3.5" />
-                <circle cx="19" cy="9" r="3" />
-                <path d="M2 22v-3a7 7 0 0 1 14 0v3M18 15a6 6 0 0 1 6 6v1" /></svg
+                <circle cx="9" cy="8" r="3.5"></circle>
+                <circle cx="19" cy="9" r="3"></circle>
+                <path d="M2 22v-3a7 7 0 0 1 14 0v3M18 15a6 6 0 0 1 6 6v1"></path></svg
             ></span>
             <h3>Let’s Get Together</h3>
             <p
@@ -143,19 +331,19 @@
             >
           </article>
           <article>
-            <span class="process-icon" aria-hidden="true"
+            <span aria-hidden="true" class="process-icon"
               ><svg
-                viewBox="0 0 26 26"
+                aria-hidden="true"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="1.6"
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                aria-hidden="true"
+                stroke-width="1.6"
+                viewbox="0 0 26 26"
               >
-                <rect x="5" y="4" width="16" height="19" rx="2" />
-                <rect x="9" y="2" width="8" height="4" rx="1" />
-                <path d="m8 11 1.5 1.5L12 10m2 2h4M8 17l1.5 1.5L12 16m2 2h4" /></svg
+                <rect height="19" rx="2" width="16" x="5" y="4"></rect>
+                <rect height="4" rx="1" width="8" x="9" y="2"></rect>
+                <path d="m8 11 1.5 1.5L12 10m2 2h4M8 17l1.5 1.5L12 16m2 2h4"></path></svg
             ></span>
             <h3>Make a Plan</h3>
             <p
@@ -164,17 +352,17 @@
             >
           </article>
           <article>
-            <span class="process-icon" aria-hidden="true"
+            <span aria-hidden="true" class="process-icon"
               ><svg
-                viewBox="0 0 26 26"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="1.6"
                 stroke-linecap="round"
                 stroke-linejoin="round"
+                stroke-width="1.6"
+                viewbox="0 0 26 26"
               >
-                <path d="M11 10v12a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V10" />
-                <path d="M3 4h4v6H3ZM7 5h4V4h5c4 0 7 3 7 7l-5-4-3 3h-4V9H7" /></svg
+                <path d="M11 10v12a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V10"></path>
+                <path d="M3 4h4v6H3ZM7 5h4V4h5c4 0 7 3 7 7l-5-4-3 3h-4V9H7"></path></svg
             ></span>
             <h3>Work Begins</h3
             ><p
@@ -183,94 +371,170 @@
             >
           </article>
           <article>
-            <span class="process-icon" aria-hidden="true"
+            <span aria-hidden="true" class="process-icon"
               ><svg
-                viewBox="0 0 26 26"
+                aria-hidden="true"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="1.6"
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                aria-hidden="true"
+                stroke-width="1.6"
+                viewbox="0 0 26 26"
               >
-                <path d="m3 12 10-9 10 9M6 10v13h14V10M10 23v-8h6v8" /></svg
+                <path d="m3 12 10-9 10 9M6 10v13h14V10M10 23v-8h6v8"></path></svg
             ></span>
             <h3>Enjoy</h3>
             <p>See the value in every detail—and feel it in the smiles your new space brings.</p>
           </article>
         </div>
       </section>
-
       <!-- Service locations are editable alongside homepage content in Decap. -->
       <section
-        id="service-area"
-        class="section service-area"
         aria-labelledby="service-area-heading"
+        class="section service-area"
+        id="service-area"
       >
         <h2 id="service-area-heading">Our Service Area</h2>
-        <ul id="service-area-cities" class="service-area-cities">
-          <li>Stonebank</li>
-          <li>Slinger</li>
-          <li>Dousman</li>
-          <li>Elm Grove</li>
-          <li>Hartland</li>
-          <li>Menomonee Falls</li>
-          <li>Nashotah</li>
-          <li>New Berlin</li>
-          <li>Sussex</li>
-          <li>Wales</li>
-          <li>Hartford</li>
-          <li>Mukwonago</li>
-          <li>Merton</li>
-          <li>Brookfield</li>
-          <li>Delafield</li>
-          <li>Oconomowoc</li>
-          <li>Pewaukee</li>
-          <li>North Lake</li>
-          <li>Waukesha County</li>
-          <li>Lake Country area and surrounding cities</li>
-        </ul>
+        <ul class="service-area-cities" id="service-area-cities"
+          ><li>Stonebank</li
+          ><li>Slinger</li
+          ><li>Dousman</li
+          ><li>Elm Grove</li
+          ><li>Hartland</li
+          ><li>Menomonee Falls</li
+          ><li>Nashotah</li
+          ><li>New Berlin</li
+          ><li>Sussex</li
+          ><li>Wales</li
+          ><li>Hartford</li
+          ><li>Mukwonago</li
+          ><li>Merton</li
+          ><li>Brookfield</li
+          ><li>Delafield</li
+          ><li>Oconomowoc</li
+          ><li>Pewaukee</li
+          ><li>North Lake</li
+          ><li>Waukesha County</li
+          ><li>Lake Country area and surrounding cities</li></ul
+        >
       </section>
-
-      <section id="reviews" class="section reviews" aria-labelledby="reviews-heading" hidden>
+      <section aria-labelledby="reviews-heading" class="section reviews" id="reviews">
         <div class="reviews-heading">
           <p class="eyebrow">Good work. Kind words.</p>
           <h2 id="reviews-heading">From those that make it possible</h2>
         </div>
         <div
+          aria-label="Customer reviews"
+          aria-roledescription="carousel"
           class="review-carousel"
           role="region"
-          aria-roledescription="carousel"
-          aria-label="Customer reviews"
         >
-          <div id="review-slides" class="review-slides" aria-live="off"></div>
-          <div class="review-controls" hidden>
-            <button id="review-prev" class="review-arrow" type="button" aria-label="Previous review"
-              >&#8249;</button
+          <div aria-live="off" class="review-slides" id="review-slides"
+            ><figure
+              aria-label="1 of 5"
+              aria-roledescription="slide"
+              class="review-slide"
+              role="group"
+              ><span aria-hidden="true" class="review-quote-mark">“</span
+              ><blockquote
+                >Dillon helped us achieve the tile shower of our dreams! He was timely,
+                professional, and worked with us to problem solve when challenges arose. The
+                finished product looks incredible and we would hire Dillon again in an
+                instant.</blockquote
+              ><figcaption class="review-attribution"
+                ><strong>Kristen R.</strong><span>Google review</span></figcaption
+              ></figure
+            ><figure
+              aria-label="2 of 5"
+              aria-roledescription="slide"
+              class="review-slide"
+              hidden=""
+              role="group"
+              ><span aria-hidden="true" class="review-quote-mark">“</span
+              ><blockquote
+                >Dillon was very helpful in helping us achieve the look we hoped for. He is very
+                knowledgeable, hard working and passionate about his work. He explained in detail
+                the steps along the way and answered any questions we had. We highly recommend his
+                work.</blockquote
+              ><figcaption class="review-attribution"
+                ><strong>Carol B.</strong><span>Google review</span></figcaption
+              ></figure
+            ><figure
+              aria-label="3 of 5"
+              aria-roledescription="slide"
+              class="review-slide"
+              hidden=""
+              role="group"
+              ><span aria-hidden="true" class="review-quote-mark">“</span
+              ><blockquote
+                >Dillon is an artist. Beautiful work. Clean and very professional. Highly recommend
+                him. Very pleased with his communication and punctual. Works great with other
+                trades.</blockquote
+              ><figcaption class="review-attribution"
+                ><strong>Terry B.</strong><span>Google review</span></figcaption
+              ></figure
+            ><figure
+              aria-label="4 of 5"
+              aria-roledescription="slide"
+              class="review-slide"
+              hidden=""
+              role="group"
+              ><span aria-hidden="true" class="review-quote-mark">“</span
+              ><blockquote
+                >We just had our entryway retiled by Dillon at Flatout Flooring. What an amazing job
+                he did! Right from the start Dillon was professional and personable. Communication
+                was great, and the price was very reasonable. I will definitely recommend him for
+                any tile job you have. He made sure everything was perfect before he left and my
+                entryway looks terrific!</blockquote
+              ><figcaption class="review-attribution"
+                ><strong>Cynthia M.</strong><span>Google review</span></figcaption
+              ></figure
+            ><figure
+              aria-label="5 of 5"
+              aria-roledescription="slide"
+              class="review-slide"
+              hidden=""
+              role="group"
+              ><span aria-hidden="true" class="review-quote-mark">“</span
+              ><blockquote
+                >If you’re looking for a contractor to tile a back splash. Dillon Baker is your guy!
+                Not only does Dillon have a tremendous eye for detail. He also placed contractor
+                grade paper on my new counter tops and hard wood floors to protect them. I would
+                highly recommend this company.</blockquote
+              ><figcaption class="review-attribution"
+                ><strong>Kristy B.</strong><span>Google review</span></figcaption
+              ></figure
+            ></div
+          >
+          <div class="review-controls">
+            <button aria-label="Previous review" class="review-arrow" id="review-prev" type="button"
+              >‹</button
             >
-            <span id="review-count" class="review-count"></span>
-            <button id="review-next" class="review-arrow" type="button" aria-label="Next review"
-              >&#8250;</button
+            <span class="review-count" id="review-count"></span>
+            <button aria-label="Next review" class="review-arrow" id="review-next" type="button"
+              >›</button
             >
           </div>
         </div>
       </section>
-
-      <section id="contact" class="contact">
+      <section class="contact" id="contact">
         <div class="contact-inner">
           <p class="eyebrow">Let’s make it happen</p>
-          <h2>Ready to transform<br />your space?</h2>
+          <h2>Ready To Transform<br />Your Space?</h2>
           <p
-            >Tell us what you have in mind.<br />We’d love to hear about your flooring or tile
-            project.</p
+            >Let’s bring your vision to life with flooring and tile solutions tailored to your
+            space.</p
           >
           <div class="contact-actions">
-            <button class="button" type="button" data-estimate-trigger>Request an Estimate</button>
-            <a class="phone" href="tel:+12627190348">(262) 719-0348</a>
+            <button class="button" data-estimate-trigger="" type="button"
+              >Request an Estimate</button
+            >
+            <a class="phone" href="tel:2627190348">(262) 719-0348</a>
           </div>
         </div>
       </section>
     </main>
+    <!-- Shared footer: synchronize contact changes across all public HTML pages. -->
     <footer class="unified-footer">
       <div class="unified-footer-main">
         <div class="unified-footer-about">
@@ -285,89 +549,145 @@
         <div class="unified-footer-contact">
           <a class="unified-footer-phone" href="tel:2627190348">
             <svg
-              viewBox="0 0 24 24"
+              aria-hidden="true"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.7"
               stroke-linecap="round"
               stroke-linejoin="round"
-              aria-hidden="true"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
             >
               <path
                 d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"
-              />
+              ></path>
             </svg>
-            <span data-footer-phone>(262) 719-0348</span>
+            <span data-footer-phone="">(262) 719-0348</span>
           </a>
           <a class="unified-footer-email" href="mailto:Flatoutflooringllc@gmail.com">
             <svg
-              viewBox="0 0 24 24"
+              aria-hidden="true"
               fill="none"
               stroke="currentColor"
-              stroke-width="1.7"
               stroke-linejoin="round"
-              aria-hidden="true"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
             >
-              <rect x="2" y="4" width="20" height="16" rx="2" />
-              <path d="m3 6 9 7 9-7" />
+              <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+              <path d="m3 6 9 7 9-7"></path>
             </svg>
-            <span data-footer-email>Flatoutflooringllc@gmail.com</span>
+            <span data-footer-email="">Flatoutflooringllc@gmail.com</span>
           </a>
           <div
+            aria-label="Connect with Flatout Flooring"
             class="unified-footer-social"
             role="group"
-            aria-label="Connect with Flatout Flooring"
           >
             <a
-              href="https://www.facebook.com/p/Flatout-Flooring-100088875858699/"
-              target="_blank"
-              rel="noopener noreferrer"
               aria-label="Flatout Flooring on Facebook"
+              href="https://www.facebook.com/p/Flatout-Flooring-100088875858699/"
+              rel="noopener noreferrer"
+              target="_blank"
               title="Facebook"
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
+              ><svg aria-hidden="true" viewbox="0 0 24 24">
                 <path
-                  fill="currentColor"
                   d="M14 22v-9h3l.5-4H14V6.5c0-1.1.3-1.8 1.8-1.8H18V1.2C17.6 1.1 16.3 1 14.8 1 11.6 1 9.5 2.9 9.5 6.3V9H6v4h3.5v9z"
-                /></svg
+                  fill="currentColor"
+                ></path></svg
             ></a>
             <a
-              href="https://www.instagram.com/flatout_flooring21/?hl=en"
-              target="_blank"
-              rel="noopener noreferrer"
               aria-label="Flatout Flooring on Instagram"
+              href="https://www.instagram.com/flatout_flooring21/?hl=en"
+              rel="noopener noreferrer"
+              target="_blank"
               title="Instagram"
               ><svg
-                viewBox="0 0 24 24"
+                aria-hidden="true"
                 fill="none"
                 stroke="currentColor"
                 stroke-width="1.8"
-                aria-hidden="true"
+                viewbox="0 0 24 24"
               >
-                <rect x="3" y="3" width="18" height="18" rx="5" />
-                <circle cx="12" cy="12" r="4" />
-                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg
+                <rect height="18" rx="5" width="18" x="3" y="3"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg
             ></a>
             <span class="unified-footer-copyright">© 2020 Flatout Flooring</span>
           </div>
         </div>
       </div>
     </footer>
-
     <!-- Shared photo dialog: app.js replaces its image and fills its accessible title on demand. -->
-    <dialog id="viewer" aria-label="Project photo viewer">
-      <button id="close-viewer" type="button" aria-label="Close photo">×</button>
+    <dialog aria-label="Project photo viewer" id="viewer">
+      <button aria-label="Close photo" id="close-viewer" type="button">×</button>
       <button
-        id="previous-photo"
-        class="viewer-arrow viewer-previous"
-        type="button"
         aria-label="Previous photo"
+        class="viewer-arrow viewer-previous"
+        id="previous-photo"
+        type="button"
         >‹</button
       >
-      <div id="viewer-photo" class="viewer-photo"></div>
-      <button id="next-photo" class="viewer-arrow viewer-next" type="button" aria-label="Next photo"
+      <div class="viewer-photo" id="viewer-photo"></div>
+      <button aria-label="Next photo" class="viewer-arrow viewer-next" id="next-photo" type="button"
         >›</button
       >
-      <p id="viewer-status" class="sr-only" aria-live="polite"></p>
+      <p aria-live="polite" class="sr-only" id="viewer-status"></p>
     </dialog>
-  </body>
+    <dialog
+      aria-labelledby="estimate-heading"
+      class="estimate-modal"
+      data-recipient="damian@savagedevgroup.com"
+    >
+      <header class="estimate-heading">
+        <h2 id="estimate-heading">Let’s talk about your project</h2>
+        <button aria-label="Close estimate form" class="estimate-close" type="button">×</button>
+      </header>
+      <div class="estimate-body">
+        <form id="estimate-form">
+          <div class="estimate-fields">
+            <label class="estimate-wide">
+              Name
+              <input autocomplete="name" maxlength="120" name="name" required="" />
+            </label>
+            <label>
+              Phone number
+              <input autocomplete="tel" maxlength="40" name="phone" required="" type="tel" />
+            </label>
+            <label>
+              Email
+              <input autocomplete="email" maxlength="254" name="email" required="" type="email" />
+            </label>
+            <label class="estimate-wide">
+              Address
+              <input autocomplete="street-address" maxlength="300" name="address" required="" />
+            </label>
+            <label class="estimate-wide">
+              Desired start date
+              <input name="desired_start_date" required="" type="date" />
+            </label>
+            <label class="estimate-wide">
+              Job description
+              <textarea
+                maxlength="5000"
+                name="description"
+                placeholder="What type of project are you looking to have done? Any details help!"
+                required=""
+                rows="4"
+              ></textarea>
+            </label>
+          </div>
+          <div aria-hidden="true" class="estimate-trap">
+            <label>Leave empty<input autocomplete="off" name="_honey" tabindex="-1" /></label>
+          </div>
+          <p aria-live="polite" class="estimate-status" id="estimate-status" role="status"></p>
+          <button class="button estimate-submit" type="submit">Send estimate request</button>
+        </form>
+        <div class="estimate-success" hidden="" tabindex="-1">
+          <span aria-hidden="true" class="estimate-check">✓</span>
+          <h3>Request sent successfully!</h3>
+          <p>Your request has been accepted. Thank you for telling us about your project.</p>
+          <button class="button estimate-done" type="button">Done</button>
+        </div>
+      </div></dialog
+    ></body
+  >
 </html>

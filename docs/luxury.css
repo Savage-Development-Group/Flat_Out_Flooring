@@ -760,3 +760,19 @@ body[data-page='home'] #services .section-heading h2 {
   margin: 0;
   color: var(--gold);
 }
+
+/* Gallery categories are ordinary crawlable links, styled like the existing selectors. */
+.filters .gallery-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.filters .gallery-filter[aria-current='page'] {
+  background: #050505;
+  color: var(--gold-light);
+  border-color: var(--gold-mid);
+}
+#gallery .gallery-card[hidden] {
+  display: none;
+}
