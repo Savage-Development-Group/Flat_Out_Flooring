@@ -94,7 +94,6 @@ that connection in the account settings if it is no longer needed.
 Everything under `docs/` is public. `.gitignore` excludes local originals, client notes,
 credentials and `output/` review artifacts; it cannot protect already-tracked files.
 
-
 ## Launch preparation and audit
 
 See `audits/2027-01-01.md` for the SEO, accessibility and responsive audit, evidence,
