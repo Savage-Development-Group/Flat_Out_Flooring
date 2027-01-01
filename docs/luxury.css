@@ -720,3 +720,13 @@ body[data-page='gallery'] .gallery-intro h1 {
 body[data-page='gallery'] .gallery-intro + .work {
   padding-top: 32px;
 }
+
+/* Balance the homepage gallery heading between its top divider and category controls on phones. */
+@media (max-width: 600px) {
+  body[data-page='home'] #work {
+    padding-top: 40px;
+  }
+  body[data-page='home'] #work .heading-row {
+    margin-bottom: 40px;
+  }
+}
