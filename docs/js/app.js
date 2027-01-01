@@ -138,16 +138,29 @@ function coverCard(c) {
   a.append(cap);
   return a;
 }
-// Native dialog provides modal focus handling; title remains available here even when grid captions are hidden.
-function openPhoto(p) {
-  const v = $('#viewer'),
-    old = $('#viewer-photo'),
-    newPhoto = photo(p, 'viewer-photo');
-  newPhoto.id = 'viewer-photo';
-  old.replaceWith(newPhoto);
-  setText('#viewer-title', p.title);
-  setText('#viewer-description', p.description || '');
-  v.showModal();
+// Keep the full category in the viewer, including photos beyond the current grid batch.
+let viewerPhotos = [];
+let viewerIndex = 0;
+function renderViewerPhoto() {
+  const p = viewerPhotos[viewerIndex];
+  const image = photo(p, 'viewer-photo');
+  image.id = 'viewer-photo';
+  image.querySelector('img').loading = 'eager';
+  $('#viewer-photo').replaceWith(image);
+  setText('#viewer-status', `Photo ${viewerIndex + 1} of ${viewerPhotos.length}`);
+  for (const id of ['#previous-photo', '#next-photo']) {
+    $(id).hidden = viewerPhotos.length < 2;
+  }
+}
+function moveViewerPhoto(direction) {
+  viewerIndex = (viewerIndex + direction + viewerPhotos.length) % viewerPhotos.length;
+  renderViewerPhoto();
+}
+function openPhoto(p, items) {
+  viewerPhotos = items;
+  viewerIndex = items.indexOf(p);
+  renderViewerPhoto();
+  $('#viewer').showModal();
   document.body.classList.add('modal-open');
 }
 // Homepage filters and the full gallery's All view show category covers only.
@@ -169,7 +182,7 @@ function renderGallery() {
       b.type = 'button';
       b.setAttribute('aria-label', 'View ' + p.title);
       b.append(photo(p));
-      b.onclick = () => openPhoto(p);
+      b.onclick = () => openPhoto(p, items);
       g.append(b);
     }
     setText('#gallery-status', `${Math.min(shown, items.length)} of ${items.length} photos`);
@@ -199,7 +212,9 @@ function renderGallery() {
 function setupGallery() {
   if (!$('#filters')) return;
   if (selected !== 'all' && !data.categories.some((c) => c.id === selected)) selected = 'all';
-  for (const c of [{ id: 'all', title: 'All' }, ...data.categories]) {
+  const filters =
+    page === 'home' ? data.categories : [{ id: 'all', title: 'All' }, ...data.categories];
+  for (const c of filters) {
     const b = node('button', '', c.title);
     b.type = 'button';
     b.dataset.id = c.id;
@@ -311,6 +326,14 @@ document.addEventListener('keydown', (event) => {
 });
 // Do not retain a hidden open menu when switching between desktop and mobile.
 matchMedia('(max-width: 900px)').addEventListener('change', () => setMenuOpen(false));
+$('#previous-photo').onclick = () => moveViewerPhoto(-1);
+$('#next-photo').onclick = () => moveViewerPhoto(1);
+$('#viewer').addEventListener('keydown', (event) => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    moveViewerPhoto(event.key === 'ArrowLeft' ? -1 : 1);
+  }
+});
 $('#close-viewer').onclick = () => $('#viewer').close();
 $('#viewer').addEventListener('close', () => document.body.classList.remove('modal-open'));
 // Footer copyright year is fixed at 2020 by owner request.

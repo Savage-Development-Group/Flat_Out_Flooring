@@ -13,10 +13,10 @@
     <link rel="stylesheet" href="styles.css?v=c5ac88878dcf" />
 
     <!-- Shared scripts rely on body[data-page] and the IDs below. Keep asset paths relative for GitHub Pages. -->
-    <script defer src="js/app.js?v=9faff086da23"></script>
+    <script defer src="js/app.js?v=59a48ee00e9e"></script>
     <script defer src="js/estimate.js?v=253e666f5da3"></script>
     <link rel="stylesheet" href="estimate.css?v=9f92e77bd1cb" />
-    <link rel="stylesheet" href="luxury.css?v=b1e63466c264" />
+    <link rel="stylesheet" href="luxury.css?v=c337a78c5877" />
   </head>
 
   <body data-page="service">
@@ -135,13 +135,20 @@
     </footer>
 
     <!-- Shared photo dialog: app.js replaces its image and fills its accessible title on demand. -->
-    <dialog id="viewer" aria-labelledby="viewer-title">
-      <button id="close-viewer" aria-label="Close photo">Close ×</button>
-      <div id="viewer-photo" class="viewer-photo" role="img"></div>
-      <div class="viewer-caption">
-        <h2 id="viewer-title"></h2>
-        <p id="viewer-description"></p>
-      </div>
+    <dialog id="viewer" aria-label="Project photo viewer">
+      <button id="close-viewer" type="button" aria-label="Close photo">×</button>
+      <button
+        id="previous-photo"
+        class="viewer-arrow viewer-previous"
+        type="button"
+        aria-label="Previous photo"
+        >‹</button
+      >
+      <div id="viewer-photo" class="viewer-photo"></div>
+      <button id="next-photo" class="viewer-arrow viewer-next" type="button" aria-label="Next photo"
+        >›</button
+      >
+      <p id="viewer-status" class="sr-only" aria-live="polite"></p>
     </dialog>
   </body>
 </html>
