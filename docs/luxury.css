@@ -1005,3 +1005,22 @@ body[data-page='service'] .service-overview {
     background: linear-gradient(180deg, #080808 0%, #08080866 18%, #08080800 45%);
   }
 }
+
+/* Keep each flooring gallery label with its corresponding photo at every width. */
+.service-project-card {
+  min-width: 0;
+}
+.service-project-card > .text-link {
+  display: inline-block;
+  margin-top: 18px;
+  max-width: 100%;
+}
+@media (max-width: 600px) {
+  .service-project-grid-labeled {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .service-project-grid-labeled .gallery-photo {
+    aspect-ratio: 4 / 3;
+  }
+}
