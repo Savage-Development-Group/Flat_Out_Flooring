@@ -8,8 +8,7 @@
 const $ = (s) => document.querySelector(s);
 const page = document.body.dataset.page;
 let data,
-  selected = new URLSearchParams(location.search).get('category') || 'all',
-  shown = 18;
+  selected = new URLSearchParams(location.search).get('category') || 'all';
 // Render CMS copy as text, not HTML; rich markup is not part of the content schema.
 const node = (tag, cls, text) => {
   const n = document.createElement(tag);
@@ -162,21 +161,21 @@ function openPhoto(p, items) {
   $('#viewer').showModal();
   document.body.classList.add('modal-open');
 }
-// Homepage filters and the full gallery's All view show category covers only.
-// Individual category pages render photos in batches of 18; this keeps the homepage compact.
+// Homepage shows category covers; the gallery shows every photo in the selected category.
+// Images retain native lazy loading so offscreen photos do not all download at once.
 function renderGallery() {
   const g = $('#gallery');
   if (!g) return;
   g.replaceChildren();
   const cats = data.categories.filter((c) => selected === 'all' || c.id === selected);
-  const isCovers = page === 'home' || selected === 'all';
+  const isCovers = page === 'home';
   g.classList.toggle('photo-gallery', !isCovers);
   if (isCovers) {
     for (const c of cats) g.append(coverCard(c));
     setText('#gallery-status', `${cats.length} ${cats.length === 1 ? 'category' : 'categories'}`);
   } else {
     const items = cats.flatMap((c) => c.photos || []);
-    for (const p of items.slice(0, shown)) {
+    for (const p of items) {
       const b = node('button', 'gallery-card');
       b.type = 'button';
       b.setAttribute('aria-label', 'View ' + p.title);
@@ -184,7 +183,7 @@ function renderGallery() {
       b.onclick = () => openPhoto(p, items);
       g.append(b);
     }
-    setText('#gallery-status', `${Math.min(shown, items.length)} of ${items.length} photos`);
+    setText('#gallery-status', `${items.length} ${items.length === 1 ? 'photo' : 'photos'}`);
     if (!items.length) {
       const empty = node('div', 'gallery-empty');
       empty.append(
@@ -200,26 +199,22 @@ function renderGallery() {
       empty.append(a);
       g.append(empty);
     }
-    if ($('#load-more')) $('#load-more').hidden = shown >= items.length;
   }
-  if (isCovers && $('#load-more')) $('#load-more').hidden = true;
   document
     .querySelectorAll('#filters button')
     .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === selected)));
 }
-// Unknown category URLs fall back to All. Changing filters resets pagination and updates gallery URLs.
+// The gallery defaults to its first category; homepage starts with all category covers.
 function setupGallery() {
   if (!$('#filters')) return;
   if (selected !== 'all' && !data.categories.some((c) => c.id === selected)) selected = 'all';
-  const filters =
-    page === 'home' ? data.categories : [{ id: 'all', title: 'All' }, ...data.categories];
-  for (const c of filters) {
+  if (page === 'gallery' && selected === 'all') selected = data.categories[0]?.id || '';
+  for (const c of data.categories) {
     const b = node('button', '', c.title);
     b.type = 'button';
     b.dataset.id = c.id;
     b.onclick = () => {
       selected = c.id;
-      shown = 18;
       if (page === 'gallery')
         history.replaceState(
           null,
@@ -230,11 +225,6 @@ function setupGallery() {
     };
     $('#filters').append(b);
   }
-  if ($('#load-more'))
-    $('#load-more').onclick = () => {
-      shown += 18;
-      renderGallery();
-    };
   renderGallery();
 }
 // services[].categories references IDs from gallery.json, grouping three flooring categories under one service.
