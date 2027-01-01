@@ -557,3 +557,31 @@ body[data-page='service'] .service-hero .intro-copy {
     font-size: 17px;
   }
 }
+
+/* Titles provide a second clear route to service articles without shifting layout. */
+.service-title-link {
+  display: inline-block;
+  position: relative;
+  color: inherit;
+  transition: color 180ms ease;
+}
+.service-title-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 1px;
+  background: var(--gold-light);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+.service-title-link:hover,
+.service-title-link:focus-visible {
+  color: var(--gold-light);
+}
+.service-title-link:hover::after,
+.service-title-link:focus-visible::after {
+  transform: scaleX(1);
+}

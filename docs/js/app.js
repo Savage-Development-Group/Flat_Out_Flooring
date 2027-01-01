@@ -108,7 +108,7 @@ function applyHome() {
     serviceArea.replaceChildren(...h.serviceAreaCities.map((city) => node('li', '', city)));
   }
 }
-// Service IDs remain stable deep links. Only each photo links to its detail page;
+// Service IDs remain stable deep links. Photos and headings link to their detail page;
 // alternating rows are handled by CSS without changing the reading order.
 function serviceCards() {
   const track = $('#service-track');
@@ -120,11 +120,11 @@ function serviceCards() {
     link.setAttribute('aria-label', 'Learn more about ' + service.title.toLowerCase());
     link.append(photo(service, 'photo'));
     const copy = node('div', 'service-copy');
-    copy.append(
-      node('h3', '', service.title),
-      node('span', 'gold-line'),
-      node('p', '', service.description),
-    );
+    const heading = node('h3');
+    const titleLink = node('a', 'service-title-link', service.title);
+    titleLink.href = link.href;
+    heading.append(titleLink);
+    copy.append(heading, node('span', 'gold-line'), node('p', '', service.description));
     article.append(link, copy);
     track.append(article);
   }
