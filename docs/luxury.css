@@ -418,6 +418,33 @@ body[data-page] .unified-footer {
 body[data-page] .unified-footer a:hover {
   color: var(--gold-light);
 }
+/* Desktop groups the name and specialties at left, with the company introduction centered. */
+@media (min-width: 1051px) {
+  .unified-footer-main {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(290px, 1fr);
+    grid-template-areas: 'name description contact' 'services description contact';
+    gap: 14px 48px;
+  }
+  .unified-footer-about {
+    display: contents;
+  }
+  .unified-footer-name {
+    grid-area: name;
+    align-self: end;
+  }
+  .unified-footer-description {
+    grid-area: description;
+    margin: 0;
+    text-align: center;
+    justify-self: center;
+  }
+  .unified-footer-services {
+    align-self: start;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+  }
+}
 @media (max-width: 1050px) {
   .unified-footer-main {
     grid-template-columns: minmax(0, 1fr) minmax(290px, 1fr);
