@@ -224,6 +224,59 @@
           }
         ]
       }
+    },
+    {
+      "id": "self-leveling",
+      "title": "Self Leveling",
+      "headline": "A smooth start for a beautiful floor.",
+      "description": "Prepare your space for a beautiful finish with self leveling that creates a smoother foundation for your new flooring.",
+      "image": "assets/gallery/self-leveling/self-leveling-002.jpg",
+      "alt": "Smooth self-leveling floor around support columns in a renovated basement",
+      "position": "center 65%",
+      "demoClass": "",
+      "categories": ["self-leveling"],
+      "features": [
+        "Surface assessment",
+        "Floor preparation",
+        "Planning for your finished flooring"
+      ],
+      "article": {
+        "title": "Self Leveling in Sussex, WI: A Smooth Start for Your New Flooring",
+        "intro": "A beautiful floor starts with the surface beneath it. Uneven areas can complicate the look and installation of new flooring, making preparation an important part of the project. Flatout Flooring helps homeowners in Sussex and surrounding communities plan self-leveling work around their existing space and the floor they want to install.",
+        "metaDescription": "Plan self-leveling floor preparation with Flatout Flooring in Sussex, WI. Learn what to discuss before installing new flooring and request an estimate.",
+        "sections": [
+          {
+            "heading": "Why floor preparation matters",
+            "body": "The finish you choose is only one part of a flooring project. Before new materials go down, the existing surface needs attention too. Low spots, changes between rooms, and remnants of previous flooring can affect the plan. Reviewing these details early helps establish a clear scope and avoids making selections without considering what is underneath.\n\nSelf-leveling underlayment can help create a smoother surface for compatible flooring systems. The appropriate approach depends on the existing substrate and the requirements of the flooring and preparation products selected for your project."
+          },
+          {
+            "heading": "Start with the conditions in your home",
+            "body": "Share what you have noticed about the floor: dips, uneven transitions, or areas that feel different underfoot. Let Dillon know which rooms are involved, whether old flooring is still in place, and what you hope to install next. Photos and approximate dimensions are helpful starting points, while an on-site assessment helps clarify the work involved.\n\nSelf leveling is a surface-preparation step, not a repair for underlying structural movement. Existing concerns should be assessed before deciding how the floor will be prepared."
+          },
+          {
+            "heading": "Plan the transition to your finished flooring",
+            "body": "A smooth result involves more than the middle of the room. Doorways, adjacent flooring, and the overall finished height all deserve attention during planning. Discuss the flooring material you have in mind so the preparation can be considered as part of the complete installation.\n\nThe time between preparation and flooring installation varies with the products and conditions. Rather than relying on a universal timeline, confirm the schedule for your project and how access to the space will be managed."
+          },
+          {
+            "heading": "Local service with clear communication",
+            "body": "Flatout Flooring is a small, fully insured, veteran-owned business based in Sussex, WI. Dillon brings a hands-on, personalized approach to each project, with communication focused on your priorities and the details that matter to you.\n\nIf you are planning flooring in Sussex, Pewaukee, Hartland, Brookfield, or the surrounding service area, get in touch to discuss the existing surface and your goals. Include your location, desired start date, and the type of finished flooring you are considering in your estimate request."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Is self leveling the finished floor?",
+            "answer": "For the projects described here, self-leveling underlayment is a preparation layer beneath a compatible finished floor. Discuss your intended flooring and the selected product system with Dillon."
+          },
+          {
+            "question": "Can every uneven floor be self leveled?",
+            "answer": "The right solution depends on the substrate, its condition, and the finished flooring requirements. An assessment is needed before confirming whether self leveling is appropriate."
+          },
+          {
+            "question": "How do I request an estimate?",
+            "answer": "Use the estimate form to share the rooms involved, existing flooring, desired finish, location, and preferred start date. Dillon can discuss the next steps and what needs to be reviewed."
+          }
+        ]
+      }
     }
   ]
 }

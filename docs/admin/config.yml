@@ -322,7 +322,7 @@
               "widget": "list",
               "required": false,
               "collapsed": true,
-              "summary": "{{fields.name}} \u2014 {{fields.project}}",
+              "summary": "{{fields.name}} — {{fields.project}}",
               "hint": "Add genuine customer quotes with permission. Drag to reorder. The website rotates through these automatically.",
               "fields": [
                 {
@@ -1053,6 +1053,120 @@
           "name": "showers",
           "label": "Showers",
           "file": "docs/content/galleries/showers.json",
+          "fields": [
+            {
+              "name": "id",
+              "label": "Id",
+              "widget": "hidden"
+            },
+            {
+              "name": "title",
+              "label": "Title",
+              "widget": "string"
+            },
+            {
+              "name": "description",
+              "label": "Description",
+              "widget": "text"
+            },
+            {
+              "name": "cover",
+              "label": "Homepage category cover",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": false,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                }
+              ],
+              "hint": "This photo represents this category in the homepage and gallery All views."
+            },
+            {
+              "name": "photos",
+              "label": "Photos in this category",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "Title",
+                  "widget": "string"
+                },
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image",
+                  "required": true,
+                  "media_library": {
+                    "config": {
+                      "multiple": false
+                    }
+                  }
+                },
+                {
+                  "name": "alt",
+                  "label": "Image description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "Crop focal point",
+                  "widget": "string",
+                  "default": "center",
+                  "hint": "Examples: center, center top, 50% 70%"
+                },
+                {
+                  "name": "demoClass",
+                  "label": "Demo Class",
+                  "widget": "hidden",
+                  "required": false,
+                  "default": ""
+                },
+                {
+                  "name": "description",
+                  "label": "Description",
+                  "widget": "text",
+                  "required": false
+                }
+              ],
+              "hint": "Add photos, expand an item to edit it, drag items to reorder, or remove an item. Save to publish the category.",
+              "collapsed": true,
+              "label_singular": "Photo",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "self-leveling",
+          "label": "Self Leveling",
+          "file": "docs/content/galleries/self-leveling.json",
           "fields": [
             {
               "name": "id",
