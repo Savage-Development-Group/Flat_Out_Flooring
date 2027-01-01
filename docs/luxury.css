@@ -737,7 +737,7 @@ body[data-page='home'] #services {
 }
 body[data-page='home'] #services .section-heading {
   margin-bottom: clamp(40px, 5vw, 65px);
-  text-align: center;
+  text-align: left;
 }
 body[data-page='home'] #services .section-heading h2 {
   max-width: none;
