@@ -941,3 +941,20 @@ body[data-page='service'] .service-contact {
     transition: none;
   }
 }
+
+/* Decorative line icons reinforce each highlight without repeating its accessible label. */
+.service-highlight-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid var(--gold-mid);
+  border-radius: 50%;
+  color: var(--gold);
+  background: #d5b1770a;
+}
+.service-highlight-icon svg {
+  width: 27px;
+  height: 27px;
+}
